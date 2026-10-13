@@ -1,0 +1,73 @@
+S;2406.18532;A:E4;Symbolic Learning Enables Self-Evolving Agents
+S;2409.04593;A:E3;Paper Copilot: A Self-Evolving and Efficient LLM System for Personalized Academic Assistance
+S;2410.16946;A:E4;Self-Evolving Multi-Agent Collaboration Networks for Software Development
+S;2502.02534;A:E4;Adaptive Self-improvement LLM Agentic System for ML Library Development
+S;2504.15228;RSI;A Self-Improving Coding Agent
+S;2505.18646;A:E4;SEW: Self-Evolving Agentic Workflows for Automated Code Generation
+S;2506.04651;A:E4;Agents of Change: Self-Evolving LLM Agents for Strategic Planning
+S;2506.09046;A:E4;Self-Evolving Multi-Agent Systems via Textual Backpropagation
+S;2506.10943;T:E5;Self-Adapting Language Models
+S;2506.13131;PART;AlphaEvolve: A coding agent for scientific and algorithmic discovery
+S;2506.17930;A:E4;Evolving Prompts In-Context: An Open-ended, Self-replicating Perspective
+S;2507.02004;A:E4;STELLA: Self-Evolving LLM Agent for Biomedical Research
+S;2509.19349;PART;ShinkaEvolve: Towards Open-Ended And Sample-Efficient Program Evolution
+S;2510.13220;A:E4;EvoTest: Evolutionary Test-Time Learning for Self-Improving Agentic Systems
+S;2510.14150;PART;CodeEvolve: an open source evolutionary coding agent for algorithmic discovery and optimization
+S;2510.18257;A:E4;DelvePO: Direction-Guided Self-Evolving Framework for Flexible Prompt Optimization
+S;2510.23601;A:E4;Alita-G: Self-Evolving Generative Agent for Agent Generation
+S;2512.18746;PART;MemEvolve: Meta-Evolution of Agent Memory Systems
+S;2601.01126;A:E4;RoboPhD: Self-Improving Text-to-SQL Through Autonomous Agent Evolution
+S;2601.04620;A:E4;AgentDevel: Reframing Self-Evolving LLM Agents as Release Engineering
+S;2601.10657;A:E4;PACEvolve: Enabling Progress-Aware Consistent Evolution
+S;2602.02474;PART;MemSkill: Learning and Evolving Memory Skills for Self-Evolving Agents
+S;2602.07755;PART;Learning to Continually Learn via Meta-learning Agentic Memory Designs
+S;2603.03329;A:E4;AutoHarness: improving LLM agents by automatically synthesizing a code harness
+S;2603.28052;F:E4;Meta-Harness: End-to-End Optimization of Model Harnesses
+S;2604.01658;A:E4;CORAL: Towards Autonomous Multi-Agent Evolution for Open-Ended Discovery
+S;2604.15034;F:E4;Autogenesis: A Self-Evolving Agent Protocol
+S;2604.15082;A:E4;Autonomous Evolution of EDA Tools: Multi-Agent Self-Evolved ABC
+S;2604.17091;A:E4;GenericAgent: A Token-Efficient Self-Evolving LLM Agent via Contextual Information Density Maxi
+S;2604.17406;A:E4;EvoMaster: A Foundational Evolving Agent Framework for Agentic Science at Scale
+S;2604.20714;F:E4;Learning to Evolve: A Self-Improving Framework for Multi-Agent Systems via Textual Parameter Gr
+S;2604.20938;A:E4;HARBOR: Automated Harness Optimization
+S;2604.21725;F:E4;AEL: Evolving Agent Harness in Open-Ended Environments
+S;2604.25850;F:E4;Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses
+S;2604.25917;A:E5;Recursive Multi-Agent Systems
+S;2605.08703;A:E4;RewardHarness: Self-Evolving Agentic Post-Training
+S;2605.09998;F:E4;Continual Harness: Online Adaptation for Self-Improving Foundation Agents
+S;2605.13941;F:E4;EvolveMem: Self-Evolving Memory Architecture via AutoResearch for LLM Agents
+S;2605.22166;A:E4;Adapting the Interface, Not the Model: Runtime Harness Adaptation for Deterministic LLM Agents
+S;2605.22905;A:E5;EVE-Agent: Evidence-Verifiable Self-Evolving Agents
+S;2605.24539;F:E4;DemoEvolve: Demonstration-Guided Harness Evolution under Sparse Feedback
+S;2605.30621;A:E1;Harness Updating Is Not Harness Benefit: Disentangling Evolution Capabilities in Self-Evolving
+S;2606.01770;A:E4;Adaptive Auto-Harness: Sustained Self-Improvement for Agentic System Deployment on Open-Ended T
+S;2606.01779;A:E4;HarnessForge: Joint Harness and Policy Evolution for Adaptive Agent Systems
+S;2606.03108;PART;EvoTrainer: Co-Evolving LLM Policies and Training Harnesses for Autonomous Agentic Reinforcemen
+S;2606.05922;F:E4;Evolving Agents in the Dark: Retrospective Harness Optimization via Self-Preference
+S;2606.06114;A:E4;ANCHOR: An External LLM-Driven Supervisory Module Facilitating Healthy Evolution in Self-Evolvi
+S;2606.06324;A:E4;From Failed Trajectories to Reliable LLM Agents: Diagnosing and Repairing Harness Flaws
+S;2606.06473;A:E4;MLEvolve: A Self-Evolving Framework for Automated Machine Learning Algorithm Discovery
+S;2606.07367;A:E5;Self-evolving LLM agents with in-distribution Optimization
+S;2606.13643;A:E3;Recursive Agent Harnesses
+S;2606.14249;A:E4;HarnessX: A Composable, Adaptive, and Evolvable Agent Harness Foundry
+S;2606.28374;F:E4;Recursive Self-Evolving Agents via Held-Out Selection
+S;2607.03935;RSI;Harness-Aware Self-Evolving: Co-Evolving Model Weights, Harness, and Task Solutions
+S;2607.08124;A:E4;TTHE: Test-Time Harness Evolution
+S;2607.12227;A:E1;Rethinking the Evaluation of Harness Evolution for Agents
+S;2607.13683;A:E4;HarnessBank: Semantic Gene-Bank Search with Gated Verification for Agent-Harness Self-Evolution
+S;2607.15524;F:E4;Recursive Harness Self-Improvement
+S;2607.22688;A:E4;Co-Harness: Co-Evolving Harnesses and Model Weights for LLM Agents
+S;2607.26598;A:E4;Living-Harness Is an Interactive-Agent Evolver
+S;2607.26722;F:E4;DREvo: Distilling Recalibrated Historical Experience for Harness Self-Evolution
+S;2608.01918;F:E4;HarnessCompass: Guiding Automatic Harness Evolution toward Generalizable and Effective Agent Ha
+S;2608.03392;A:E1;Self-Evolving Coding Agents
+S;2608.07545;F:E4;DarwinX: Evolving Agent Harnesses Through Natural Selection
+S;2608.09629;A:E4;Rethinking Self-Evolving Agents: Do We Still Need Prescribed Optimization Pipelines?
+S;2608.11350;F:E4;Self-Evolving Embodied Agents via Skill-Harness Evolution
+S;2608.16590;A:E4;Zetta: An Efficient Closed-Loop Embodied Harness for Self-Evolving Physical Intelligence
+S;2608.31111;A:E1;Aspire: Can Models Self-Evolve from Vague Goals?
+S;2609.00196;A:E5;WHALE: A Simple Recipe for Joint Harness-Weight Optimization
+S;2609.00829;A:E4;HarnessEvolve: Learning from Reference Trajectories for Reliable Agent Self-Evolution
+S;2609.01437;A:E1;HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?
+S;2609.29166;A:E4;HarnessPAI: An Evolving Harness for Physical AI
+O;2505.18524;PART;metaTextGrad: Automatically optimizing language model optimizers

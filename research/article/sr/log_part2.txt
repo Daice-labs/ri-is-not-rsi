@@ -1,0 +1,157 @@
+D;2606.28639;T:E1;Algorithmic Unverifiability of Safety for Fixed and Recursively Self-Improving Systems
+D;2606.29815;T:E3;SrDetection: A Self-Referential Framework for Data Leakage Detection in Code Large Language Mod
+D;2607.00871;RSI;Self-Evolving Agents with Anytime-Valid Certificates
+D;2607.04277;A:E1;Self-Reference in Large Language Models: The Introspection Threshold for Recursive Self-Improve
+D;2607.05029;T:E3;Your Agent's Memories Are Not Its Own: Forged Reasoning Attacks on LLM Agent Memory and Defense
+D;2607.05297;RSI;MetaSkill-Evolve: Recursive Self-Improvement of LLM Agents via Two-Timescale Meta-Skill Evoluti
+D;2607.05382;A:E3;Search Beyond What Can Be Taught: Evolving the Knowledge Boundary in Agentic Visual Generation
+D;2607.07663;A:E1;Recursive Self-Improvement in AI: From Bounded Self-Refinement to Autonomous Research Loops
+D;2607.08252;A:E3;A Multi-Timescale Recursive Self-Improvement Engine for Open-Ended Persona Growth
+D;2607.11493;A:E4;Agentic Skill Optimization over Lie Algebroids
+D;2607.12254;F:E6;Self-Aware Recursively Self-Improving Agents for Personal Singularity: A Goal-, Scope-, Tool-,
+D;2607.12625;A:E4;KnowAct-GUIClaw: Know Deeply, Act Perfectly, Personal GUI Assistant with Self-Evolving Memory a
+D;2607.13596;T:E3;Protective Capacity Hallucination: When Large Language Models Claim Nonexistent Capabilities
+D;2607.15314;A:E5;Cura 1T: Healthcare Foundation Model via Recursive Self-Improvement
+D;2607.16494;T:E3;Personalized Assessments from Personal Artifacts
+D;2607.17352;RSI;Self-Modifying Lean Proof Agents with Verifier-Grounded Benchmark Coevolution
+D;2607.18057;T:E3;Test Coverage Analysis of Agentic Pull Requests
+D;2607.19592;A:E4;Knowledge-Centric Self-Improvement
+D;2607.21461;A:E3;AREX: Towards a Recursively Self-Improving Agent for Deep Research
+D;2607.21659;T:E1;Defining AI-Native Systems: Autonomy as Revision Authority
+D;2607.22940;T:E3;"Why SuaCode?": Understanding African Students' Motivations for Taking a Smartphone-Based Onlin
+D;2607.23925;A:E2;Greedy dynamical meta-learning
+D;2607.25415;A:E4;A Control System, a Dataset, and a Recipe for Making Frozen LLM Agents Learn a Domain
+D;2607.25886;T:E1;RSIBench-Data: Benchmarking Data-Centric Research for Recursive Self-Improvement
+D;2607.28568;A:E5;Frontis-MA1: Training an AI4AI Model towards Recursive Self-Improvement in Machine Learning Eng
+D;2607.28576;T:E3;Sample More, Reflect Less: Self-Refine and Reflexion Lose to Repeated Sampling at Equal Token C
+D;2608.02620;T:E3;JudgeArena: A Unified Framework for Reproducible LLM-Judge Evaluation
+D;2608.03883;T:E3;DS@GT-ARC at eRisk 2026 Task 3: Sparse, Semantic, and LLM Reranking for ADHD Symptom Sentences
+D;2608.04003;T:E1;PAST-Bench: Benchmarking the Foundations of Recursive Self-Improvement in Personal Agents
+D;2608.07645;RSI;Mendel Gödel Machine: Recursive Self-Improving Coding Agents via Comparative Evolution
+D;2608.08311;RSI;Ouroboros: A Self-Developing Frontier Coding Agent with Reviewed Core Evolution
+D;2608.08466;PART;Hierarchical Self-Improvement: A Framework for Task-Specific Evolvable Agent Harnesses
+D;2608.08809;T:E3;Tevatron-Elastic: A Unified Abstraction for Training Elastic Retrievers and Rerankers
+D;2608.09819;F:E4;Macaron-V1: Towards Open Continual Learning with Self-Improvement and Mixture-of-LoRA
+D;2608.10157;F:E4;SBCO: Self-Supervised, Verifier-Grounded Harness Optimization For Planning Agents
+D;2608.11243;T:E3;The Off-Support Barrier: Why Semantic Safety Constraints Are Not Learning-Problem Invariants, a
+D;2608.11660;T:E3;Hybrid-Policy Self-Editing for Composable Unstructured Knowledge Editing
+D;2608.12700;T:E3;A Contract-Grade Verifier for LLM-Generated GPU Kernels, and a Native Blackwell Backward for th
+D;2608.12841;A:E4;AQuA: Recursively Self-Improving Quantitative Trading Research Agents
+D;2608.13258;T:E3;Self-Referential Induction Increases Response Instability Relative to Unresolvable and Verifiab
+D;2608.13560;A:E4;AutoDesign: Meta-Harness Optimization for Long-Horizon Agentic Design
+D;2608.13662;T:E3;Ontology-Grounded Project Memory for Coding Agents
+D;2608.13951;F:E4;HELIX: Model-Harness Co-evolution for Recursive Self-Improvement
+D;2608.14621;F:E4;AutoMem: A Text-Gradient Recursive Self-Improvement Framework for Automated Memory Architecture
+D;2608.15304;T:E3;Understanding Cognition-Induced Risks in Agentic AI Systems
+D;2608.16211;A:E5;BaT: Towards Self-Evolving Medical Research Agent with Stage Rubrics
+D;2608.19072;A:E1;What is Missing from AI Post-Training AI: An Empirical Analysis
+D;2608.20290;A:E1;Phantom Gains: Auditing Self-Improvement Against a Measured Null
+D;2608.20318;T:E1;AI4AI-Bench: Benchmarking LLM Agents in Algorithmic Design for Recursive Self-Improvement
+D;2608.22284;T:E3;Learning from the Test: Self-Referential Differential Testing for Deep RL Agents
+D;2608.24231;A:E5;RecurSE: Bounded Recursive Self-Evaluation for LLM Rubric Judges
+D;2608.24735;F:E4;Meta^n: Recursive Self-Improvement through Emergent Depth
+D;2608.24876;A:E4;Recursive Experiential-Working Memory Evolution for Long-Horizon Agent Harnesses
+D;2608.26334;A:E4;ProofEvolve: Neuro-Symbolic Evolution for Formal Automated Theorem Proving
+D;2608.26418;A:E3;Redwood: A Frontier AI Accelerator Designed, Verified, and Deployed from Scratch in 2 Weeks by
+D;2608.27007;T:E3;Metamorphism: A mathematical challenge for antivirus technology
+D;2608.27266;A:E4;Naive Prompt Optimization: Rethinking the Need for Complex Prompt Search
+D;2608.28363;F:E3;EvoUndo: Recoverability-Constrained Self-Evolution for LLM Agent Harnesses
+D;2608.28476;T:E5;ContextPilot: Teaching Agents for Proactive Context Management via Fine-grained RL
+D;2608.28905;T:E3;Off-Policy Evaluation for Semantic ID Recommenders: Does the Model's Own Code Hierarchy Help?
+D;2608.29966;A:E4;DataFoundry: Evolving Data Preparators via Recursive Self-Improvement
+D;2609.00069;A:E1;Auditing Harness Tampering in Self-Improving Agents
+D;2609.05295;A:E5;RISE: Recursive Improvement via Self-Extrapolating Policy Distillation
+D;2609.05446;A:E4;AutoFyn Technical Report: Non-Parametric Expert Iteration for Long-Horizon Agents
+D;2609.06396;RSI;MetaRSI / RSI2: A Meta-Recursive Self-Improving System for Recursive Self-Improving Systems The
+D;2609.08175;F:E1;A Theory of Reliable Self-Evolution for Agent Harnesses
+D;2609.08183;A:E5;NeoHorse-1: Towards Recursive Self-Improvement via Agentic Post-Training with Routing Harness
+D;2609.09113;T:E1;SAEScientist-Bench: Can AI Agents Conduct Autonomous SAE Interpretability Research?
+D;2609.10702;A:E3;Data-Efficient Language Modeling: From Frontier Advancement to Principle-Guided Model Improveme
+D;2609.11326;T:E1;Rice's Theorem under Self-Modification: Elevation Operators and a Normal Form
+D;2609.11873;A:E1;The Last AI Built by Humans: Toward Genuine Recursive Self-Improvement
+D;2609.12517;A:E4;One Skill Does Not Fit All: Automatic Discovery and Taxonomy-Guided Routing of Frame-Selection
+D;2609.13406;A:E1;Generalized Agent Iteration: One Formal Framework for Iterative Policy Improvement and Recursiv
+D;2609.13719;T:E3;PatchRisk: Forecasting Future Vulnerability Exposure in Open-Source Dependency Networks
+D;2609.14857;RSI;ModularRSI: Modular and Generalizable Recursive Harness Self-Improvement
+D;2609.14858;PART;Dream-RSI: Recursive Self-Improvement through Evolving Worlds
+D;2609.15364;A:E4;RSIAgent: Autonomous Exploration for Recursive Self-improvement in New Environments
+D;2609.16625;T:E3;AURA: Agentic Diagnosis and Refinement for Production Recommender Systems at Scale
+D;2609.17040;T:E3;Sparse MLLM Anchors, Dense Adaptation: Breaking the Self-Referential Loop in Wild Test-Time Ada
+D;2609.17523;F:E4;ScienceBuddy: Recursive-in-Recursive Self-Improvement for Interactive Scientific Agents
+D;2609.17817;A:E1;Reflections on Trusting Trust, Revisited: Contaminating Self-Modifying AI Coding Agents with Po
+D;2609.19526;RSI;Self Improvement via Fast Tree-search
+D;2609.20519;F:E4;SoL-Pi: Recursively Scaling Auto-Research Loops for Efficient Agent Harness
+D;2609.24130;RSI;Self-Healing Harness for Runtime Oversight of Agent Self-Modification
+D;2609.24838;A:E4;MedRSI: Recursive Self-Improvement for Medical Agents via Clinically Aligned Self-Evolution
+D;2609.24972;F:E4;RRSI: Regularized Recursive Self-Improvement of Agent Harnesses
+D;2609.25021;T:E3;"As a Language Model...": Chat Template Switches LLM Self-Referential Voice and Activation Stee
+D;2609.26457;RSI;Recursive self-improvement of AI research agents
+D;2609.26499;A:E3;Generalizing Manipulation Skills with a Local Coding Agent
+D;2609.27389;A:E5;EvoAudio: Recursive Self-Improvement for Audio Understanding
+D;2609.27612;F:E4;RegenHarness: A Robot Agent Harness with Evidence-Gated Recursive Self-Improvement
+D;2609.29626;A:E5;iCoder-27B: Recursive AI-Led Development of Frontier Industrial Coding Model
+D;2609.30652;A:E5;Recursive Self-Improvement via On-Policy Distillation for Reasoning
+D;2609.31186;A:E1;Evolutionary Safety of Recursive Self-Improving AI: Taxonomy, Risk Discovery, and Evaluation
+D;2609.31760;A:E4;What Stops Recursive Self-Improvement in Robotics? Lessons from 123 Rounds of Agentic Skill Dis
+D;2609.32416;A:E5;RE-0: Verified Recursive Improvement of Embodied Code-as-Policy Agents through Local On-Policy
+D;2609.32423;F:E4;PluginRSI: Recursive Improvement of Agent Harnesses with Reusable Plugins
+D;2609.32984;A:E4;ReVision3D: Attribution-Guided Recursive Self-Improvement for 3D Medical Perception
+D;2609.33180;F:E1;Which Self-Improvements Should We Trust? Reliable Self-Improvement When Agents Reuse Their Benc
+D;2609.33295;T:E1;TraceDance: An Automated System for Building Agent Behavior Benchmarks from Real-World Agent De
+D;2609.33325;T:E2;VisionHOPE: Visual Backbones as Self-Modifying Learning Systems
+D;2609.33398;A:E5;COEVO: Co-Evolving Context and Parameters for Recursive Self-Improvement
+D;2609.33532;T:E3;Where the Numbers Come From: Auditing Evaluation in Provenance-Based Intrusion Detection
+D;2609.33867;A:E4;R^2 Flow: Recursive Self-Improvement via Recursive Skill Evolution
+D;2609.34712;A:E4;RSI-Router: Evolving Subtask-Level LLM Routing and Skills for Cost-Efficient Agents
+D;2609.34886;T:E3;Fewer Assumptions by Design: A Reusable Skill for LLM-Assisted Verus Verification
+D;2609.34924;A:E1;Audit the Scaffold, Not the Checkpoint: A Stationarity Dichotomy for Recursive Self-Improvement
+D;2609.35025;T:E1;AutoDataBench: Can Agents Write the Data That Feeds the Self-Improvement Loop?
+D;2609.35110;A:E3;Sol-H3: Recursive Self-Improvement for MiniMax-H3 Inference Acceleration on Sol-Engine across C
+D;2609.35261;T:E3;Imprint Reader: From Weight-Update Readout to Behavioral Intervention
+D;2609.35328;RSI;Hyper Algorithm Design Agent: Evolving Learnable Optimizer from Zero
+D;2609.35561;A:E4;RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement
+D;2609.35897;A:E2;Self-discovering RL in the Era of Experience: Is Learning History an Asset or a Burden?
+D;2609.36012;T:E1;In-Context Learning for Robots: Methods and Applications
+D;2609.36235;A:E4;MERID: Multimodal Exploration via Recursive Self-Improvement Agents for Major Depression Analys
+D;2609.36675;A:E5;Gödel Forest: Balancing Search Depth and Breadth for Data-Centric Recursive Self-Improvement
+D;2609.36695;A:E5;Know Thyself, Teach Thyself: Internal Information Flow for Selective Self-Distillation
+D;2609.37834;PART;Mixture of Self-Improving Branches For Agent Harness Optimization
+D;2609.37864;T:E3;AgentBug-Smith: Automatically Reproducing Real-World Harness Bugs in Agentic Systems
+D;2609.37950;F:E4;Video-RSI: Recursive Self-Improvement of Video Understanding Agents via Harness Evolution
+D;2609.37968;RSI;SelfSearch: Reward-Free Search for Self-Improving Agents
+D;2609.38372;RSI;Self-Evolving Harness on Multiple Tasks with the Agent as Its Own Optimizer
+D;2609.38516;A:E4;From Solo to Social Learning: Characterizing Recursive Social Improvement in LLMs
+D;2609.38662;A:E5;CollabFlow: Recursive Self-Improvement of Agent Collaboration
+D;2609.38721;A:E5;UniEvo-VL: An On-policy Self-Distillation Training Recipe for Multimodal Model Self-improvement
+D;2609.38905;A:E5;EmbodiRSI: Recursive Self-Improvement for Data-Efficient Robot Adaptation
+D;2609.39045;A:E3;RSIGame: Autonomous Agentic Game Development with Recursive Self-improvement
+D;2609.39306;A:E5;ReSAIL: Mitigating Collapse in Iterative Agent Self-Distillation
+D;2609.40330;A:E4;Turbo Harness: Instance-Adaptive Harness Optimization
+D;2610.00347;A:E1;Authorization for Self-Modifying AI Agent Populations: Conserving Authority across Replacement,
+D;2610.01073;A:E4;Safety Must Survive Self-Improvement: Why Failures Persist and How Agents Recover
+D;2610.02369;T:E3;Automating the Application of HCI Principles: Skills for On-Demand UI Construction, the Human-A
+D;2610.02826;A:E5;Scaling Trajectories for Complex Tasks through Recursive Self-Rewrite
+D;2610.03002;A:E5;Recursive Self-Improvement in Unified Multimodal Models
+D;2610.03243;A:E1;A Kinetic Theory of the Gated Self-Evolving LLM Agent
+D;2610.04184;T:E1;EvalResearchBench: Can AI Agents Design Their Own Evaluations?
+D;2610.04302;A:E2;From Valid to Useful: Post-Verification Acquisition for Recursive Self-Improving Recommendation
+D;2610.04303;A:E3;What to Preserve in Recursive Computation: A Local Predictive Sufficiency Principle
+D;2610.04561;A:E4;Recursive Improvement of a Differentiable Scientific Software Ecosystem
+D;2610.04927;A:E1;Assembling Insights for Agentic Machine Learning Engineering Systems
+D;2610.05151;A:E5;Recursive Self-Improvement of Visuomotor Policies through Local Recovery Supervision
+D;2610.05701;F:E4;Second-Order Problem Solving for Recursive Self-Improvement in Formal Verification
+D;2610.05872;T:E5;Off-Policy Merging Beats On-Policy Self-Distillation for Continual Learning
+D;2610.06044;T:E3;RocketAgent: A Long-Horizon Engineering Agent for Multidisciplinary Design of Liquid-Rocket Thr
+D;2610.06274;A:E3;What May an Agent Change About Itself? A Containment Floor for Self-Configuring Agent Runtimes
+D;2610.07105;A:E2;Beyond Successor Accuracy: State Retention for Recursive Self-Improvement in Recommendation
+D;2610.07237;A:E5;SPECTRUM: Proximal Spectral Modulation for Looped Self-Distillation
+D;2610.07832;A:E3;Harness Engineering for Software Engineering via Modular Executable Dev-Primitives
+D;2610.07935;A:E5;SIGMA: Self-Improving Alignment Generalization from a Model Spec
+D;2610.07969;A:E3;EmbodiedSmith: Scaling Embodied Data through Recursive Self-Improvement Flywheel in Simulation
+D;2610.08432;F:E4;EMHO: EMbodied Agent Harness Optimization via Experience Traces
+D;2610.08630;A:E1;Towards In-Parameter Memory Augmentation for Large Language Models
+D;2610.08640;A:E5;RIWANav: Recursive World-Action Models with Self-Improvement for Urban Navigation
+D;2610.08995;RSI;PhysEvo: Astra Can Act, Let It
+D;2610.09239;F:E4;The Winner's Curse in LLM Self-Improvement Loops: Selection Noise, Lock-in, and Acceptance Rule
+D;2610.09426;T:E1;RSI-Forge: From Research Papers to Environments for Recursive Self-Improvement
+D;2610.10310;T:E1;RSIGym: A Flexible Environment for Recursive Self-Improvement

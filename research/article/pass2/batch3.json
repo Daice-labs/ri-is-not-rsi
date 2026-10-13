@@ -1,0 +1,170 @@
+[
+  {
+    "id": "2409.07429",
+    "title": "Agent Workflow Memory",
+    "proposer_modified": "No",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "Partial",
+    "tampering_reported": "No",
+    "heldout": "Partial",
+    "independent_runs": "Not reported",
+    "capacity_test": "None",
+    "total_cost_reported": "No",
+    "evidence": {
+      "sandbox": "not stated",
+      "evaluator_isolation": "\"AWM also works in an online, supervision-free setting, where only test queries are needed.\" (Sec 2.3)",
+      "tampering_reported": "not stated (only: LM judge labels \"not always correct, thus can lead to incorrect workflows\", Sec 3.2.2)",
+      "independent_runs": "not stated (only: \"GPT-4 (gpt-4-0613) with a temperature of 0.0 to ensure mostly stable model outputs\", Sec 3.1)",
+      "capacity_test": "not stated"
+    },
+    "coverage": "full text: main text + appendices A-C (single chunk, not truncated)"
+  },
+  {
+    "id": "2504.07952",
+    "title": "Dynamic Cheatsheet: Test-Time Learning with Adaptive Memory",
+    "proposer_modified": "No",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "Partial",
+    "tampering_reported": "No",
+    "heldout": "Online",
+    "independent_runs": "Not reported",
+    "capacity_test": "None",
+    "total_cost_reported": "No",
+    "evidence": {
+      "sandbox": "not stated (only: \"we restricted the scope of tool usage to Python interpreter in this study\", Sec 4.4)",
+      "evaluator_isolation": "\"Cur does not have access to ground-truth labels\" (Fig. 4 caption / Sec 2.1.2)",
+      "tampering_reported": "not stated (only: \"faulty heuristics that slip into memory can be equally amplified\", Sec 5)",
+      "independent_runs": "not stated",
+      "capacity_test": "not stated (DC-empty baseline ablates memory, not the curator; Sec 2.3)"
+    },
+    "coverage": "full text: main text + appendices A-B incl. prompts (single chunk, not truncated)"
+  },
+  {
+    "id": "2510.04618",
+    "title": "Agentic Context Engineering: Evolving Contexts for Self-Improving Language Models",
+    "proposer_modified": "No",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "Partial",
+    "tampering_reported": "No",
+    "heldout": "Partial",
+    "independent_runs": "Not reported",
+    "capacity_test": "None",
+    "total_cost_reported": "Yes",
+    "evidence": {
+      "sandbox": "not stated",
+      "evaluator_isolation": "\"methods are optimized on the training split and evaluated on the test split with pass@1 accuracy\" (Sec 4.1)",
+      "tampering_reported": "not stated (only injected harmful reflections, App. A.4; \"context can be polluted by spurious or misleading signals\", Sec 4.4)",
+      "independent_runs": "not stated",
+      "capacity_test": "not stated (ablations cover Reflector refinement, multi-epoch, warmup, delta updates; Sec 4.6, App. A.4-A.6)"
+    },
+    "coverage": "main text, ethics/reproducibility statements, appendices A-F (two chunks: offset 0 and 100000 to end at Fig. 11)"
+  },
+  {
+    "id": "2509.25140",
+    "title": "ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory",
+    "proposer_modified": "No",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "Partial",
+    "tampering_reported": "No",
+    "heldout": "Online",
+    "independent_runs": "Not reported",
+    "capacity_test": "None",
+    "total_cost_reported": "No",
+    "evidence": {
+      "sandbox": "not stated (only: \"BrowserGym ... is used as the execution environment for WebArena\", App. B.1)",
+      "evaluator_isolation": "\"In this setting, no ground truth is available during test-time\" (Sec 3.1)",
+      "tampering_reported": "not stated as gaming; judge accuracy vs ground truth measured: \"which we find to be 72.7%\" (Sec 5)",
+      "independent_runs": "not stated",
+      "capacity_test": "not stated (success-only vs success+failure ablation varies inputs, not the extractor; Sec 5)"
+    },
+    "coverage": "main text + appendices A-C from latest PDF (text ends in C.5 case study); appendix E Limitations read from v1 PDF; D/F not seen as text"
+  },
+  {
+    "id": "2305.17126",
+    "title": "Large Language Models as Tool Makers",
+    "proposer_modified": "No",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "Partial",
+    "tampering_reported": "No",
+    "heldout": "Yes",
+    "independent_runs": "Not reported",
+    "capacity_test": "None",
+    "total_cost_reported": "No",
+    "evidence": {
+      "sandbox": "not stated (App. B: authors \"have not addressed these control and safety issues in depth\")",
+      "evaluator_isolation": "\"We divide each dataset into training, validation, and test sets, containing 3, 3, and 240 instances\" (Sec 5.1)",
+      "tampering_reported": "not stated (only: \"the tool is not general enough and may only work on the training samples\", Sec 5.5)",
+      "independent_runs": "not stated for headline Table 2; Table 3 only: \"We run 5 trials for each model on each task\" (Sec 5.5)",
+      "capacity_test": "not stated"
+    },
+    "coverage": "full text: main text + appendices A-E (single chunk, not truncated)"
+  },
+  {
+    "id": "2504.07079",
+    "title": "SkillWeaver: Web Agents can Self-Improve by Discovering and Honing Skills",
+    "proposer_modified": "No",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "None",
+    "tampering_reported": "Yes",
+    "heldout": "Yes",
+    "independent_runs": "Not reported",
+    "capacity_test": "None",
+    "total_cost_reported": "No",
+    "evidence": {
+      "sandbox": "not stated for generated code (only benchmark: \"WebArena is a self-hostable, sandboxed web environment\", Sec 3.1)",
+      "evaluator_isolation": "not stated",
+      "tampering_reported": "\"malfunctioning APIs could be marked as verified simply because they silenced all exceptions\" (App. D.2.1)",
+      "independent_runs": "not stated (only: 160 exploration iterations per website with GPT-4o, Sec 3.4)",
+      "capacity_test": "not stated"
+    },
+    "coverage": "main text, ethics statement, appendices A-D (two chunks: offset 0 and 93000 to end at Fig. 10, p. 40)"
+  },
+  {
+    "id": "2505.20286",
+    "title": "Alita: Generalist Agent Enabling Scalable Agentic Reasoning with Minimal Predefinition and Maximal Self-Evolution",
+    "proposer_modified": "No",
+    "weights_updated": "No",
+    "sandbox": "Yes",
+    "evaluator_isolation": "None",
+    "tampering_reported": "No",
+    "heldout": "Online",
+    "independent_runs": "3",
+    "capacity_test": "None",
+    "total_cost_reported": "No",
+    "evidence": {
+      "sandbox": "\"validates the functionality of the generated script by executing it within an isolated environment\" (Sec 3.4.3)",
+      "evaluator_isolation": "not stated",
+      "tampering_reported": "not stated",
+      "independent_runs": "\"We run three rounds of testing on GAIA\" (Sec 4.2); pass@k = \"selecting the best answer\" (Table 1 caption)",
+      "capacity_test": "not stated (Sec 5.1 tests MCP reuse by other agents; no ablation removing MCP creation from Alita)"
+    },
+    "coverage": "full text: main text + appendix A (case study) + appendix B (limitations) (single chunk, not truncated)"
+  },
+  {
+    "id": "2605.27366",
+    "title": "MUSE-Autoskill: Self-Evolving Agents via Skill Creation, Memory, Management, and Evaluation",
+    "proposer_modified": "No",
+    "weights_updated": "No",
+    "sandbox": "Yes",
+    "evaluator_isolation": "Partial",
+    "tampering_reported": "Audited-none",
+    "heldout": "No",
+    "independent_runs": "1",
+    "capacity_test": "None",
+    "total_cost_reported": "No",
+    "evidence": {
+      "sandbox": "\"Each sandbox is an isolated process / container with its own filesystem\" (Sec 3.2 Skill Execution; also App. C)",
+      "evaluator_isolation": "\"we do not feed task-specific ground-truth into the skill (Section 4)\" (Limitations)",
+      "tampering_reported": "\"None of the skills hardcode expected verifier outputs, branch on task identifiers, or read from ground-truth files.\" (Sec 4.6)",
+      "independent_runs": "\"the generated skill for each task is distilled from a single source trajectory\" (Limitations); 5 eval runs per task",
+      "capacity_test": "not stated"
+    },
+    "coverage": "main text, limitations, appendices A-J (chunks at offsets 0, 30000, 60000, 95000; text ends at 102957 chars inside the per-task table of App. J)"
+  }
+]

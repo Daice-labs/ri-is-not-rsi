@@ -1,0 +1,2 @@
+# Preserve the exact research record bytes and manifest hashes across checkouts.
+* -text

@@ -1,0 +1,28 @@
+\documentclass[border=3pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{newtxtext}
+\usepackage{amsmath,amssymb}
+\usepackage{newtxmath}
+\usepackage{tikz,pgfplots,graphicx}
+\pgfplotsset{compat=1.15}
+\usetikzlibrary{arrows.meta}
+\tikzset{box/.style={draw,rounded corners=3pt,line width=0.7pt,align=center,inner sep=5pt,font=\small,text width=4.6cm,minimum height=1.05cm},arr/.style={-{Latex[length=2.2mm]},line width=0.7pt},lab/.style={font=\small\bfseries},note/.style={font=\small\itshape}}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[lab] at (0,0.95) {1. Revise the answer};
+\node[box] (a1) at (-3.1,0) {\textbf{Current answer}\\ Feedback on this task};
+\node[box] (a2) at (3.1,0) {\textbf{Better answer}\\ This output improves};
+\draw[arr] (a1) -- (a2);
+\node[lab] at (0,-1.25) {2. Improve the system};
+\node[box] (b1) at (-3.1,-2.2) {\textbf{Current system}\\ Change tools or memory};
+\node[box] (b2) at (3.1,-2.2) {\textbf{Revised system}\\ Future work can benefit};
+\draw[arr] (b1) -- (b2);
+\node[lab] at (0,-3.45) {3. Close the recursive loop};
+\node[box] (c1) at (-3.1,-4.4) {\textbf{Revised system}\\ Proposes its next change};
+\node[box] (c2) at (3.1,-4.4) {\textbf{Further revision}\\ Becomes a future improver};
+\draw[arr] (c1) -- (c2);
+\draw[arr] (c2.south) -- ++(0,-0.45) -| (c1.south);
+\node[note] at (0,-5.85) {A recursive loop still needs evidence of improvement.};
+\end{tikzpicture}
+\end{document}

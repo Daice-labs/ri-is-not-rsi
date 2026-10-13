@@ -1,0 +1,33 @@
+{
+  "scope": "Selected original analyses, recorded data only; no new model calls, solver runs or proof checks.",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "jobs": {
+    "1": {
+      "script": "research/pilot/analyze.py",
+      "script_sha256": "d4fccfb4c6ceadd119624dfd4591f5de8e154cf1e6120f564bf5c08c4068c04c",
+      "elapsed_seconds": 35.04269351399989,
+      "returncode": 0,
+      "reference": "research/pilot/summary.json",
+      "status": "MATCH",
+      "differences": []
+    },
+    "2": {
+      "script": "research/pilot3/analyze3_ext.py",
+      "script_sha256": "d82975175b29f827cd807155ca6d818316a2d093968ebcacf42b495a40b8dba4",
+      "elapsed_seconds": 22.80005114300002,
+      "returncode": 0,
+      "reference": "research/pilot3/results3_ext/summary_ext.json",
+      "status": "MATCH",
+      "differences": []
+    },
+    "3": {
+      "script": "research/pilot_rsi/analyze_ext.py",
+      "script_sha256": "10e20a9e052e6cb7b657b0c8d8fa01772b23b2c03a4b1660530a53c0c41b17de",
+      "elapsed_seconds": 33.45704240900022,
+      "returncode": 0,
+      "reference": "research/pilot_rsi/results_ext_summary.json",
+      "status": "MATCH",
+      "differences": []
+    }
+  }
+}

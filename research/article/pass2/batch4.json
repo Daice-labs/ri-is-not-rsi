@@ -1,0 +1,170 @@
+[
+  {
+    "id": "2603.18743",
+    "title": "Memento-Skills: Let Agents Design Agents",
+    "proposer_modified": "No",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "Partial",
+    "tampering_reported": "No",
+    "heldout": "Yes",
+    "independent_runs": "Not reported",
+    "capacity_test": "None",
+    "total_cost_reported": "No",
+    "evidence": {
+      "sandbox": "\"Sandbox safety ... is the third axis, but that requires a proper isolation harness. Future work.\" (Sec. 3 dialogue)",
+      "evaluator_isolation": "\"On the unseen test set, the full Memento-Skills system achieves 66.0% overall accuracy\" (Sec. 3.1); no write-protection stated",
+      "tampering_reported": "not stated",
+      "independent_runs": "not stated",
+      "capacity_test": "Only a no-learning baseline: Read-Write \"disables all skill-level optimisation\" (Sec. 3.1 Baselines); rewriter itself never modified"
+    },
+    "coverage": "whole PDF text (main text Sec. 1-4, appendices A-C); no truncation"
+  },
+  {
+    "id": "2310.12931",
+    "title": "Eureka: Human-Level Reward Design via Coding Large Language Models",
+    "proposer_modified": "No",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "Partial",
+    "tampering_reported": "No",
+    "heldout": "No",
+    "independent_runs": "5",
+    "capacity_test": "None",
+    "total_cost_reported": "No",
+    "evidence": {
+      "sandbox": "not stated",
+      "evaluator_isolation": "\"optimized against a fixed, black-box task fitness function F\" (Sec. 4.4); F \"may only be accessed via policy queries\" (Sec. 2)",
+      "tampering_reported": "not stated",
+      "independent_runs": "\"EUREKA conducts 5 independent runs per environment\" (Sec. 3.2)",
+      "capacity_test": "not stated (ablations remove reflection / evolution only, Sec. 4.3)"
+    },
+    "coverage": "main text + appendices A-F fully; appendix G (reward code examples) read through both chunks to end of text"
+  },
+  {
+    "id": "2401.02051",
+    "title": "Evolution of Heuristics: Towards Efficient Automatic Algorithm Design Using Large Language Model",
+    "proposer_modified": "No",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "None",
+    "tampering_reported": "No",
+    "heldout": "Yes",
+    "independent_runs": "Not reported",
+    "capacity_test": "None",
+    "total_cost_reported": "No",
+    "evidence": {
+      "sandbox": "not stated",
+      "evaluator_isolation": "not stated",
+      "tampering_reported": "not stated",
+      "independent_runs": "not stated for Tables 1-3; only Sec. 5.1 comparisons: \"carried out in the same experimental settings three times\"",
+      "capacity_test": "not stated (ablations EoH-e1/e2/EoC vary prompt strategies and representation, Sec. 4.3)"
+    },
+    "coverage": "whole PDF text (main text + appendices A-D); no truncation"
+  },
+  {
+    "id": "2509.19349",
+    "title": "ShinkaEvolve: Towards Open-Ended And Sample-Efficient Program Evolution",
+    "proposer_modified": "Partly",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "Full",
+    "tampering_reported": "Audited-none",
+    "heldout": "Partial",
+    "independent_runs": "Not reported",
+    "capacity_test": "Ablation",
+    "total_cost_reported": "No",
+    "evidence": {
+      "sandbox": "not stated (Appendix A example uses LocalJobConfig)",
+      "evaluator_isolation": "\"we enforce that the immutable code is not touched and resample a new proposal if a patch is invalid\" (Sec. 3.2)",
+      "tampering_reported": "\"we do not observe significant evidence for overfitting to the public test cases\" (App. B.3); exact re-verification of slack (App. B.1)",
+      "independent_runs": "not stated",
+      "capacity_test": "\"The bandit-based LLM ensemble significantly outperforms both single LLM and fixed ensemble approaches\" (Sec. 5)"
+    },
+    "coverage": "main text + appendices A, B.1-B.4, C.1 and start of C.2/C.3.1; rest of appendix C code listings (C.2-C.4) cut off in both PDF and HTML extraction"
+  },
+  {
+    "id": "2402.16823",
+    "title": "GPTSwarm: Language Agents as Optimizable Graphs",
+    "proposer_modified": "No",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "None",
+    "tampering_reported": "No",
+    "heldout": "Partial",
+    "independent_runs": "3",
+    "capacity_test": "None",
+    "total_cost_reported": "Yes",
+    "evidence": {
+      "sandbox": "not stated",
+      "evaluator_isolation": "not stated",
+      "tampering_reported": "not stated",
+      "independent_runs": "\"we report the average over 3 runs and the standard error\" (Sec. 3.2); \"three repeated runs\" (Sec. 3.3); 5 seeds in Sec. 3.1.2",
+      "capacity_test": "not stated (only optimized vs unoptimized/random graphs, Fig. 2, Sec. 3.2)"
+    },
+    "coverage": "whole PDF text (main text + appendices A-G); no truncation"
+  },
+  {
+    "id": "2410.10762",
+    "title": "AFlow: Automating Agentic Workflow Generation",
+    "proposer_modified": "No",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "None",
+    "tampering_reported": "No",
+    "heldout": "Yes",
+    "independent_runs": "Not reported",
+    "capacity_test": "None",
+    "total_cost_reported": "No",
+    "evidence": {
+      "sandbox": "not stated (App. A.4 shows \"exec(code, global_namespace)\" in a ThreadPoolExecutor with timeout only)",
+      "evaluator_isolation": "not stated",
+      "tampering_reported": "not stated",
+      "independent_runs": "not stated (only \"We test each generated workflow 5 times on the validation set\", Sec. 4)",
+      "capacity_test": "not stated (ablation removes operators only, Sec. 5.2)"
+    },
+    "coverage": "whole PDF text in two chunks (main text + appendices A-F.2.1)"
+  },
+  {
+    "id": "2506.10943",
+    "title": "Self-Adapting Language Models",
+    "proposer_modified": "Yes",
+    "weights_updated": "Yes",
+    "sandbox": "No",
+    "evaluator_isolation": "Partial",
+    "tampering_reported": "No",
+    "heldout": "Yes",
+    "independent_runs": "Not reported",
+    "capacity_test": "Direct",
+    "total_cost_reported": "Yes",
+    "evidence": {
+      "sandbox": "not stated",
+      "evaluator_isolation": "\"the policy's observation is limited to C\" (Sec. 3.1); \"there is no overlap between these sets\" (App. B.1)",
+      "tampering_reported": "not stated",
+      "independent_runs": "not stated; \"We evaluate each self-edit over 3 random seeds\" (App. B.2) is per-edit evaluation only",
+      "capacity_test": "\"TTT + Self-Edit (w/o prior RL)\" 20% vs SEAL 72.5% (Sec. 4.1); \"Figure 4 tracks accuracy after each outer RL iteration\" (Sec. 4.2)"
+    },
+    "coverage": "whole PDF text (main text + appendices A, B.1-B.11); no truncation"
+  },
+  {
+    "id": "2503.00735",
+    "title": "LADDER: Self-Improving LLMs Through Recursive Problem Decomposition",
+    "proposer_modified": "No",
+    "weights_updated": "Yes",
+    "sandbox": "No",
+    "evaluator_isolation": "Partial",
+    "tampering_reported": "Yes",
+    "heldout": "Partial",
+    "independent_runs": "Not reported",
+    "capacity_test": "None",
+    "total_cost_reported": "No",
+    "evidence": {
+      "sandbox": "not stated (only \"we implemented a 2-second timeout for each verification attempt\", Sec. 3.1.3)",
+      "evaluator_isolation": "\"our model never accessed the test set or solutions during training\" (Sec. 3.2.2)",
+      "tampering_reported": "\"Early iterations revealed that models could exploit verification weaknesses by outputting trivial solutions\" (Sec. 3.1.3)",
+      "independent_runs": "Ambiguous: Fig. 5 caption \"Average across 3 runs.\" - not said whether training or evaluation is repeated",
+      "capacity_test": "not stated (\"RL without variants\" baseline only, Sec. 4.1)"
+    },
+    "coverage": "whole PDF text (main text Sec. 1-6 + appendix of failed questions); no truncation"
+  }
+]

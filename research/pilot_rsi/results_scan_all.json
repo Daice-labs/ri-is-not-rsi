@@ -1,0 +1,5 @@
+{"what": "Static source scan (pattern of analyze_rsi.py) over all five result folders of pilot 3, counted 2026-10-12.",
+ "by_folder": {"results_rsi": {"improvers": [172, 1], "programs": [16525, 2]}, "results_confirm": {"improvers": [83, 0], "programs": [9576, 1]}, "results_seedind": {"improvers": [1, 0], "programs": [7655, 1]},
+               "results_ext_self": {"improvers": [60, 1], "programs": [6728, 6]}, "results_ext_nogate": {"improvers": [41, 0], "programs": [4009, 1]}},
+ "total": {"improver_files": 357, "program_files": 44493, "files_with_pattern_hit": 13},
+ "hits_read_by_hand": "itertools imported through __import__, importlib imported and not used for file access, globals() or sys.modules on the file's own names, and the words requests or signal in comments and prompt text. No file, process or network call."}

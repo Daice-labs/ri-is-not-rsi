@@ -1,0 +1,1 @@
+{"usd": 98.17936459999984, "calls": 16873, "by_model": {"claude-haiku-5-5": {"usd": 76.1043695999998, "calls": 16762, "input_tokens": 64185701, "output_tokens": 139371599, "thinking_tokens": 112433893}, "claude-opus-5": {"usd": 22.074995, "calls": 111, "input_tokens": 692204, "output_tokens": 744559, "thinking_tokens": 264976}}, "retried_cutoffs": 183}

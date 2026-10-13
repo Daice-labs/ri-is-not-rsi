@@ -1,0 +1,35 @@
+\documentclass[border=3pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{newtxtext}
+\usepackage{amsmath,amssymb}
+\usepackage{newtxmath}
+\usepackage{tikz,pgfplots,graphicx}
+\pgfplotsset{compat=1.15}
+\usetikzlibrary{arrows.meta}
+\tikzset{box/.style={draw,rounded corners=3pt,line width=0.7pt,align=center,inner sep=5pt,font=\small,text width=4.6cm,minimum height=1.05cm},arr/.style={-{Latex[length=2.2mm]},line width=0.7pt},lab/.style={font=\small\bfseries},note/.style={font=\small\itshape}}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[box, text width=6.4cm] (l0) at (-3.9,0) {\textbf{arXiv listing search}\\ 26 queries, 655 hits};
+\node[box, text width=6.4cm] (l1) at (-3.9,-1.75) {377 records\\ after removing duplicates};
+\node[box, text width=6.4cm] (l2) at (-3.9,-3.5) {197 abstracts screened};
+\node[box, text width=6.4cm] (l3) at (-3.9,-5.25) {61 full texts assessed};
+\node[box, text width=6.4cm] (l4) at (-3.9,-7.0) {31 included};
+\draw[arr] (l0) -- (l1);
+\draw[arr] (l1) -- node[right, font=\footnotesize] {180 excluded on title} (l2);
+\draw[arr] (l2) -- node[right, font=\footnotesize] {136 excluded} (l3);
+\draw[arr] (l3) -- node[right, font=\footnotesize] {30 excluded} (l4);
+\node[box, text width=6.4cm] (r0) at (3.9,0) {\textbf{Reference lists}\\ 4 surveys and 35 included papers, 1,083 arXiv identifiers};
+\node[box, text width=6.4cm] (r1) at (3.9,-1.75) {276 records\\ matching the title filter, not already found};
+\node[box, text width=6.4cm] (r2) at (3.9,-3.5) {68 abstracts screened};
+\node[box, text width=6.4cm] (r3) at (3.9,-5.25) {24 full texts assessed};
+\node[box, text width=6.4cm] (r4) at (3.9,-7.0) {9 included};
+\draw[arr] (r0) -- (r1);
+\draw[arr] (r1) -- node[right, font=\footnotesize] {205 excluded on title} (r2);
+\draw[arr] (r2) -- node[right, font=\footnotesize, align=left] {47 excluded;\\ 3 sent directly} (r3);
+\draw[arr] (r3) -- node[right, font=\footnotesize] {15 excluded} (r4);
+\node[box, text width=8.4cm] (z) at (0,-9.0) {\textbf{41 systems}, with 1 added by hand\\ 28 recursively self-improving, 13 partial};
+\draw[arr] (l4.south) -- ++(0,-0.45) -| ([xshift=-0.7cm]z.north);
+\draw[arr] (r4.south) -- ++(0,-0.45) -| ([xshift=0.7cm]z.north);
+\end{tikzpicture}
+\end{document}

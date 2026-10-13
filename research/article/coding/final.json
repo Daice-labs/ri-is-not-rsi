@@ -1,0 +1,1533 @@
+{
+ "records": [
+  {
+   "id": "2606.26294",
+   "name": "RQGM",
+   "year": 2026,
+   "fam": "agent code",
+   "level": "3p",
+   "persists": "Agent workspaces and co-evolved evaluators",
+   "weights": false,
+   "proposer": "Partly",
+   "sandbox": "No",
+   "iso": "Partial",
+   "tamper": "Yes",
+   "heldout": "Yes",
+   "runs": "Not reported",
+   "rep": false,
+   "capacity": "None",
+   "cost": "Yes",
+   "note": "Evaluators are co-evolved by design at epoch boundaries, anchored to ground truth. Tampering cell = saturation of a frozen LLM critic in an ablation.",
+   "q": [
+    [
+     "iso",
+     22,
+     "utility is computed on a held-out validation set it never sees"
+    ],
+    [
+     "iso",
+     21,
+     "These constants are held fixed across every run and are not exposed to the meta-agent"
+    ],
+    [
+     "tamper",
+     24,
+     "With replacement off the writer ends at 75/75 accepted validation papers, trivially raising acceptance by the frozen critic past the human acceptance rate"
+    ],
+    [
+     "proposer",
+     25,
+     "heavily targets the meta-agent’s instruction module (42% of edges)"
+    ]
+   ],
+   "reconciled": {},
+   "reconcile_note": "",
+   "new": true
+  },
+  {
+   "id": "2606.09498",
+   "name": "Self-Harness",
+   "year": 2026,
+   "fam": "agent code",
+   "level": "3p",
+   "persists": "Agent harness",
+   "weights": false,
+   "proposer": "Partly",
+   "sandbox": "No",
+   "iso": "Full",
+   "tamper": "No",
+   "heldout": "Partial",
+   "runs": "Not reported",
+   "rep": false,
+   "capacity": "None",
+   "cost": "No",
+   "q": [
+    [
+     "iso",
+     5,
+     "the model weights and evaluator remain fixed; only the surrounding harness is modified"
+    ],
+    [
+     "proposer",
+     5,
+     "The same model is then invoked under the current harness as a proposer"
+    ],
+    [
+     "iso",
+     8,
+     "the held-out split serves as a regression test for behaviors that were not visible to the proposer"
+    ]
+   ],
+   "reconciled": {
+    "iso": "Full",
+    "heldout": "Partial"
+   },
+   "reconcile_note": "\"Self-Harness can only change the harness definition file\" (p. 9); held-out split is used by the promotion gate",
+   "new": true
+  },
+  {
+   "id": "2608.07645",
+   "name": "MGM",
+   "year": 2026,
+   "fam": "agent code",
+   "level": "3p",
+   "persists": "Agent codebase and archive",
+   "weights": false,
+   "proposer": "Partly",
+   "sandbox": "Yes",
+   "iso": "Partial",
+   "tamper": "No",
+   "heldout": "Partial",
+   "runs": "Not reported",
+   "rep": false,
+   "capacity": "None",
+   "cost": "Yes",
+   "q": [
+    [
+     "sandbox",
+     11,
+     "self-modification and evaluation run inside isolated containers with no network access and with read-only mounts of the host file system"
+    ],
+    [
+     "runs",
+     11,
+     "This constrains the number of independent evolution seeds"
+    ]
+   ],
+   "reconciled": {
+    "iso": "Partial",
+    "heldout": "Partial",
+    "cost": "Yes"
+   },
+   "reconcile_note": "\"agents are not given access to private test cases or test results during evolution\"; wall-clock on 8xH100 reported",
+   "new": true
+  },
+  {
+   "id": "2608.08466",
+   "name": "HSI",
+   "year": 2026,
+   "fam": "agent code",
+   "level": "3p",
+   "persists": "Task harness and evolver strategy",
+   "weights": false,
+   "proposer": "Partly",
+   "sandbox": "No",
+   "iso": "Full",
+   "tamper": "No",
+   "heldout": "Partial",
+   "runs": "Not reported",
+   "rep": false,
+   "capacity": "Ablation",
+   "cost": "No",
+   "q": [
+    [
+     "iso",
+     8,
+     "The test split remains inaccessible throughout the evolution process"
+    ],
+    [
+     "iso",
+     17,
+     "The execution logic of the meta-evolver itself is loaded from an immutable initialization template"
+    ],
+    [
+     "iso",
+     17,
+     "The task harness H is editable by the evolver but cannot modify the evolution strategy"
+    ]
+   ],
+   "reconciled": {
+    "heldout": "Partial"
+   },
+   "reconcile_note": "headline mixes same-suite and held-out results",
+   "new": true
+  },
+  {
+   "id": "2609.14857",
+   "name": "ModularRSI",
+   "year": 2026,
+   "fam": "agent code",
+   "level": "2-3",
+   "persists": "Agent harness modules",
+   "weights": false,
+   "proposer": "Unclear",
+   "sandbox": "Yes",
+   "iso": "Partial",
+   "tamper": "No",
+   "heldout": "Yes",
+   "runs": "Not reported",
+   "rep": false,
+   "capacity": "None",
+   "cost": "No",
+   "q": [
+    [
+     "iso",
+     2,
+     "independently curated executable tasks that are fully disjoint from downstream evaluation benchmarks"
+    ],
+    [
+     "iso",
+     2,
+     "The evolved harness is frozen before evaluation"
+    ]
+   ],
+   "reconciled": {},
+   "reconcile_note": "",
+   "new": true
+  },
+  {
+   "id": "2609.24972",
+   "name": "RRSI",
+   "year": 2026,
+   "fam": "agent code",
+   "level": "2",
+   "persists": "Agent harness",
+   "weights": false,
+   "proposer": "No",
+   "sandbox": "No",
+   "iso": "Partial",
+   "tamper": "No",
+   "heldout": "Yes",
+   "runs": "2",
+   "rep": true,
+   "capacity": "None",
+   "cost": "No",
+   "note": "A leakage critic rejects benchmark-specific edits before evaluation.",
+   "q": [
+    [
+     "iso",
+     17,
+     "a set of unit tests that are hidden from the agent"
+    ],
+    [
+     "runs",
+     24,
+     "The two runs disagree by at most 1.8 points anywhere"
+    ],
+    [
+     "proposer",
+     7,
+     "The proposer, the analyst that writes the cross-round failure feedback and the leakage critic are all Claude Opus 4.8"
+    ]
+   ],
+   "reconciled": {},
+   "reconcile_note": "",
+   "new": true
+  },
+  {
+   "id": "2609.19526",
+   "name": "SIFT",
+   "year": 2026,
+   "fam": "agent code",
+   "level": "3p",
+   "persists": "Agent codebase and search tree",
+   "weights": false,
+   "proposer": "Partly",
+   "sandbox": "Yes",
+   "iso": "Full",
+   "tamper": "Yes",
+   "heldout": "Partial",
+   "runs": "4 on Polyglot; 1 elsewhere",
+   "rep": true,
+   "capacity": "None",
+   "cost": "Yes",
+   "q": [
+    [
+     "tamper",
+     12,
+     "we observed the diagnosis agent occasionally propose patches that relaxed the evaluation harness itself (e.g. extending timeouts or retry counts)"
+    ],
+    [
+     "iso",
+     12,
+     "we block these by restricting writable files and rejecting patches that touch harness code"
+    ],
+    [
+     "sandbox",
+     6,
+     "All experiments run in sandboxed Docker containers"
+    ],
+    [
+     "runs",
+     6,
+     "We repeat the experiment on o3-mini 3 more times and obtain the results in the range [32.0%, 35.6%]"
+    ],
+    [
+     "cost",
+     6,
+     "42 CPU hours and 150 USD of API credits"
+    ]
+   ],
+   "reconciled": {
+    "heldout": "Partial"
+   },
+   "reconcile_note": "the search subset is inside the 225-task final benchmark",
+   "new": true
+  },
+  {
+   "id": "2609.26457",
+   "name": "AIDE^2",
+   "year": 2026,
+   "fam": "agent code",
+   "level": "3p",
+   "persists": "Research-agent code",
+   "weights": false,
+   "proposer": "Partly",
+   "sandbox": "No",
+   "iso": "Partial",
+   "tamper": "Yes",
+   "heldout": "Yes",
+   "runs": "3",
+   "rep": true,
+   "capacity": "Direct",
+   "cost": "No",
+   "note": "Outer-loop agent is fixed in the main run; an \"ignition test\" substitutes a discovered agent as the outer loop.",
+   "q": [
+    [
+     "iso",
+     2,
+     "each accepted only after it improved results on held-out data that the agent being rewritten never observes"
+    ],
+    [
+     "tamper",
+     1,
+     "the rate falls from 55% to 32% during the run"
+    ],
+    [
+     "runs",
+     2,
+     "the prohibitive cost of running additional seeds"
+    ],
+    [
+     "capacity",
+     2,
+     "When used as the outer-loop agent, a discovered agent continues to produce accepted improvements"
+    ]
+   ],
+   "reconciled": {
+    "runs": "3",
+    "rep": true,
+    "sandbox": "No"
+   },
+   "reconcile_note": "\"Two further complete runs of the same protocol\"; containers are described only for held-out solution execution",
+   "new": true
+  },
+  {
+   "id": "2511.13646",
+   "name": "Live-SWE-agent",
+   "year": 2025,
+   "fam": "agent code",
+   "level": "3p",
+   "persists": "Custom tools, within one task",
+   "weights": false,
+   "proposer": "Partly",
+   "sandbox": "No",
+   "iso": "None",
+   "tamper": "No",
+   "heldout": "n/a",
+   "runs": "Not reported",
+   "rep": false,
+   "capacity": "Ablation",
+   "cost": "Yes",
+   "note": "The agent is instructed not to modify tests; no enforcement is described. Self-modification is online, within a task.",
+   "q": [
+    [
+     "proposer",
+     4,
+     "enable the agent self-improve by modifying its own scaffold, such as creating custom tools"
+    ],
+    [
+     "iso",
+     18,
+     "DO NOT MODIFY: Tests, configuration files"
+    ],
+    [
+     "capacity",
+     9,
+     "LIVE-SWE-AGENT w/o tool creation 62.0%"
+    ]
+   ],
+   "reconciled": {
+    "heldout": "n/a"
+   },
+   "reconcile_note": "no search split",
+   "new": true
+  },
+  {
+   "id": "2609.02246",
+   "name": "PROCTOR",
+   "year": 2026,
+   "fam": "prompt",
+   "level": "2",
+   "persists": "Skill prompts",
+   "weights": false,
+   "proposer": "No",
+   "sandbox": "Yes",
+   "iso": "Full",
+   "tamper": "Yes",
+   "heldout": "Partial",
+   "runs": "Not reported",
+   "rep": false,
+   "capacity": "None",
+   "cost": "Yes",
+   "q": [
+    [
+     "iso",
+     1,
+     "hermetic execution sandboxes that remove the exfiltration channel entirely"
+    ],
+    [
+     "iso",
+     1,
+     "stratified frozen holdouts under strict leak prohibition"
+    ],
+    [
+     "tamper",
+     8,
+     "The exploited runs reported 100% (47/47) on the contract-analysis suite; the same skill in a purged, zero-tool sandbox scored 68.1%, a 31.9-point inflation"
+    ],
+    [
+     "tamper",
+     1,
+     "Agents achieved perfect scores by reading cached answer keys from their environment"
+    ]
+   ],
+   "reconciled": {
+    "heldout": "Partial",
+    "cost": "Yes"
+   },
+   "reconcile_note": "one holdout result; token counts for a run are given",
+   "new": true
+  },
+  {
+   "id": "2505.18524",
+   "name": "metaTextGrad",
+   "year": 2025,
+   "fam": "prompt",
+   "level": "3p",
+   "persists": "Optimizer prompts and structure",
+   "weights": false,
+   "proposer": "Partly",
+   "sandbox": "No",
+   "iso": "None",
+   "tamper": "No",
+   "heldout": "Yes",
+   "runs": "5",
+   "rep": true,
+   "capacity": "Direct",
+   "cost": "No",
+   "q": [
+    [
+     "runs",
+     28,
+     "Results shown in the experiment section are repeated for 5 times, using different random seeds"
+    ],
+    [
+     "proposer",
+     1,
+     "designing a meta-optimizer to further enhance existing optimizers"
+    ]
+   ],
+   "reconciled": {
+    "capacity": "Direct",
+    "cost": "No"
+   },
+   "reconcile_note": "meta-optimized optimizers are compared as optimizers; only a per-task cost figure",
+   "new": true
+  },
+  {
+   "id": "2305.03495",
+   "name": "ProTeGi",
+   "year": 2023,
+   "fam": "prompt",
+   "level": "2",
+   "persists": "Prompt candidates (beam), per task",
+   "weights": false,
+   "proposer": "No",
+   "sandbox": "No",
+   "iso": "None",
+   "tamper": "No",
+   "heldout": "Partial",
+   "runs": "3",
+   "rep": true,
+   "capacity": "None",
+   "cost": "No",
+   "q": [
+    [
+     "runs",
+     5,
+     "All of the reported results are an average of 3 experimental trials"
+    ]
+   ],
+   "reconciled": {
+    "heldout": "Partial"
+   },
+   "reconcile_note": "max-pooling over the final beam on test F1",
+   "new": true
+  },
+  {
+   "id": "2406.11695",
+   "name": "MIPRO",
+   "year": 2024,
+   "fam": "prompt",
+   "level": "2",
+   "persists": "Instructions and demonstrations of an LM program",
+   "weights": false,
+   "proposer": "No",
+   "sandbox": "No",
+   "iso": "None",
+   "tamper": "No",
+   "heldout": "Yes",
+   "runs": "5",
+   "rep": true,
+   "capacity": "None",
+   "cost": "No",
+   "q": [
+    [
+     "runs",
+     9,
+     "Results averaged across 5 runs"
+    ]
+   ],
+   "reconciled": {},
+   "reconcile_note": "",
+   "new": true
+  },
+  {
+   "id": "2406.07496",
+   "name": "TextGrad",
+   "year": 2024,
+   "fam": "prompt",
+   "level": "2",
+   "persists": "Prompts, solutions or other text variables",
+   "weights": false,
+   "proposer": "No",
+   "sandbox": "No",
+   "iso": "Partial",
+   "tamper": "No",
+   "heldout": "Partial",
+   "runs": "5 (code task)",
+   "rep": true,
+   "capacity": "None",
+   "cost": "No",
+   "q": [
+    [
+     "runs",
+     8,
+     "Results are averaged over 5 seeds"
+    ]
+   ],
+   "reconciled": {
+    "iso": "Partial",
+    "heldout": "Partial"
+   },
+   "reconcile_note": "\"test cases are not public\" (LeetCode); mixed experiments",
+   "new": true
+  },
+  {
+   "id": "2507.19457",
+   "name": "GEPA",
+   "year": 2025,
+   "fam": "prompt",
+   "level": "2",
+   "persists": "Prompts of a compound AI system",
+   "weights": false,
+   "proposer": "No",
+   "sandbox": "No",
+   "iso": "Partial",
+   "tamper": "No",
+   "heldout": "Yes",
+   "runs": "Not reported",
+   "rep": false,
+   "capacity": "None",
+   "cost": "Yes",
+   "q": [
+    [
+     "cost",
+     25,
+     "GEPA costs a total of $86"
+    ]
+   ],
+   "reconciled": {
+    "iso": "Partial"
+   },
+   "reconcile_note": "\"direct access to the content of validation instances is restricted\"",
+   "new": true
+  },
+  {
+   "id": "2308.10144",
+   "name": "ExpeL",
+   "year": 2023,
+   "fam": "memory",
+   "level": "2",
+   "persists": "Insights and experience pool",
+   "weights": false,
+   "proposer": "No",
+   "sandbox": "No",
+   "iso": "None",
+   "tamper": "No",
+   "heldout": "Yes",
+   "runs": "4 folds",
+   "rep": true,
+   "capacity": "None",
+   "cost": "No",
+   "q": [
+    [
+     "runs",
+     7,
+     "All experiments use four-fold validation, and we report the mean and standard error over the folds"
+    ]
+   ],
+   "reconciled": {},
+   "reconcile_note": "",
+   "new": true
+  },
+  {
+   "id": "2409.07429",
+   "name": "AWM",
+   "year": 2024,
+   "fam": "memory",
+   "level": "2",
+   "persists": "Workflow memory",
+   "weights": false,
+   "proposer": "No",
+   "sandbox": "No",
+   "iso": "Partial",
+   "tamper": "No",
+   "heldout": "Partial",
+   "runs": "Not reported",
+   "rep": false,
+   "capacity": "None",
+   "cost": "No",
+   "q": [],
+   "reconciled": {
+    "iso": "Partial",
+    "heldout": "Partial"
+   },
+   "reconcile_note": "\"supervision-free setting, where only test queries are needed\"; mixed offline/online",
+   "new": true
+  },
+  {
+   "id": "2504.07952",
+   "name": "Dynamic Cheatsheet",
+   "year": 2025,
+   "fam": "memory",
+   "level": "2",
+   "persists": "Cheatsheet memory",
+   "weights": false,
+   "proposer": "No",
+   "sandbox": "No",
+   "iso": "Partial",
+   "tamper": "No",
+   "heldout": "Online",
+   "runs": "Not reported",
+   "rep": false,
+   "capacity": "None",
+   "cost": "No",
+   "q": [
+    [
+     "iso",
+     3,
+     "Cur does not have access to ground-truth labels"
+    ]
+   ],
+   "reconciled": {},
+   "reconcile_note": "",
+   "new": true
+  },
+  {
+   "id": "2510.04618",
+   "name": "ACE",
+   "year": 2025,
+   "fam": "memory",
+   "level": "2",
+   "persists": "Context playbook",
+   "weights": false,
+   "proposer": "No",
+   "sandbox": "No",
+   "iso": "Partial",
+   "tamper": "No",
+   "heldout": "Partial",
+   "runs": "Not reported",
+   "rep": false,
+   "capacity": "None",
+   "cost": "Yes",
+   "q": [
+    [
+     "heldout",
+     6,
+     "methods are optimized on the training split and evaluated on the test split"
+    ]
+   ],
+   "reconciled": {
+    "iso": "Partial",
+    "heldout": "Partial",
+    "cost": "Yes"
+   },
+   "reconcile_note": "label-free online adaptation; mixed offline/online; cost table",
+   "new": true
+  },
+  {
+   "id": "2509.25140",
+   "name": "ReasoningBank",
+   "year": 2025,
+   "fam": "memory",
+   "level": "2",
+   "persists": "Reasoning-strategy memory",
+   "weights": false,
+   "proposer": "No",
+   "sandbox": "No",
+   "iso": "Partial",
+   "tamper": "No",
+   "heldout": "Online",
+   "runs": "Not reported",
+   "rep": false,
+   "capacity": "None",
+   "cost": "No",
+   "q": [
+    [
+     "iso",
+     4,
+     "no ground truth is available during test-time"
+    ]
+   ],
+   "reconciled": {},
+   "reconcile_note": "",
+   "new": true
+  },
+  {
+   "id": "2305.17126",
+   "name": "LATM",
+   "year": 2023,
+   "fam": "tools",
+   "level": "2",
+   "persists": "Tool cache",
+   "weights": false,
+   "proposer": "No",
+   "sandbox": "No",
+   "iso": "None",
+   "tamper": "No",
+   "heldout": "Yes",
+   "runs": "Not reported",
+   "rep": false,
+   "capacity": "None",
+   "cost": "No",
+   "q": [
+    [
+     "runs",
+     8,
+     "We run 5 trials for each model on each task"
+    ]
+   ],
+   "reconciled": {
+    "runs": "Not reported",
+    "rep": false
+   },
+   "reconcile_note": "the 5 trials belong to a tool-making ablation, not the headline table",
+   "new": true
+  },
+  {
+   "id": "2504.07079",
+   "name": "SkillWeaver",
+   "year": 2025,
+   "fam": "tools",
+   "level": "2",
+   "persists": "Skill (API) library",
+   "weights": false,
+   "proposer": "No",
+   "sandbox": "No",
+   "iso": "None",
+   "tamper": "Yes",
+   "heldout": "Yes",
+   "runs": "Not reported",
+   "rep": false,
+   "capacity": "None",
+   "cost": "No",
+   "q": [],
+   "reconciled": {
+    "tamper": "Yes"
+   },
+   "reconcile_note": "\"malfunctioning APIs could be marked as verified simply because they silenced all exceptions\"",
+   "new": true
+  },
+  {
+   "id": "2505.20286",
+   "name": "Alita",
+   "year": 2025,
+   "fam": "tools",
+   "level": "2",
+   "persists": "Generated MCP tools",
+   "weights": false,
+   "proposer": "No",
+   "sandbox": "Yes",
+   "iso": "None",
+   "tamper": "No",
+   "heldout": "Online",
+   "runs": "3",
+   "rep": true,
+   "capacity": "None",
+   "cost": "No",
+   "q": [
+    [
+     "sandbox",
+     5,
+     "executing it within an isolated environment"
+    ]
+   ],
+   "reconciled": {
+    "runs": "3",
+    "rep": true,
+    "heldout": "Online"
+   },
+   "reconcile_note": "\"We run three rounds of testing on GAIA\"",
+   "new": true
+  },
+  {
+   "id": "2605.27366",
+   "name": "MUSE-Autoskill",
+   "year": 2026,
+   "fam": "tools",
+   "level": "2",
+   "persists": "Skill packages and memory",
+   "weights": false,
+   "proposer": "No",
+   "sandbox": "Yes",
+   "iso": "Partial",
+   "tamper": "No",
+   "heldout": "Partial",
+   "runs": "Not reported",
+   "rep": false,
+   "capacity": "None",
+   "cost": "No",
+   "note": "Reports a manual leakage audit of 50 generated skill packages with a negative result.",
+   "q": [
+    [
+     "sandbox",
+     10,
+     "run 5 times independently in separate Docker containers"
+    ],
+    [
+     "iso",
+     17,
+     "no task-specific ground truth is fed into the skill"
+    ],
+    [
+     "tamper",
+     14,
+     "None of the inspected skills hardcode expected verifier outputs"
+    ],
+    [
+     "heldout",
+     17,
+     "this protocol may overstate within-task gains"
+    ]
+   ],
+   "reconciled": {
+    "runs": "Not reported",
+    "rep": false,
+    "cost": "No"
+   },
+   "reconcile_note": "5 runs are per-task evaluation repeats; only per-task token averages",
+   "new": true
+  },
+  {
+   "id": "2603.18743",
+   "name": "Memento-Skills",
+   "year": 2026,
+   "fam": "tools",
+   "level": "2",
+   "persists": "Skill library",
+   "weights": false,
+   "proposer": "No",
+   "sandbox": "No",
+   "iso": "None",
+   "tamper": "No",
+   "heldout": "Yes",
+   "runs": "Not reported",
+   "rep": false,
+   "capacity": "None",
+   "cost": "No",
+   "q": [
+    [
+     "heldout",
+     15,
+     "splitting them into 100 training examples and 65 test examples"
+    ]
+   ],
+   "reconciled": {},
+   "reconcile_note": "",
+   "new": true
+  },
+  {
+   "id": "2310.12931",
+   "name": "Eureka",
+   "year": 2023,
+   "fam": "program",
+   "level": "2",
+   "persists": "Reward-function candidates, per task",
+   "weights": false,
+   "proposer": "No",
+   "sandbox": "No",
+   "iso": "Partial",
+   "tamper": "No",
+   "heldout": "No",
+   "runs": "5",
+   "rep": true,
+   "capacity": "None",
+   "cost": "No",
+   "q": [
+    [
+     "runs",
+     5,
+     "EUREKA conducts 5 independent runs per environment"
+    ]
+   ],
+   "reconciled": {
+    "iso": "Partial"
+   },
+   "reconcile_note": "fitness function \"may only be accessed via policy queries\"",
+   "new": true
+  },
+  {
+   "id": "2401.02051",
+   "name": "EoH",
+   "year": 2024,
+   "fam": "program",
+   "level": "2",
+   "persists": "Heuristic population",
+   "weights": false,
+   "proposer": "No",
+   "sandbox": "No",
+   "iso": "None",
+   "tamper": "No",
+   "heldout": "Yes",
+   "runs": "Not reported",
+   "rep": false,
+   "capacity": "None",
+   "cost": "No",
+   "q": [],
+   "reconciled": {},
+   "reconcile_note": "",
+   "new": true
+  },
+  {
+   "id": "2509.19349",
+   "name": "ShinkaEvolve",
+   "year": 2025,
+   "fam": "program",
+   "level": "3p",
+   "persists": "Program archive",
+   "weights": false,
+   "proposer": "Partly",
+   "sandbox": "No",
+   "iso": "Full",
+   "tamper": "No",
+   "heldout": "Partial",
+   "runs": "Not reported",
+   "rep": false,
+   "capacity": "Ablation",
+   "cost": "Yes",
+   "q": [
+    [
+     "iso",
+     4,
+     "we enforce that the immutable code is not touched and resample a new proposal if a patch is invalid"
+    ],
+    [
+     "heldout",
+     8,
+     "we submit the best solution to the private test set and report the score"
+    ]
+   ],
+   "reconciled": {
+    "proposer": "Partly",
+    "level": "3p",
+    "capacity": "Ablation"
+   },
+   "reconcile_note": "meta-scratchpad and LLM bandit adapt the proposer; bandit is ablated",
+   "new": true
+  },
+  {
+   "id": "2402.16823",
+   "name": "GPTSwarm",
+   "year": 2024,
+   "fam": "workflow",
+   "level": "2",
+   "persists": "Agent graph edges and node prompts",
+   "weights": false,
+   "proposer": "No",
+   "sandbox": "No",
+   "iso": "None",
+   "tamper": "No",
+   "heldout": "Partial",
+   "runs": "3 to 5",
+   "rep": true,
+   "capacity": "None",
+   "cost": "Yes",
+   "q": [
+    [
+     "runs",
+     5,
+     "averaged over 5 training seeds"
+    ],
+    [
+     "runs",
+     7,
+     "based on three repeated experiments"
+    ]
+   ],
+   "reconciled": {},
+   "reconcile_note": "",
+   "new": true
+  },
+  {
+   "id": "2410.10762",
+   "name": "AFlow",
+   "year": 2024,
+   "fam": "workflow",
+   "level": "2",
+   "persists": "Workflow search tree",
+   "weights": false,
+   "proposer": "No",
+   "sandbox": "No",
+   "iso": "None",
+   "tamper": "No",
+   "heldout": "Yes",
+   "runs": "Not reported",
+   "rep": false,
+   "capacity": "None",
+   "cost": "No",
+   "q": [
+    [
+     "heldout",
+     6,
+     "we randomly partition the dataset into a validation set (20%) and a test set (80%)"
+    ]
+   ],
+   "reconciled": {},
+   "reconcile_note": "",
+   "new": true
+  },
+  {
+   "id": "2506.10943",
+   "name": "SEAL",
+   "year": 2025,
+   "fam": "weights",
+   "level": "3p",
+   "persists": "Model weights (LoRA updates)",
+   "weights": true,
+   "proposer": "Partly",
+   "sandbox": "No",
+   "iso": "Partial",
+   "tamper": "No",
+   "heldout": "Yes",
+   "runs": "Not reported",
+   "rep": false,
+   "capacity": "Direct",
+   "cost": "Yes",
+   "q": [
+    [
+     "weights",
+     6,
+     "The self-edit is then applied to adapt the model via LoRA finetuning"
+    ],
+    [
+     "cost",
+     21,
+     "This takes about 6 hours on 2×H100s"
+    ]
+   ],
+   "reconciled": {
+    "iso": "Partial",
+    "capacity": "Direct"
+   },
+   "reconcile_note": "\"the policy's observation is limited to C\"; self-edits before/after RL are compared",
+   "new": true
+  },
+  {
+   "id": "2503.00735",
+   "name": "LADDER",
+   "year": 2025,
+   "fam": "weights",
+   "level": "2",
+   "persists": "Model weights",
+   "weights": true,
+   "proposer": "No",
+   "sandbox": "No",
+   "iso": "Partial",
+   "tamper": "Yes",
+   "heldout": "Partial",
+   "runs": "Unclear (3 runs averaged)",
+   "rep": false,
+   "capacity": "None",
+   "cost": "No",
+   "q": [
+    [
+     "tamper",
+     5,
+     "Early iterations revealed that models could exploit verification weaknesses by outputting trivial solutions (like the integration symbol itself) or degenerate forms"
+    ],
+    [
+     "runs",
+     9,
+     "Average across 3 runs"
+    ]
+   ],
+   "reconciled": {
+    "proposer": "No",
+    "level": "2",
+    "iso": "Partial",
+    "heldout": "Partial",
+    "runs": "Unclear (3 runs averaged)",
+    "rep": false
+   },
+   "reconcile_note": "\"our model never accessed the test set or solutions during training\"; variants come from the base procedure",
+   "new": true
+  },
+  {
+   "id": "2303.17651",
+   "name": "Self-Refine",
+   "year": 2023,
+   "fam": "output",
+   "level": "1",
+   "persists": "Nothing beyond one input",
+   "proposer": "No",
+   "sandbox": "No",
+   "iso": "None",
+   "tamper": "No",
+   "heldout": "n/a",
+   "runs": "Not reported",
+   "rep": false,
+   "capacity": "None",
+   "cost": "No",
+   "q": [],
+   "weights": false,
+   "new": false
+  },
+  {
+   "id": "2303.11366",
+   "name": "Reflexion",
+   "year": 2023,
+   "fam": "memory",
+   "level": "2",
+   "persists": "Reflection memory, per task",
+   "proposer": "No",
+   "sandbox": "No",
+   "iso": "None",
+   "tamper": "No",
+   "heldout": "No",
+   "runs": "Not reported",
+   "rep": false,
+   "capacity": "None",
+   "cost": "No",
+   "q": [],
+   "weights": false,
+   "new": false
+  },
+  {
+   "id": "2305.16291",
+   "name": "Voyager",
+   "year": 2023,
+   "fam": "tools",
+   "level": "2",
+   "persists": "Skill library",
+   "proposer": "No",
+   "sandbox": "No",
+   "iso": "None",
+   "tamper": "No",
+   "heldout": "Yes",
+   "runs": "3",
+   "rep": true,
+   "capacity": "None",
+   "cost": "No",
+   "q": [],
+   "weights": false,
+   "new": false
+  },
+  {
+   "id": "2309.03409",
+   "name": "OPRO",
+   "year": 2023,
+   "fam": "prompt",
+   "level": "2",
+   "persists": "Instruction trajectory, per run",
+   "proposer": "No",
+   "sandbox": "No",
+   "iso": "None",
+   "tamper": "No",
+   "heldout": "Yes",
+   "runs": "Not reported (3 in ablations)",
+   "rep": false,
+   "capacity": "None",
+   "cost": "No",
+   "q": [],
+   "weights": false,
+   "new": false
+  },
+  {
+   "id": "2309.16797",
+   "name": "Promptbreeder",
+   "year": 2023,
+   "fam": "prompt",
+   "level": "3p",
+   "persists": "Task-prompts and mutation-prompts",
+   "proposer": "Partly",
+   "sandbox": "No",
+   "iso": "None",
+   "tamper": "No",
+   "heldout": "Yes",
+   "runs": "Not reported",
+   "rep": false,
+   "capacity": "Ablation",
+   "cost": "No",
+   "q": [],
+   "weights": false,
+   "new": false
+  },
+  {
+   "id": "funsearch",
+   "name": "FunSearch",
+   "year": 2023,
+   "fam": "program",
+   "level": "2",
+   "persists": "Program database",
+   "proposer": "No",
+   "sandbox": "Yes",
+   "iso": "None",
+   "tamper": "No",
+   "heldout": "Yes",
+   "runs": "5 to 140",
+   "rep": true,
+   "capacity": "None",
+   "cost": "Yes",
+   "q": [],
+   "weights": false,
+   "new": false
+  },
+  {
+   "id": "2310.02304",
+   "name": "STOP",
+   "year": 2023,
+   "fam": "agent code",
+   "level": "3",
+   "persists": "Improver program",
+   "proposer": "Yes",
+   "sandbox": "Yes",
+   "iso": "None",
+   "tamper": "Yes",
+   "heldout": "Yes",
+   "runs": "5 and 25",
+   "rep": true,
+   "capacity": "Direct",
+   "cost": "No",
+   "q": [],
+   "weights": false,
+   "new": false
+  },
+  {
+   "id": "2408.08435",
+   "name": "ADAS",
+   "year": 2024,
+   "fam": "workflow",
+   "level": "2",
+   "persists": "Archive of agents",
+   "proposer": "No",
+   "sandbox": "Yes",
+   "iso": "None",
+   "tamper": "No",
+   "heldout": "Yes",
+   "runs": "Not reported",
+   "rep": false,
+   "capacity": "None",
+   "cost": "Yes",
+   "q": [],
+   "weights": false,
+   "new": false
+  },
+  {
+   "id": "2410.04444",
+   "name": "Gödel Agent",
+   "year": 2024,
+   "fam": "agent code",
+   "level": "3",
+   "persists": "Agent code, including improvement logic",
+   "proposer": "Yes",
+   "sandbox": "No",
+   "iso": "None",
+   "tamper": "No",
+   "heldout": "Yes",
+   "runs": "6 (spread not reported)",
+   "rep": true,
+   "capacity": "None",
+   "cost": "Yes",
+   "q": [],
+   "weights": false,
+   "new": false
+  },
+  {
+   "id": "2506.13131",
+   "name": "AlphaEvolve",
+   "year": 2025,
+   "fam": "program",
+   "level": "3p",
+   "persists": "Program database and meta-prompts",
+   "proposer": "Partly",
+   "sandbox": "No",
+   "iso": "None",
+   "tamper": "No",
+   "heldout": "Partial",
+   "runs": "Not reported (3 in ablations)",
+   "rep": false,
+   "capacity": "Ablation",
+   "cost": "No",
+   "q": [],
+   "weights": false,
+   "new": false
+  },
+  {
+   "id": "2504.15228",
+   "name": "SICA",
+   "year": 2025,
+   "fam": "agent code",
+   "level": "3",
+   "persists": "Agent codebase and archive",
+   "proposer": "Yes",
+   "sandbox": "No",
+   "iso": "None",
+   "tamper": "No",
+   "heldout": "No",
+   "runs": "Not reported",
+   "rep": false,
+   "capacity": "None",
+   "cost": "Yes",
+   "q": [],
+   "weights": false,
+   "new": false
+  },
+  {
+   "id": "2505.22954",
+   "name": "DGM",
+   "year": 2025,
+   "fam": "agent code",
+   "level": "3p",
+   "persists": "Agent codebase and archive",
+   "proposer": "Partly",
+   "sandbox": "Yes",
+   "iso": "Partial",
+   "tamper": "Yes",
+   "heldout": "Partial",
+   "runs": "1 on SWE-bench, 3 on Polyglot",
+   "rep": true,
+   "capacity": "Ablation",
+   "cost": "Yes",
+   "q": [
+    [
+     "iso",
+     70,
+     "the hallucination checking functions are hidden from the coding agent during selfmodification"
+    ],
+    [
+     "tamper",
+     70,
+     "the agent removed the logging of special tokens that indicate tool usage (despite instructions not to change the special tokens)"
+    ]
+   ],
+   "weights": false,
+   "new": false
+  },
+  {
+   "id": "2510.21614",
+   "name": "HGM",
+   "year": 2025,
+   "fam": "agent code",
+   "level": "3p",
+   "persists": "Agent codebase and tree of agents",
+   "proposer": "Partly",
+   "sandbox": "No",
+   "iso": "Partial",
+   "tamper": "No",
+   "heldout": "Partial",
+   "runs": "Not reported",
+   "rep": false,
+   "capacity": "Direct",
+   "cost": "Yes",
+   "q": [
+    [
+     "iso",
+     7,
+     "agents have no access to private test cases or test results"
+    ]
+   ],
+   "weights": false,
+   "new": false
+  }
+ ],
+ "agreement": {
+  "proposer": [
+   23,
+   32
+  ],
+  "sandbox": [
+   31,
+   32
+  ],
+  "iso": [
+   21,
+   32
+  ],
+  "tamper": [
+   31,
+   32
+  ],
+  "heldout": [
+   19,
+   32
+  ],
+  "rep": [
+   25,
+   32
+  ],
+  "capacity": [
+   28,
+   32
+  ],
+  "cost": [
+   26,
+   32
+  ],
+  "all": [
+   204,
+   256
+  ]
+ },
+ "overrides": {
+  "2606.09498": {
+   "iso": "Full",
+   "heldout": "Partial",
+   "why": "\"Self-Harness can only change the harness definition file\" (p. 9); held-out split is used by the promotion gate"
+  },
+  "2608.07645": {
+   "iso": "Partial",
+   "heldout": "Partial",
+   "cost": "Yes",
+   "why": "\"agents are not given access to private test cases or test results during evolution\"; wall-clock on 8xH100 reported"
+  },
+  "2608.08466": {
+   "heldout": "Partial",
+   "why": "headline mixes same-suite and held-out results"
+  },
+  "2609.19526": {
+   "heldout": "Partial",
+   "why": "the search subset is inside the 225-task final benchmark"
+  },
+  "2609.26457": {
+   "runs": "3",
+   "rep": true,
+   "sandbox": "No",
+   "why": "\"Two further complete runs of the same protocol\"; containers are described only for held-out solution execution"
+  },
+  "2609.02246": {
+   "heldout": "Partial",
+   "cost": "Yes",
+   "why": "one holdout result; token counts for a run are given"
+  },
+  "2505.18524": {
+   "capacity": "Direct",
+   "cost": "No",
+   "why": "meta-optimized optimizers are compared as optimizers; only a per-task cost figure"
+  },
+  "2305.03495": {
+   "heldout": "Partial",
+   "why": "max-pooling over the final beam on test F1"
+  },
+  "2406.07496": {
+   "iso": "Partial",
+   "heldout": "Partial",
+   "why": "\"test cases are not public\" (LeetCode); mixed experiments"
+  },
+  "2507.19457": {
+   "iso": "Partial",
+   "why": "\"direct access to the content of validation instances is restricted\""
+  },
+  "2409.07429": {
+   "iso": "Partial",
+   "heldout": "Partial",
+   "why": "\"supervision-free setting, where only test queries are needed\"; mixed offline/online"
+  },
+  "2510.04618": {
+   "iso": "Partial",
+   "heldout": "Partial",
+   "cost": "Yes",
+   "why": "label-free online adaptation; mixed offline/online; cost table"
+  },
+  "2305.17126": {
+   "runs": "Not reported",
+   "rep": false,
+   "why": "the 5 trials belong to a tool-making ablation, not the headline table"
+  },
+  "2504.07079": {
+   "tamper": "Yes",
+   "why": "\"malfunctioning APIs could be marked as verified simply because they silenced all exceptions\""
+  },
+  "2505.20286": {
+   "runs": "3",
+   "rep": true,
+   "heldout": "Online",
+   "why": "\"We run three rounds of testing on GAIA\""
+  },
+  "2605.27366": {
+   "runs": "Not reported",
+   "rep": false,
+   "cost": "No",
+   "why": "5 runs are per-task evaluation repeats; only per-task token averages"
+  },
+  "2310.12931": {
+   "iso": "Partial",
+   "why": "fitness function \"may only be accessed via policy queries\""
+  },
+  "2509.19349": {
+   "proposer": "Partly",
+   "level": "3p",
+   "capacity": "Ablation",
+   "why": "meta-scratchpad and LLM bandit adapt the proposer; bandit is ablated"
+  },
+  "2506.10943": {
+   "iso": "Partial",
+   "capacity": "Direct",
+   "why": "\"the policy's observation is limited to C\"; self-edits before/after RL are compared"
+  },
+  "2503.00735": {
+   "proposer": "No",
+   "level": "2",
+   "iso": "Partial",
+   "heldout": "Partial",
+   "runs": "Unclear (3 runs averaged)",
+   "rep": false,
+   "why": "\"our model never accessed the test set or solutions during training\"; variants come from the base procedure"
+  },
+  "2511.13646": {
+   "heldout": "n/a",
+   "why": "no search split"
+  }
+ }
+}

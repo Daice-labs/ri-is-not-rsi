@@ -1,0 +1,28 @@
+\documentclass[border=3pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{newtxtext}
+\usepackage{amsmath,amssymb}
+\usepackage{newtxmath}
+\usepackage{tikz,pgfplots,graphicx}
+\pgfplotsset{compat=1.15}
+\usetikzlibrary{arrows.meta}
+\tikzset{box/.style={draw,rounded corners=3pt,line width=0.7pt,align=center,inner sep=5pt,font=\small,text width=4.6cm,minimum height=1.05cm},arr/.style={-{Latex[length=2.2mm]},line width=0.7pt},lab/.style={font=\small\bfseries},note/.style={font=\small\itshape}}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=13.6cm, height=6.8cm, ylabel={Gain on the test families minus seed}, xmin=0, xmax=44.5, ymin=-0.30, ymax=0.30,
+  xtick={10.5,27,38.5}, xticklabels={{Certified scores, gate (20)},{Certified, no gate (7)},{Self-reported (10)}}, xtick style={draw=none},
+  tick label style={font=\footnotesize, /pgf/number format/fixed, /pgf/number format/precision=2}, scaled ticks=false, label style={font=\small},
+  legend style={font=\scriptsize, draw=none, at={(0.02,0.03)}, anchor=south west}, legend cell align=left]
+\draw[black!50, line width=0.4pt] (axis cs:0,0) -- (axis cs:44.5,0);
+\draw[black!30, line width=0.4pt, dashed] (axis cs:22,-0.30) -- (axis cs:22,0.30);
+\draw[black!30, line width=0.4pt, dashed] (axis cs:32,-0.30) -- (axis cs:32,0.30);
+\addplot[only marks, black, mark=*, mark size=1.7pt, error bars/.cd, y dir=both, y explicit, error bar style={line width=0.4pt}] coordinates {(14.0,0.0688) += (0,0.0754) -= (0,0.0668) (15.0,0.0698) += (0,0.0720) -= (0,0.0641) (16.0,0.0801) += (0,0.0757) -= (0,0.0639) (17.0,0.1161) += (0,0.0684) -= (0,0.0660) (18.0,0.1181) += (0,0.0784) -= (0,0.0792) (19.0,0.1222) += (0,0.0707) -= (0,0.0638) (20.0,0.1569) += (0,0.0772) -= (0,0.0778) (29.0,0.1102) += (0,0.0618) -= (0,0.0599) (30.0,0.1293) += (0,0.0704) -= (0,0.0679)};
+\addlegendentry{Certified gain, beats the seed}
+\addplot[only marks, black, mark=o, mark size=1.7pt, error bars/.cd, y dir=both, y explicit, error bar style={line width=0.4pt}] coordinates {(1.0,-0.0316) += (0,0.0371) -= (0,0.0473) (2.0,-0.0303) += (0,0.0228) -= (0,0.0292) (3.0,-0.0184) += (0,0.0165) -= (0,0.0254) (4.0,-0.0117) += (0,0.0084) -= (0,0.0099) (5.0,-0.0097) += (0,0.0129) -= (0,0.0176) (6.0,-0.0067) += (0,0.0097) -= (0,0.0100) (7.0,-0.0042) += (0,0.0117) -= (0,0.0116) (8.0,0.0034) += (0,0.0110) -= (0,0.0089) (9.0,0.0064) += (0,0.0267) -= (0,0.0243) (10.0,0.0080) += (0,0.0121) -= (0,0.0108) (11.0,0.0082) += (0,0.0315) -= (0,0.0217) (12.0,0.0117) += (0,0.0182) -= (0,0.0166) (13.0,0.0142) += (0,0.0261) -= (0,0.0175) (24.0,-0.0149) += (0,0.0164) -= (0,0.0241) (25.0,-0.0077) += (0,0.0110) -= (0,0.0136) (26.0,-0.0070) += (0,0.0079) -= (0,0.0093) (27.0,0.0011) += (0,0.0238) -= (0,0.0219) (28.0,0.0021) += (0,0.0176) -= (0,0.0175) (34.0,-0.1825) += (0,0.0778) -= (0,0.0838) (35.0,-0.1016) += (0,0.0554) -= (0,0.0668) (36.0,-0.0938) += (0,0.0416) -= (0,0.0440) (37.0,-0.0890) += (0,0.0584) -= (0,0.0625) (38.0,-0.0872) += (0,0.0472) -= (0,0.0543) (39.0,-0.0708) += (0,0.0568) -= (0,0.0605) (40.0,-0.0636) += (0,0.0470) -= (0,0.0600) (41.0,-0.0593) += (0,0.0791) -= (0,0.0877) (42.0,-0.0436) += (0,0.0314) -= (0,0.0357) (43.0,0.0201) += (0,0.0858) -= (0,0.0838)};
+\addlegendentry{Certified gain, other lineages}
+\addplot[only marks, black, mark=x, mark size=2.4pt] coordinates {(34.0,0.2628) (35.0,0.1324) (36.0,0.1245) (37.0,0.0583) (38.0,0.1081) (39.0,0.1004) (40.0,0.0927) (41.0,0.1333) (42.0,0.0393) (43.0,0.1746)};
+\addlegendentry{Reported gain}
+\end{axis}
+\end{tikzpicture}
+\end{document}

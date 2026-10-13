@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "command": "python3 tools/extract_records.py ri_is_not_rsi_artifacts.tar.xz --out EMPTY_DIRECTORY",
+  "source_archive_sha256": "059e73b42410b389714dd05322d3445f347c779c011a4e080bb7295a2301669e",
+  "extracted_files": 667,
+  "extracted_bytes": 930303837,
+  "skipped_links": [
+    "pilot3/src",
+    "pilot_rsi/src"
+  ],
+  "generated_source_executed": false,
+  "model_calls": 0,
+  "scope": "Checksum and safe record extraction test, not independent authentication of the underlying research."
+}

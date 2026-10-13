@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript when using this research package."
+type: software
+title: "RI Is Not RSI: Why Self-Improving Systems Require a Baseline"
+version: "v9-editorial"
+date-released: 2026-10-13
+authors:
+  - family-names: Anthony
+    given-names: Sarah
+  - family-names: Durai
+    given-names: Aneesh
+  - family-names: White
+    given-names: Connor
+  - family-names: Guerrero
+    given-names: Lida
+  - family-names: Kao
+    given-names: Rita
+  - family-names: Mathur
+    given-names: Annany
+  - family-names: Agudelo
+    given-names: Leandro Z.
+    email: leandro.agudelo@daicelabs.com
+abstract: "Research code, retained records and manuscript sources distinguishing recursive improvement from recursive self-improvement under protected evaluation."
+keywords:
+  - recursive self-improvement
+  - evaluation
+  - certified computation
+  - improvement capacity

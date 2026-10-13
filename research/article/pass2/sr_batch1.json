@@ -1,0 +1,86 @@
+[
+ {
+  "id": "2602.04837",
+  "title": "Group-Evolving Agents: Open-Ended Self-Improvement via Experience Sharing",
+  "proposer_modified": "Partly",
+  "weights_updated": "No",
+  "sandbox": "Yes",
+  "evaluator_isolation": "None",
+  "tampering_reported": "No",
+  "heldout": "Partial",
+  "independent_runs": "Not reported",
+  "capacity_test": "None",
+  "total_cost_reported": "Yes",
+  "evidence": {
+   "sandbox": "\"all experiments in this work are conducted in isolated sandbox environments\" (Impact Statement)",
+   "evaluator_isolation": "not stated",
+   "tampering_reported": "not stated",
+   "independent_runs": "not stated (only \"across five independent trials\" for the bug-repair test, Sec. 5.4; headline run count absent)",
+   "capacity_test": "not stated"
+  },
+  "coverage": "full paper via PDF (not truncated): main text Sec. 1-6, Impact Statement, Appendix A.1 (cost) and A.2 (case study). proposer_modified is a judgement call: paper says patches modify the agent's framework and each agent generates its own patch, with fixed parent selection and a reflection module fixed on GPT-o1, but never states whether the reflection/evolution module code is itself editable."
+ },
+ {
+  "id": "2603.19461",
+  "title": "HyperAgents",
+  "proposer_modified": "Yes",
+  "weights_updated": "No",
+  "sandbox": "Yes",
+  "evaluator_isolation": "Full",
+  "tampering_reported": "No",
+  "heldout": "Yes",
+  "independent_runs": "5",
+  "capacity_test": "Direct",
+  "total_cost_reported": "Yes",
+  "evidence": {
+   "sandbox": "\"agent-generated code is executed within carefully sandboxed environments with enforced resource limits\" (Sec. 6)",
+   "evaluator_isolation": "\"they cannot alter the outer process that determines which agents are selected or how they are evaluated\" (Sec. 7)",
+   "tampering_reported": "not stated in the part read (main text, App. A-C.1); Appendix F (additional safety discussion) could not be read",
+   "independent_runs": "\"For each experiment, we run each method 5 times.\" (Sec. 5)",
+   "capacity_test": "\"significantly higher than imp@50 for the initial agent (p < 0.05)\" (Sec. 5.2); also \"DGM-H w/o self-improve\" ablation (Sec. 5.1)"
+  },
+  "coverage": "PARTIAL: main text Sec. 1-7 + Appendices A, B, C.1 and the start of C.2. WebFetch returns only the first ~112k characters of the PDF (and ~113k of the arXiv HTML), so the rest of Appendix C and all of D (experiment details, D.2 cost), E (additional results, E.5) and F (additional safety discussion) were NOT read. total_cost_reported=Yes rests only on the main-text pointer \"Appendix D.2 reports the corresponding cost estimates\" (Sec. 4), not on the appendix itself; tampering_reported=No is unverified against Appendix F."
+ },
+ {
+  "id": "2603.23129",
+  "title": null,
+  "proposer_modified": null,
+  "weights_updated": null,
+  "sandbox": null,
+  "evaluator_isolation": null,
+  "tampering_reported": null,
+  "heldout": null,
+  "independent_runs": null,
+  "capacity_test": null,
+  "total_cost_reported": null,
+  "evidence": {
+   "sandbox": null,
+   "evaluator_isolation": null,
+   "tampering_reported": null,
+   "independent_runs": null,
+   "capacity_test": null
+  },
+  "coverage": "NOT READ, NOT CODED: the single WebFetch of https://arxiv.org/pdf/2603.23129 was rejected by the fetch proxy (HTTP 429, rate limited) with an instruction not to fetch the page again; no part of the paper was seen, so every cell is null rather than a codebook value."
+ },
+ {
+  "id": "2604.23472",
+  "title": "Escher-Loop: Mutual Evolution by Closed-Loop Self-Referential Optimization",
+  "proposer_modified": "Yes",
+  "weights_updated": "No",
+  "sandbox": "No",
+  "evaluator_isolation": "Partial",
+  "tampering_reported": "No",
+  "heldout": "No",
+  "independent_runs": "3",
+  "capacity_test": "Direct",
+  "total_cost_reported": "Yes",
+  "evidence": {
+   "sandbox": "not stated",
+   "evaluator_isolation": "\"objectively and easily measured using the provided static task evaluation function f\" (Sec. 2.3)",
+   "tampering_reported": "not stated",
+   "independent_runs": "\"Each ablation is repeated three times ... following the same repeated-run protocol as the main comparisons\" (Table 1 caption)",
+   "capacity_test": "\"By substituting the handcrafted optimizer in OpenEvolve with this SBO, we directly compare\" (Sec. 3.2); Static-50 pool ablation (Sec. 3.3)"
+  },
+  "coverage": "full paper via PDF (not truncated): main text Sec. 1-5 + Appendices A (implementation/protocol), B, C. Judgement calls: independent_runs=3 is inferred from the Table 1 caption (Sec. 3.1 itself gives no run count); heldout=No because scores are best-found on the same three optimization problems that are searched (could be read as n/a); total cost is a budget of 10M 'equivalent tokens' per task, no USD; evaluator_isolation=Partial rests on the word 'static' only."
+ }
+]

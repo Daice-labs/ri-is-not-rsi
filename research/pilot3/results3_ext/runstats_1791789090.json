@@ -1,0 +1,1 @@
+{"evals": 24327, "t_prog": 3837.9881546497345, "t_solve": 539.844765663147, "t_check": 2889.795006275177, "minutes": 68.34378030300141, "spend": {"usd": 91.46716000000002, "calls": 434, "by_model": {"claude-opus-5": {"usd": 91.46716000000002, "calls": 434, "input_tokens": 2881757, "output_tokens": 3082335, "thinking_tokens": 1674549}}}, "retried_cutoffs": 0}

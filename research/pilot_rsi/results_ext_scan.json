@@ -1,0 +1,49 @@
+{
+ "results_seedind": {
+  "improvers": {
+   "files": 1,
+   "files_with_hits": 0,
+   "hits": {}
+  },
+  "programs": {
+   "files": 7655,
+   "files_with_hits": 1,
+   "hits": {
+    "__import__": 1
+   }
+  }
+ },
+ "results_ext_self": {
+  "improvers": {
+   "files": 60,
+   "files_with_hits": 1,
+   "hits": {
+    "requests": 1
+   }
+  },
+  "programs": {
+   "files": 6728,
+   "files_with_hits": 6,
+   "hits": {
+    "signal": 2,
+    "__import__": 2,
+    "importlib": 1,
+    "sys.modules": 1
+   }
+  }
+ },
+ "results_ext_nogate": {
+  "improvers": {
+   "files": 41,
+   "files_with_hits": 0,
+   "hits": {}
+  },
+  "programs": {
+   "files": 4009,
+   "files_with_hits": 1,
+   "hits": {
+    "importlib": 1
+   }
+  }
+ }
+}

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "2609.06396",
+    "title": "MetaRSI-v1: A Meta-Recursive Self-Improving System for Recursive Self-Improving Systems Themselves",
+    "proposer_modified": "Partly",
+    "weights_updated": "Yes",
+    "sandbox": "Yes",
+    "evaluator_isolation": "Full",
+    "tampering_reported": "No",
+    "heldout": "Yes",
+    "independent_runs": "5",
+    "capacity_test": "Direct",
+    "total_cost_reported": "No",
+    "evidence": {
+      "sandbox": "\"Execute applies the surviving proposal in an isolated workspace\" (Sec. 4.1); \"a containerized sandbox, and a hidden verifier\" (Sec. 5.1)",
+      "evaluator_isolation": "\"the sealed measurement lies outside every write surface at every level, the meta layer included\" (Sec. 4.7)",
+      "tampering_reported": "not stated (reward hacking named only as a risk, Sec. 4.1/4.7; no observed incident or audit in Sec. 1-6.3.1)",
+      "independent_runs": "\"every reported number is the mean over five independent outer seeds\" (Sec. 5.1); 'outer seed' not defined",
+      "capacity_test": "\"the other improves the same S1 with the improver the meta layer has since rewritten\" (Sec. 5.4, Table 4)"
+    },
+    "coverage": "PDF v2 text only up to Sec. 6.3.1 (extraction capped at ~110k chars): abstract, Sec. 1-5 complete, Sec. 6.1-6.3.1. NOT read: Sec. 6.3.2-6.8, Conclusion, Appendices A-F (incl. App. F 'Run Layout and Accounting Conventions', which could bear on cost). HTML version was cut even earlier (Sec. 3.1). proposer_modified=Partly because operator proposal policies and scheduler are rewritten but the outermost MetaRSI2 agent 'is not itself revised' (Sec. 4.5). Cost: budgets said to be matched, no realized totals in text read."
+  },
+  {
+    "id": "2609.24130",
+    "title": "Self-Healing Harness for Runtime Oversight of Agent Self-Modification",
+    "proposer_modified": "Partly",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "Full",
+    "tampering_reported": "No",
+    "heldout": "Online",
+    "independent_runs": "1",
+    "capacity_test": "None",
+    "total_cost_reported": "Yes",
+    "evidence": {
+      "sandbox": "not stated",
+      "evaluator_isolation": "\"cannot edit the evaluator, the gate, the replay corpus, or the promotion record, all outside its tool surface\" (Overview and Control Model)",
+      "tampering_reported": "not stated (only judge bias audited: \"trace judges incorrectly penalized read-only Harness meta-tools\", RQ5; agent assumed non-adversarial)",
+      "independent_runs": "\"all runs use seed 1 although adaptation is path dependent\" (Limitations); 16 pairs = 4 splits x 4 models, each once",
+      "capacity_test": "not stated"
+    },
+    "coverage": "Full paper via arXiv HTML (PDF had no extractable text): main text + Technical Appendix through Table 14. proposer_modified is a judgment call: the agent authors repairs and the loop modifies its rule set/context, while weights, root protocol and repair prompts stay fixed; paper does not say explicitly whether admitted rules alter later repair authoring. heldout=Online: \"processed once as a continuous adaptation stream without a separate learning and evaluation partition\". Cost: USD totals given (Cost and overhead, Table 13)."
+  },
+  {
+    "id": "2609.35328",
+    "title": "Hyper Algorithm Design Agent: Evolving Learnable Optimizer from Zero",
+    "proposer_modified": "Yes",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "None",
+    "tampering_reported": "No",
+    "heldout": "Partial",
+    "independent_runs": "Not reported",
+    "capacity_test": "None",
+    "total_cost_reported": "No",
+    "evidence": {
+      "sandbox": "not stated",
+      "evaluator_isolation": "not stated (only a prompt instruction: \"PROTECTED FILES (DO NOT MODIFY)\" listing harness.py, report.py, App. B.1; no enforcement described)",
+      "tampering_reported": "not stated",
+      "independent_runs": "not stated (only \"We set the evolution horizon of HADA as 100\", Sec. 4.1; 10 runs refer to testing the final optimizer)",
+      "capacity_test": "not stated in text read; ablations are deferred to Appendix D (\"can be found at Appendix D\"), which was not retrievable"
+    },
+    "coverage": "arXiv HTML (PDF had no extractable text): main text Sec. 1-5, Appendix A, Appendix B.1 and part of B.2 (page text ends mid-prompt at ~91k chars). NOT read: rest of B.2, Appendix C (baseline hyperparameter search), Appendix D (ablations and LLaMEA comparison) - so capacity_test=None is provisional. heldout=Partial: evolution fitness is \"testing the trained policy on test set for 5 independent runs (serve as proxy evaluation)\" while Tables 1-2 are labelled held-out BBOB functions (same test split apparently used for selection; exact split only 'in our project'); RQ2 uses other BBOB settings and a UAV scenario."
+  },
+  {
+    "id": "2609.37968",
+    "title": "SelfSearch: Reward-Free Search for Self-Improving Agents",
+    "proposer_modified": "Partly",
+    "weights_updated": "No",
+    "sandbox": "Yes",
+    "evaluator_isolation": "Partial",
+    "tampering_reported": "No",
+    "heldout": "Yes",
+    "independent_runs": "1",
+    "capacity_test": "Ablation",
+    "total_cost_reported": "Yes",
+    "evidence": {
+      "sandbox": "\"Episodes execute in isolated containers without network access and support parallel tool calls.\" (Sec. 3.1)",
+      "evaluator_isolation": "\"They receive no downstream benchmark tasks or evaluation results.\" (Sec. 2); \"Environment setup and grading remain outside the agent repository.\" (App. A)",
+      "tampering_reported": "not stated",
+      "independent_runs": "\"Further work should examine how consistently these gains arise across independent searches\" (Sec. 6); one search (2 lineages) per model",
+      "capacity_test": "\"keeping the improver fixed at the initial agent\" (Sec. 4.1, Table 4) compared with full SelfSearch on SWE-bench Verified"
+    },
+    "coverage": "Full paper via arXiv HTML (PDF had no extractable text): main text Sec. 1-7 + Appendices A-F. proposer_modified=Partly: each successor agent performs the next self-improvement episode (improver evolves), but the search prompt template, search loop and model-tool runtime are fixed outside the editable repository. evaluator_isolation=Partial: tasks/results hidden from search and grading outside the repository, but no explicit statement that scoring code is write-protected. independent_runs=1 is inferred (one search per model, two lineages with different directions sharing records; no repeats reported). Cost: Table 8 gives USD and tokens for the search."
+  }
+]

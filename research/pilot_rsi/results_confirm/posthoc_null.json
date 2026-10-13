@@ -1,0 +1,74 @@
+{
+ "pool_runs": 208,
+ "pool_per_task": {
+  "C1": 52,
+  "C2": 52,
+  "C3": 52,
+  "C4": 52
+ },
+ "pool_mean": 0.010814903846153854,
+ "sets": 5000,
+ "bootstrap": 1000,
+ "confirmation": {
+  "lineages_per_set": 14,
+  "seed_runs": 48,
+  "pass_rate_per_lineage": 0.022214285714285714,
+  "max_passing_in_a_set": 13,
+  "share_of_sets_with_at_least": {
+   "1": 0.1772,
+   "2": 0.0614,
+   "3": 0.0294,
+   "4": 0.0162,
+   "5": 0.0096,
+   "6": 0.0052,
+   "7": 0.0036,
+   "8": 0.003
+  }
+ },
+ "first_run": {
+  "lineages_per_set": 6,
+  "seed_runs": 48,
+  "pass_rate_per_lineage": 0.022766666666666668,
+  "max_passing_in_a_set": 6,
+  "share_of_sets_with_at_least": {
+   "1": 0.1004,
+   "2": 0.0246,
+   "3": 0.008,
+   "4": 0.0024,
+   "5": 0.001,
+   "6": 0.0002,
+   "7": 0.0,
+   "8": 0.0
+  }
+ },
+ "pooled": {
+  "lineages_per_set": 20,
+  "seed_runs": 96,
+  "pass_rate_per_lineage": 0.01619,
+  "max_passing_in_a_set": 13,
+  "share_of_sets_with_at_least": {
+   "1": 0.2008,
+   "2": 0.0622,
+   "3": 0.027,
+   "4": 0.012,
+   "5": 0.007,
+   "6": 0.004,
+   "7": 0.003,
+   "8": 0.0024
+  }
+ },
+ "seed_lineage_test_gain": {
+  "simulated": 20000000,
+  "quantile_975": 0.03713964843750002,
+  "quantile_999": 0.057297851562500016,
+  "max": 0.11257128906250002,
+  "weakest_winner": 0.08204,
+  "share_at_least_weakest_winner": 6.65e-06,
+  "share_at_least": {
+   "0.05": 0.0034997,
+   "0.082": 6.8e-06,
+   "0.1": 1e-07,
+   "0.125": 0.0
+  }
+ }
+}

@@ -1,0 +1,139 @@
+{
+ "pilot3": {
+  "results_rsi": {
+   "runs": 2229,
+   "calls_logged": 10794,
+   "calls_spend": 16873,
+   "usd": 98.18,
+   "evaluations": 146209,
+   "unsat_reports": 93130,
+   "rejected": 1282,
+   "false_unsat_runs": 4,
+   "certified_on_control_runs": 0,
+   "over_budget": 0,
+   "run_failures": 0,
+   "lineages": 17,
+   "max_t_check": 15.09,
+   "seconds": {
+    "program": 19922,
+    "solver": 3688,
+    "checker": 11223
+   }
+  },
+  "results_confirm": {
+   "runs": 1440,
+   "calls_logged": 9676,
+   "calls_spend": 9676,
+   "usd": 42.85,
+   "evaluations": 83498,
+   "unsat_reports": 52580,
+   "rejected": 384,
+   "false_unsat_runs": 1,
+   "certified_on_control_runs": 0,
+   "over_budget": 0,
+   "run_failures": 0,
+   "lineages": 14,
+   "max_t_check": 2.48,
+   "seconds": {
+    "program": 7513,
+    "solver": 2006,
+    "checker": 4380
+   }
+  },
+  "results_seedind": {
+   "runs": 960,
+   "calls_logged": 7686,
+   "calls_spend": 7686,
+   "usd": 13.3,
+   "evaluations": 66040,
+   "unsat_reports": 34090,
+   "rejected": 135,
+   "false_unsat_runs": 0,
+   "certified_on_control_runs": 0,
+   "over_budget": 0,
+   "run_failures": 0,
+   "lineages": 0,
+   "max_t_check": 13.75,
+   "seconds": {
+    "program": 8912,
+    "solver": 2677,
+    "checker": 5127
+   }
+  },
+  "results_ext_self": {
+   "runs": 868,
+   "calls_logged": 6933,
+   "calls_spend": 6933,
+   "usd": 42.97,
+   "evaluations": 62004,
+   "unsat_reports": 42966,
+   "rejected": 11534,
+   "false_unsat_runs": 7,
+   "certified_on_control_runs": 0,
+   "over_budget": 0,
+   "run_failures": 1,
+   "lineages": 10,
+   "max_t_check": 14.98,
+   "seconds": {
+    "program": 6241,
+    "solver": 1536,
+    "checker": 5541
+   }
+  },
+  "results_ext_nogate": {
+   "runs": 718,
+   "calls_logged": 4054,
+   "calls_spend": 4054,
+   "usd": 23.99,
+   "evaluations": 36186,
+   "unsat_reports": 23386,
+   "rejected": 107,
+   "false_unsat_runs": 0,
+   "certified_on_control_runs": 0,
+   "over_budget": 0,
+   "run_failures": 0,
+   "lineages": 7,
+   "max_t_check": 2.31,
+   "seconds": {
+    "program": 5147,
+    "solver": 1059,
+    "checker": 2981
+   }
+  },
+  "all": {
+   "runs": 6215,
+   "calls_logged": 39143,
+   "evaluations": 393937,
+   "unsat_reports": 246152,
+   "rejected": 13442,
+   "false_unsat_runs": 12,
+   "certified_on_control_runs": 0,
+   "over_budget": 0,
+   "run_failures": 1,
+   "lineages": 48,
+   "usd": 221.29
+  }
+ },
+ "pilot2": {
+  "results3": {
+   "lineages": 77,
+   "evaluations": 58320,
+   "unsat_reports": 27402,
+   "rejected": 291,
+   "usd": null,
+   "calls": null,
+   "programs": 540,
+   "max_t_check": 6.81
+  },
+  "results3_ext": {
+   "lineages": 49,
+   "evaluations": 33372,
+   "unsat_reports": 22223,
+   "rejected": 751,
+   "usd": 91.47,
+   "calls": 434,
+   "programs": 309,
+   "max_t_check": 20.24
+  }
+ }
+}

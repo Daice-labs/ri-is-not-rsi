@@ -1,0 +1,65 @@
+[
+  {
+    "id": "2603.23129",
+    "title": "Polaris: A Gödel Agent Framework for Small Language Models through Experience-Abstracted Policy Repair",
+    "proposer_modified": "Partly",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "None",
+    "tampering_reported": "No",
+    "heldout": "Partial",
+    "independent_runs": "10",
+    "capacity_test": "None",
+    "total_cost_reported": "Yes",
+    "evidence": {
+      "sandbox": "not stated (only: \"A lightweight validator checks syntax and formatting before a patch enters integration.\" Sec. 2.2)",
+      "evaluator_isolation": "not stated (goal prompt: \"unrestricted access to modify logic, run code and manipulate environment\", App. C / Fig. 9)",
+      "tampering_reported": "not stated",
+      "independent_runs": "\"We perform ten independent runs on each dataset.\" (Sec. 3 Experiments)",
+      "capacity_test": "not stated (baselines are CoT-SC and Godel Agent; variants N=3 vs N=5 and Qwen2.5-7B vs Qwen3-8B; Sec. 3-4)"
+    },
+    "coverage": "Full text via arxiv.org/pdf/2603.23129v1 (110k chars): main text Sec. 1-5, appendices A-D and goal prompt, plus final 10k chars (policy-diff figures 20-23; last figure cut off). Notes: proposer coded Partly because Sec. 2.1/App. B say the agent may revise its improvement logic while Sec. 2.2/App. D treat the repair prompt templates as fixed human-designed operators and shown patches only edit the solver. Heldout coded Partial: separate validation (repair) and test splits and success is defined on test performance, but the paper does not say on which split the best policy is selected and reports 'maximum relative improvement'. Cost coded Yes on the basis of a stated budget only: \"Each run is allowed to evolve autonomously for 10 hours\" on two V100 GPUs (Sec. 3); no tokens/USD."
+  },
+  {
+    "id": "2610.08995",
+    "title": "PhysEvo: Astra Can Act, Let It",
+    "proposer_modified": "Yes",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "Full",
+    "tampering_reported": "No",
+    "heldout": "Yes",
+    "independent_runs": "Not reported",
+    "capacity_test": "None",
+    "total_cost_reported": "No",
+    "evidence": {
+      "sandbox": "not stated (only: \"The initial meta harness supplies a code-editing and execution workspace.\" App. A)",
+      "evaluator_isolation": "\"Model weights, robot dynamics, and the task evaluator are not editable.\" (Sec. 3.1); enforcement mechanism not described",
+      "tampering_reported": "not stated",
+      "independent_runs": "not stated (only per-task: \"Each task averages one attempt on each of five held-out layouts.\" App. B)",
+      "capacity_test": "not stated (Sec. 5.5 'Inheriting a means of diagnosis' is a qualitative single-case illustration)"
+    },
+    "coverage": "PARTIAL. Read via arxiv.org/html/2610.08995 (page text 92k chars): main text Sec. 1-6, references, appendices A, B (B.1-B.3) and start of C.1, where the HTML text ends mid-sentence. Appendices C.2, C.3, D, E, F were NOT read (listed in the navigation only); the PDF was refused with HTTP 429 on six spaced attempts. Cells coded as not stated/No (sandbox, tampering, independent runs, capacity test, cost) could change if those appendices address them. Evaluator isolation coded Full on the paper's statement that the evaluator is outside the editable system (also App. A: \"evaluation rules are outside the editable system\"), though no enforcement mechanism is described; held-out = unseen layouts of the same tasks (Sec. 3.3, 5.1)."
+  },
+  {
+    "id": "2607.05297",
+    "title": "MetaSkill-Evolve: Recursive Self-Improvement of LLM Agents via Two-Timescale Meta-Skill Evolution",
+    "proposer_modified": "Partly",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "Partial",
+    "tampering_reported": "No",
+    "heldout": "Yes",
+    "independent_runs": "Not reported",
+    "capacity_test": "Ablation",
+    "total_cost_reported": "No",
+    "evidence": {
+      "sandbox": "not stated",
+      "evaluator_isolation": "\"a held-out test partition that the loop never observes\" (Sec. 4.1 / App. F); no write protection of scoring code stated",
+      "tampering_reported": "not stated",
+      "independent_runs": "not stated (single values, no seeds or error bars in Tables 1-3)",
+      "capacity_test": "\"No meta-updates freezes the slow loop, exactly reproducing the Single-Level row of Table 1.\" (Sec. 4.3 / App. E)"
+    },
+    "coverage": "Full text via arxiv.org/pdf/2607.05297v1 (not truncated): main text Sec. 1-5, Limitations, appendices A-G. Notes: proposer coded Partly because the slow loop rewrites all five meta-skill files incl. the Proposer prompt, while Limitations state \"The five-agent pipeline is itself fixed: we evolve the skills it produces but not its roles or wiring\" and H is fixed. Heldout caveat: default horizon H=2 was fixed from a sweep reported on the held-out test set (Sec. 4.4)."
+  }
+]

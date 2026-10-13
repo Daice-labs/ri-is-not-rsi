@@ -1,0 +1,21 @@
+{
+  "filename": "ri_is_not_rsi_artifacts.tar.xz",
+  "bytes": 100794896,
+  "sha256": "059e73b42410b389714dd05322d3445f347c779c011a4e080bb7295a2301669e",
+  "source_version": "v8",
+  "regular_files": 61954,
+  "expanded_regular_bytes": 1223655193,
+  "links_not_materialized": [
+    {
+      "path": "pilot3/src",
+      "target": "../pilot/src",
+      "kind": "symlink"
+    },
+    {
+      "path": "pilot_rsi/src",
+      "target": "../pilot/src",
+      "kind": "symlink"
+    }
+  ],
+  "repository_url": null
+}

@@ -1,0 +1,2 @@
+{"cap_usd": 440, "concurrency": 64, "rounds": 1, "lineages": [{"config": "two", "view": "cert", "n": 1}],
+ "override": {"two": {"a_reps": 1, "b_reps": 1, "c_reps": 1, "c_reps_trend": 1, "i0_c_reps": 1}}}

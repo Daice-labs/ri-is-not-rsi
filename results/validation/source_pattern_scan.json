@@ -1,0 +1,43 @@
+{
+  "files": 61954,
+  "bytes": 1223655193,
+  "specific_credential_pattern_hits": [],
+  "status": "NO_PATTERN_HITS",
+  "limitations": "Pattern scan only; not a credential, privacy, copyright, or confidentiality guarantee. Source and candidate programs were not executed.",
+  "links_not_materialized": [
+    {
+      "path": "pilot3/src",
+      "target": "../pilot/src",
+      "kind": "symlink"
+    },
+    {
+      "path": "pilot_rsi/src",
+      "target": "../pilot/src",
+      "kind": "symlink"
+    }
+  ],
+  "model_fields_counts": {
+    "claude-haiku-5-5": 46788,
+    "claude-opus-5": 948
+  },
+  "extensions": {
+    ".md": 54,
+    ".sh": 11,
+    ".txt": 20,
+    ".cnf": 754,
+    ".json": 475,
+    ".py": 60507,
+    ".log": 20,
+    ".sha256": 8,
+    ".jsonl": 67,
+    "": 5,
+    ".tex": 8,
+    ".pdf": 7,
+    ".csv": 9,
+    ".tikz": 4,
+    ".aux": 1,
+    ".png": 2,
+    ".out": 1,
+    ".js": 1
+  }
+}

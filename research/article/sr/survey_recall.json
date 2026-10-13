@@ -1,0 +1,252 @@
+{
+ "new": [
+  [
+   30,
+   "2608.0051",
+   "The path to recursive self-improving agents: Foundation"
+  ],
+  [
+   32,
+   "2608.18104",
+   "Self-Evolving Agents as Dynamic Graph Transformation: A Survey and New Perspective"
+  ],
+  [
+   41,
+   "2609.01679",
+   "A Survey on Self-Improving Test-Time Intelligence: Feedback-Driven Adapting"
+  ],
+  [
+   44,
+   "2602.06052",
+   "A Survey of Agent Memory in the Second Half: Towards Self-Evolving and Long-Horizon Agents"
+  ],
+  [
+   52,
+   "2607.11175",
+   "The Path to Self-Evolving Clinical Systems: Scaling Medical Agents from Assistance to Autonomy"
+  ],
+  [
+   65,
+   "1901.01753",
+   "Paired open-ended trailblazer (poet): Endlessly generating increasingly complex and diverse learning environments and their solutions"
+  ],
+  [
+   143,
+   "2605.21240",
+   "Apex: Autonomous policy exploration for self-evolving llm agents"
+  ],
+  [
+   146,
+   "2608.30760",
+   "Practice: From experience to expertise in self-evolving embodied agents"
+  ],
+  [
+   147,
+   "2608.26530",
+   "Pilot in the loop: Live self-improvement for long-horizon agents"
+  ],
+  [
+   148,
+   "2608.15071",
+   "Evo-harness: Context-to-harness skill compilation for self-evolving agents"
+  ],
+  [
+   152,
+   "2605.19576",
+   "Library drift: Diagnosing and fixing a silent failure mode in self-evolving llm skill libraries"
+  ],
+  [
+   153,
+   "2608.02636",
+   "Rethinking self-evolving agent skills: Feedback dynamics over multiple rounds"
+  ],
+  [
+   156,
+   "2604.08988",
+   "Sea-eval: A benchmark for evaluating self-evolving agents beyond episodic assessment"
+  ],
+  [
+   158,
+   "2608.25770",
+   "Hypoforge: A self-improving multi-agent framework for automated hypothesis generation and testing via scientific skill learning"
+  ],
+  [
+   160,
+   "2605.15461",
+   "Drugsage:self-evolving agent experience for efficient state-of-the-art drug discovery"
+  ],
+  [
+   163,
+   "2405.02957",
+   "Agent hospital: A simulacrum of hospital with evolvable medical agents"
+  ],
+  [
+   164,
+   "2601.22964",
+   "Evoclinician: A self-evolving agent for multi-turn medical diagnosis via test-time evolutionary learning"
+  ],
+  [
+   165,
+   "2603.05860",
+   "Evolving medical imaging agents via experience-driven self-skill discovery"
+  ],
+  [
+   177,
+   "2602.01550",
+   "S1-nexusagent: a self-evolving agent framework for multidisciplinary scientific research"
+  ],
+  [
+   180,
+   "2507.17311",
+   "A self-evolving ai agent system for climate science"
+  ],
+  [
+   182,
+   "2606.08405",
+   "Self-evolving scientific agent designs physically-reasoned whitebox fluid control"
+  ],
+  [
+   184,
+   "2512.21782",
+   "Accelerating scientific discovery with autonomous goal-evolving agents"
+  ],
+  [
+   188,
+   "2605.09423",
+   "Simworld studio: Automatic environment generation with evolving coding agent for embodied agent learning"
+  ],
+  [
+   193,
+   "2509.15155",
+   "Self-improving embodied foundation models"
+  ],
+  [
+   194,
+   "2303.01488",
+   "Self-improving robots: End-to-end autonomous visuomotor reinforcement learning"
+  ],
+  [
+   195,
+   "2608.21204",
+   "Beyond imitation: Self-improving robot policies via off-policy q-planning"
+  ],
+  [
+   198,
+   "2608.30237",
+   "Motus2: A self-evolving general world model for dexterous manipulation"
+  ],
+  [
+   199,
+   "2506.06658",
+   "Self-improving loops for visual robotic planning"
+  ],
+  [
+   208,
+   "2409.15084",
+   "Depression diagnosis dialogue simulation: Self-improving psychiatrist with tertiary memory"
+  ],
+  [
+   210,
+   "2603.10677",
+   "Emulating clinician cognition via self-evolving deep clinical research"
+  ],
+  [
+   211,
+   "2603.22096",
+   "Gsem: Graph-based self-evolving memory for experience augmented clinical reasoning"
+  ],
+  [
+   214,
+   "2604.00931",
+   "Psychagent: An experience-driven lifelong learning agent for self-evolving psychological counselor"
+  ],
+  [
+   215,
+   "2606.09365",
+   "Experience makes skillful: Enabling generalizable medical agent reasoning via self-evolving skill memory"
+  ],
+  [
+   216,
+   "2509.20279",
+   "A co-evolving agentic ai system for medical imaging analysis"
+  ]
+ ],
+ "noid": [
+  [
+   14,
+   "G\u00f6del machines: Self-referential universal problem solvers making provably optimal self-improvements"
+  ],
+  [
+   16,
+   "Darwin g\u00f6del machine: open-ended evolution of self-improving agents"
+  ],
+  [
+   19,
+   "G\u00f6del agent: A self-referential agent framework for recursive self-improvement"
+  ],
+  [
+   27,
+   "A survey of self-evolving agents: What"
+  ],
+  [
+   61,
+   "SEAgent: Self-evolving computer use agent with autonomous learning from experience"
+  ],
+  [
+   66,
+   "Automated design of agentic systems"
+  ],
+  [
+   78,
+   "Promptbreeder: self-referential self-improvement via prompt evolution"
+  ],
+  [
+   85,
+   "Reasoningbank: Scaling agent self-evolving with reasoning memory"
+  ],
+  [
+   88,
+   "Harness engineering: Leveraging codex in an agent-first world"
+  ],
+  [
+   92,
+   "Building self-improving tax agents with Codex"
+  ],
+  [
+   94,
+   "AIDE2 : The first evidence of recursive self-improvement"
+  ],
+  [
+   103,
+   "R-zero: Self-evolving reasoning LLM from zero data"
+  ],
+  [
+   104,
+   "Agentic context engineering: Evolving contexts for self-improving language models"
+  ],
+  [
+   142,
+   "Visplay: Self-evolving vision-language models"
+  ],
+  [
+   166,
+   "HealthFlow: Automating Electronic Health Record Analysis via a Strategically Self-Evolving Multi-Agent Framework"
+  ],
+  [
+   168,
+   "ForgeTrain: Forging production-grade training frameworks via harness-driven AI development"
+  ],
+  [
+   181,
+   "Origene: A self-evolving virtual disease biologist automating therapeutic target discovery"
+  ],
+  [
+   209,
+   "MedAgentSim: Self-Evolving Multi-Agent Simulations for Realistic Clinical Interactions"
+  ],
+  [
+   213,
+   "EvoMDT: A Self-Evolving Multi-Agent System for Structured Clinical Decision-Making in Multi-Cancer"
+  ]
+ ]
+}

@@ -1,0 +1,48 @@
+{
+  "file": "paper/RI_Is_Not_RSI.pdf",
+  "bytes": 430324,
+  "sha256": "888d3a2fe12ac86360a1b43b58efc497a0e32946f5ca7871295f72baf73e2c11",
+  "pages": 43,
+  "blank_pages": [],
+  "unicode_replacement_characters": 0,
+  "javascript_reported": false,
+  "encrypted": false,
+  "font_report": "name                                 type              encoding         emb sub uni object ID\n------------------------------------ ----------------- ---------------- --- --- --- ---------\nGXESQA+TeXGyreTermesX-Bold           Type 1            Custom           yes yes yes    200  0\nVXPDZW+TeXGyreTermesX-Regular        Type 1            Custom           yes yes yes    201  0\nVXPDZW+TeXGyreTermesX-Regular        Type 1            Custom           yes yes yes    202  0\nHDPUHR+txsys                         Type 1            Builtin          yes yes yes    203  0\nXQXUDO+NewTXMI                       Type 1            Builtin          yes yes yes    274  0\nWNKDKQ+txmiaX                        Type 1            Builtin          yes yes yes    275  0\nPFQPHP+TeXGyreTermes-Regular         Type 1            Custom           yes yes yes    276  0\nSDLHAT+TeXGyreTermesX-Italic         Type 1            Custom           yes yes yes    294  0\nXVLORT+NewTXMI7                      Type 1            Builtin          yes yes yes    295  0\nUXCKMZ+NewTXMI5                      Type 1            Builtin          yes yes yes    296  0\nZARVGK+txsym                         Type 1            Builtin          yes yes yes    312  0\nBTPTYH+NimbusMonL-Regu               Type 1            Custom           yes yes yes   1110  0\n",
+  "figure_captions": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "table_captions": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17"
+  ],
+  "rendered_pages": 43,
+  "changed_since_last_render": [
+    41,
+    42,
+    43
+  ],
+  "visual_review": "All pages inspected in rendered page contact sheets; selected dense and altered pages inspected individually."
+}

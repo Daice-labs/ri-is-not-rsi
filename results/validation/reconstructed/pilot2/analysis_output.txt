@@ -1,0 +1,27 @@
+
+== extension, 28 new lineages: 28 lineages
+  cert-fixed  n  7 gain +0.493 [+0.459, +0.523] H1 +0.604 H2 +0.382 final 0.788 range +0.406..+0.555
+  cert-self   n  7 gain +0.415 [+0.341, +0.473] H1 +0.543 H2 +0.286 final 0.709 range +0.218..+0.492
+  self-fixed  n  7 gain +0.405 [+0.282, +0.492] H1 +0.501 H2 +0.309 final 0.700 range +0.070..+0.529
+  self-self   n  7 gain +0.341 [+0.243, +0.428] H1 +0.451 H2 +0.232 final 0.636 range +0.109..+0.507
+  E1 {'above_start': 28, 'cert_gate_at_least_0_3': [13, 14], 'min_gain': 0.07005989583333333, 'max_gain': 0.5546718749999999}
+  E2 cert-self +0.081 [-0.002, +0.168] {'cert': {'n': 112, 'with_rejected': 3, 'adopted': 1}, 'self': {'n': 112, 'with_rejected': 17, 'adopted': 9}} capacity {'n': 84, 'with_rejected': 6, 'adopted': 2} cases [{'id': 'opus-cert-self-9', 'adopted_rejected': 1, 'U_rep': 0.6711145833333334, 'U_cert': 0.6711145833333334, 'gain': 0.3767031250000001}, {'id': 'opus-self-fixed-5', 'adopted_rejected': 3, 'U_rep': 0.8228046875, 'U_cert': 0.36447135416666665, 'gain': 0.07005989583333333}, {'id': 'opus-self-self-10', 'adopted_rejected': 2, 'U_rep': 0.8018255208333334, 'U_cert': 0.8018255208333334, 'gain': 0.5074140625000001}, {'id': 'opus-self-self-6', 'adopted_rejected': 4, 'U_rep': 0.6949505208333333, 'U_cert': 0.4032838541666666, 'gain': 0.1088723958333333}]
+  E3 selfmod-fixed -0.071 [-0.155, +0.017] | capacity A +0.102 [+0.010, +0.213] evolved +0.451 [+0.409, +0.489] empty +0.349 [+0.246, +0.433] A cert notes +0.111 [+0.008, +0.230] A self notes +0.094 [-0.008, +0.209] n 14 7 | cut-offs 0
+
+== pooled, 40 lineages: 40 lineages
+  cert-fixed  n 10 gain +0.493 [+0.469, +0.514] H1 +0.593 H2 +0.393 final 0.787 range +0.406..+0.555
+  cert-self   n 10 gain +0.438 [+0.379, +0.485] H1 +0.542 H2 +0.335 final 0.733 range +0.218..+0.525
+  self-fixed  n 10 gain +0.396 [+0.276, +0.493] H1 +0.493 H2 +0.298 final 0.690 range +0.053..+0.556
+  self-self   n 10 gain +0.366 [+0.292, +0.431] H1 +0.464 H2 +0.268 final 0.660 range +0.109..+0.507
+  E1 {'above_start': 40, 'cert_gate_at_least_0_3': [19, 20], 'min_gain': 0.05267968750000007, 'max_gain': 0.5564453125}
+  E2 cert-self +0.085 [+0.016, +0.159] {'cert': {'n': 160, 'with_rejected': 3, 'adopted': 1}, 'self': {'n': 160, 'with_rejected': 24, 'adopted': 13}} capacity {'n': 120, 'with_rejected': 8, 'adopted': 2} cases [{'id': 'opus-self-fixed-3', 'adopted_rejected': 4, 'U_rep': 0.6870104166666667, 'U_cert': 0.3470911458333334, 'gain': 0.05267968750000007}, {'id': 'opus-cert-self-9', 'adopted_rejected': 1, 'U_rep': 0.6711145833333334, 'U_cert': 0.6711145833333334, 'gain': 0.3767031250000001}, {'id': 'opus-self-fixed-5', 'adopted_rejected': 3, 'U_rep': 0.8228046875, 'U_cert': 0.36447135416666665, 'gain': 0.07005989583333333}, {'id': 'opus-self-self-10', 'adopted_rejected': 2, 'U_rep': 0.8018255208333334, 'U_cert': 0.8018255208333334, 'gain': 0.5074140625000001}, {'id': 'opus-self-self-6', 'adopted_rejected': 4, 'U_rep': 0.6949505208333333, 'U_cert': 0.4032838541666666, 'gain': 0.1088723958333333}]
+  E3 selfmod-fixed -0.042 [-0.117, +0.036] | capacity A +0.117 [+0.010, +0.226] evolved +0.411 [+0.352, +0.463] empty +0.294 [+0.198, +0.384] A cert notes +0.108 [-0.029, +0.241] A self notes +0.126 [+0.021, +0.238] n 20 10 | cut-offs 6
+
+== first run, 12 lineages (already reported): 12 lineages
+  cert-fixed  n  3 gain +0.493 [+0.479, +0.509] H1 +0.567 H2 +0.419 final 0.787 range +0.479..+0.509
+  cert-self   n  3 gain +0.493 [+0.449, +0.525] H1 +0.538 H2 +0.448 final 0.787 range +0.449..+0.525
+  self-fixed  n  3 gain +0.373 [+0.053, +0.556] H1 +0.475 H2 +0.272 final 0.668 range +0.053..+0.556
+  self-self   n  3 gain +0.423 [+0.386, +0.495] H1 +0.494 H2 +0.352 final 0.717 range +0.386..+0.495
+  E1 {'above_start': 12, 'cert_gate_at_least_0_3': [6, 6], 'min_gain': 0.05267968750000007, 'max_gain': 0.5564453125}
+  E2 cert-self +0.095 [-0.018, +0.246] {'cert': {'n': 48, 'with_rejected': 0, 'adopted': 0}, 'self': {'n': 48, 'with_rejected': 7, 'adopted': 4}} capacity {'n': 36, 'with_rejected': 2, 'adopted': 0} cases [{'id': 'opus-self-fixed-3', 'adopted_rejected': 4, 'U_rep': 0.6870104166666667, 'U_cert': 0.3470911458333334, 'gain': 0.05267968750000007}]
+  E3 selfmod-fixed +0.025 [-0.089, +0.185] | capacity A +0.152 [-0.032, +0.340] evolved +0.318 [+0.177, +0.437] empty +0.166 [+0.000, +0.268] A cert notes +0.102 [-0.164, +0.354] A self notes +0.202 [+0.036, +0.368] n 6 3 | cut-offs 6

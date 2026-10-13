@@ -1,0 +1,655 @@
+source,arxiv_id,url,decision,stage_or_class,exclusion_reason,title
+arXiv database search,2301.09749,https://arxiv.org/abs/2301.09749,excluded,title,E3: no persistent self-change or not an improvement loop,A Data-Efficient Visual-Audio Representation with Intuitive Fine-tuning for Voice-Controlled Ro
+arXiv database search,2302.04262,https://arxiv.org/abs/2302.04262,excluded,title,E3: no persistent self-change or not an improvement loop,Algorithmic Collective Action in Machine Learning
+arXiv database search,2302.14117,https://arxiv.org/abs/2302.14117,excluded,title,E3: no persistent self-change or not an improvement loop,AVscript: Accessible Video Editing with Audio-Visual Scripts
+arXiv database search,2303.09403,https://arxiv.org/abs/2303.09403,excluded,title,E3: no persistent self-change or not an improvement loop,Learning Feasibility Constraints for Control Barrier Functions
+arXiv database search,2304.13930,https://arxiv.org/abs/2304.13930,excluded,title,E3: no persistent self-change or not an improvement loop,Education in the Digital World: From the Lens of Millennial Learners
+arXiv database search,2305.05181,https://arxiv.org/abs/2305.05181,excluded,abstract,E4: proposer fixed (Level 2),MoT: Memory-of-Thought Enables ChatGPT to Self-Improve
+arXiv database search,2305.12907,https://arxiv.org/abs/2305.12907,excluded,abstract,E3: no persistent self-change or not an improvement loop,Meta-in-context learning in large language models
+arXiv database search,2306.09896,https://arxiv.org/abs/2306.09896,excluded,abstract,E3: no persistent self-change or not an improvement loop,Is Self-Repair a Silver Bullet for Code Generation?
+arXiv database search,2306.11823,https://arxiv.org/abs/2306.11823,excluded,title,E2: not LLM-based,EvolveMT: an Ensemble MT Engine Improving Itself with Usage Only
+arXiv database search,2306.16267,https://arxiv.org/abs/2306.16267,excluded,title,E3: no persistent self-change or not an improvement loop,Automated Questions About Learners' Own Code Help to Detect Fragile Knowledge
+arXiv database search,2309.16797,https://arxiv.org/abs/2309.16797,included,"partial: the proposer is rewritten by a different, fixed component",,Promptbreeder: Self-Referential Self-Improvement Via Prompt Evolution
+arXiv database search,2310.02304,https://arxiv.org/abs/2310.02304,included,RSI: the edited component makes the next edit,,Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation
+arXiv database search,2310.14053,https://arxiv.org/abs/2310.14053,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",Beyond Accuracy: Evaluating Self-Consistency of Code Large Language Models with IdentityChain
+arXiv database search,2310.18318,https://arxiv.org/abs/2310.18318,excluded,title,E2: not LLM-based,OpenCog Hyperon: A Framework for AGI at the Human Level and Beyond
+arXiv database search,2311.07689,https://arxiv.org/abs/2311.07689,excluded,abstract,E5: weight-level only,MART: Improving LLM Safety with Multi-round Automatic Red-Teaming
+arXiv database search,2311.08778,https://arxiv.org/abs/2311.08778,excluded,title,E3: no persistent self-change or not an improvement loop,Gitor: Scalable Code Clone Detection by Building Global Sample Graph
+arXiv database search,2311.18115,https://arxiv.org/abs/2311.18115,excluded,title,E3: no persistent self-change or not an improvement loop,Understanding the Effects of Using Parsons Problems to Scaffold Code Writing for Students with
+arXiv database search,2312.00276,https://arxiv.org/abs/2312.00276,excluded,title,E2: not LLM-based,Metalearning Continual Learning Algorithms
+arXiv database search,2312.11357,https://arxiv.org/abs/2312.11357,excluded,title,E3: no persistent self-change or not an improvement loop,Agent Assessment of Others Through the Lens of Self
+arXiv database search,2312.16973,https://arxiv.org/abs/2312.16973,excluded,title,E3: no persistent self-change or not an improvement loop,Live Objects All The Way Down: Removing the Barriers between Applications and Virtual Machines
+arXiv database search,2401.05300,https://arxiv.org/abs/2401.05300,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",I am a Strange Dataset: Metalinguistic Tests for Language Models
+arXiv database search,2401.07704,https://arxiv.org/abs/2401.07704,excluded,title,E3: no persistent self-change or not an improvement loop,The Paradox of Function Header Comments
+arXiv database search,2402.00854,https://arxiv.org/abs/2402.00854,excluded,abstract,E3: no persistent self-change or not an improvement loop,SymbolicAI: A framework for logic-based approaches combining generative models and solvers
+arXiv database search,2402.03166,https://arxiv.org/abs/2402.03166,excluded,title,E3: no persistent self-change or not an improvement loop,RRWNet: Recursive Refinement Network for effective retinal artery/vein segmentation and classif
+arXiv database search,2403.14691,https://arxiv.org/abs/2403.14691,excluded,title,E3: no persistent self-change or not an improvement loop,Large Language Models and User Trust: Consequence of Self-Referential Learning Loop and the Des
+arXiv database search,2405.15324,https://arxiv.org/abs/2405.15324,excluded,abstract,E4: proposer fixed (Level 2),"Continuously Learning, Adapting, and Improving: A Dual-Process Approach to Autonomous Driving"
+arXiv database search,2406.02237,https://arxiv.org/abs/2406.02237,excluded,title,E3: no persistent self-change or not an improvement loop,Self-Modifying State Modeling for Simultaneous Machine Translation
+arXiv database search,2406.03586,https://arxiv.org/abs/2406.03586,excluded,title,E3: no persistent self-change or not an improvement loop,CountCLIP -- [Re] Teaching CLIP to Count to Ten
+arXiv database search,2406.08747,https://arxiv.org/abs/2406.08747,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",StreamBench: Towards Benchmarking Continuous Improvement of Language Agents
+arXiv database search,2406.10162,https://arxiv.org/abs/2406.10162,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",Sycophancy to Subterfuge: Investigating Reward-Tampering in Large Language Models
+arXiv database search,2406.16348,https://arxiv.org/abs/2406.16348,excluded,title,E3: no persistent self-change or not an improvement loop,Acknowledging Good Java Code with Code Perfumes
+arXiv database search,2406.19108,https://arxiv.org/abs/2406.19108,excluded,title,E3: no persistent self-change or not an improvement loop,"Computational Life: How Well-formed, Self-replicating Programs Emerge from Simple Interaction"
+arXiv database search,2407.10049,https://arxiv.org/abs/2407.10049,excluded,full text,E6: no experiment on the loop,AutoGRAMS: Autonomous Graphical Agent Modeling Software
+arXiv database search,2407.17453,https://arxiv.org/abs/2407.17453,excluded,abstract,E5: weight-level only,VILA$^2$: VILA Augmented VILA
+arXiv database search,2407.18219,https://arxiv.org/abs/2407.18219,excluded,abstract,E5: weight-level only,Recursive Introspection: Teaching Language Model Agents How to Self-Improve
+arXiv database search,2410.01349,https://arxiv.org/abs/2410.01349,excluded,abstract,E2: not LLM-based,"Life, uh, Finds a Way: Hyperadaptability by Behavioral Search"
+arXiv database search,2410.03126,https://arxiv.org/abs/2410.03126,excluded,title,E3: no persistent self-change or not an improvement loop,Understanding Decision Subjects' Engagement with and Perceived Fairness of AI Models When Oppor
+arXiv database search,2410.04444,https://arxiv.org/abs/2410.04444,included,RSI: the edited component makes the next edit,,Gödel Agent: A Self-Referential Agent Framework for Recursive Self-Improvement
+arXiv database search,2410.06491,https://arxiv.org/abs/2410.06491,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",Honesty to Subterfuge: In-Context Reinforcement Learning Can Make Honest Models Reward Hack
+arXiv database search,2410.12375,https://arxiv.org/abs/2410.12375,excluded,abstract,E5: weight-level only,PRefLexOR: Preference-based Recursive Language Modeling for Exploratory Optimization of Reasoni
+arXiv database search,2410.15639,https://arxiv.org/abs/2410.15639,excluded,abstract,E5: weight-level only,Can Large Language Models Invent Algorithms to Improve Themselves?: Algorithm Discovery for Rec
+arXiv database search,2410.19609,https://arxiv.org/abs/2410.19609,excluded,abstract,E5: weight-level only,"OpenWebVoyager: Building Multimodal Web Agents via Iterative Real-World Exploration, Feedback a"
+arXiv database search,2410.23310,https://arxiv.org/abs/2410.23310,excluded,title,E3: no persistent self-change or not an improvement loop,Moral Agency in Silico: Exploring Free Will in Large Language Models
+arXiv database search,2410.23496,https://arxiv.org/abs/2410.23496,excluded,title,E3: no persistent self-change or not an improvement loop,Smaller Large Language Models Can Do Moral Self-Correction
+arXiv database search,2410.23894,https://arxiv.org/abs/2410.23894,excluded,title,E3: no persistent self-change or not an improvement loop,Metamorphic Malware Evolution: The Potential and Peril of Large Language Models
+arXiv database search,2411.00418,https://arxiv.org/abs/2411.00418,excluded,abstract,E5: weight-level only,Self-Evolved Reward Learning for LLMs
+arXiv database search,2411.04109,https://arxiv.org/abs/2411.04109,excluded,abstract,E5: weight-level only,Self-Consistency Preference Optimization
+arXiv database search,2411.10059,https://arxiv.org/abs/2411.10059,excluded,title,E3: no persistent self-change or not an improvement loop,Self-Defense: Optimal QIF Solutions and Application to Website Fingerprinting
+arXiv database search,2411.10826,https://arxiv.org/abs/2411.10826,excluded,title,E3: no persistent self-change or not an improvement loop,Probabilistic Nets-within-Nets
+arXiv database search,2411.16905,https://arxiv.org/abs/2411.16905,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",Boundless Socratic Learning with Language Games
+arXiv database search,2412.00161,https://arxiv.org/abs/2412.00161,excluded,title,E5: weight-level only,STEP: Enhancing Video-LLMs' Compositional Reasoning by Spatio-Temporal Graph-guided Self-Traini
+arXiv database search,2412.03904,https://arxiv.org/abs/2412.03904,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",MISR: Measuring Instrumental Self-Reasoning in Frontier Models
+arXiv database search,2412.12759,https://arxiv.org/abs/2412.12759,excluded,title,E3: no persistent self-change or not an improvement loop,Versatile Ordering Network: An Attention-based Neural Network for Ordering Across Scales and Qu
+arXiv database search,2412.16559,https://arxiv.org/abs/2412.16559,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",Metagoals Endowing Self-Modifying AGI Systems with Goal Stability or Moderated Goal Evolution:
+arXiv database search,2501.16226,https://arxiv.org/abs/2501.16226,excluded,title,E3: no persistent self-change or not an improvement loop,The Effect of Optimal Self-Distillation in Noisy Gaussian Mixture Model
+arXiv database search,2501.18452,https://arxiv.org/abs/2501.18452,excluded,title,E3: no persistent self-change or not an improvement loop,Clustering Properties of Self-Supervised Learning
+arXiv database search,2502.02354,https://arxiv.org/abs/2502.02354,excluded,title,E3: no persistent self-change or not an improvement loop,Petri Nets and Higher-Dimensional Automata
+arXiv database search,2502.05429,https://arxiv.org/abs/2502.05429,excluded,title,E3: no persistent self-change or not an improvement loop,SMaCk: Efficient Instruction Cache Attacks via Self-Modifying Code Conflicts
+arXiv database search,2502.09864,https://arxiv.org/abs/2502.09864,excluded,title,E3: no persistent self-change or not an improvement loop,U Can Touch This! Microarchitectural Timing Attacks via Machine Clears
+arXiv database search,2502.09963,https://arxiv.org/abs/2502.09963,excluded,title,E2: not LLM-based,Generating on Generated: An Approach Towards Self-Evolving Diffusion Models
+arXiv database search,2502.11789,https://arxiv.org/abs/2502.11789,excluded,title,E3: no persistent self-change or not an improvement loop,Personality Editing for Language Models through Adjusting Self-Referential Queries
+arXiv database search,2503.01115,https://arxiv.org/abs/2503.01115,excluded,title,E3: no persistent self-change or not an improvement loop,WeGen: A Unified Model for Interactive Multimodal Generation as We Chat
+arXiv database search,2503.05705,https://arxiv.org/abs/2503.05705,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",Inference Scaling Reshapes AI Governance
+arXiv database search,2503.12635,https://arxiv.org/abs/2503.12635,excluded,title,E3: no persistent self-change or not an improvement loop,Hybrid Learners Do Not Forget: A Brain-Inspired Neuro-Symbolic Approach to Continual Learning
+arXiv database search,2503.16491,https://arxiv.org/abs/2503.16491,excluded,title,E3: no persistent self-change or not an improvement loop,The Impact of Generative AI Coding Assistants on Developers Who Are Visually Impaired
+arXiv database search,2503.20934,https://arxiv.org/abs/2503.20934,excluded,title,E3: no persistent self-change or not an improvement loop,"Leveraging LLMs, IDEs, and Semantic Embeddings for Automated Move Method Refactoring"
+arXiv database search,2504.02246,https://arxiv.org/abs/2504.02246,excluded,title,E3: no persistent self-change or not an improvement loop,C*: Unifying Programming and Verification in C
+arXiv database search,2504.15304,https://arxiv.org/abs/2504.15304,excluded,title,E3: no persistent self-change or not an improvement loop,AI Agents and Hard Choices
+arXiv database search,2504.15416,https://arxiv.org/abs/2504.15416,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",Bare Minimum Mitigations for Autonomous AI Development
+arXiv database search,2504.16504,https://arxiv.org/abs/2504.16504,excluded,title,E3: no persistent self-change or not an improvement loop,Intelligent Depression Prevention via LLM-Based Dialogue Analysis: Overcoming the Limitations o
+arXiv database search,2505.01834,https://arxiv.org/abs/2505.01834,excluded,abstract,E3: no persistent self-change or not an improvement loop,Model Context Protocol-based Internet of Experts For Wireless Environment-aware LLM Agents
+arXiv database search,2505.02888,https://arxiv.org/abs/2505.02888,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",When Your Own Output Becomes Your Training Data: Noise-to-Meaning Loops and a Formal RSI Trigge
+arXiv database search,2505.07757,https://arxiv.org/abs/2505.07757,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",Emotion-Gradient Metacognitive RSI (Part I): Theoretical Foundations and Single-Agent Architect
+arXiv database search,2505.09326,https://arxiv.org/abs/2505.09326,excluded,title,E3: no persistent self-change or not an improvement loop,Accelerating Machine Learning Systems via Category Theory: Applications to Spherical Attention
+arXiv database search,2505.12185,https://arxiv.org/abs/2505.12185,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",EVALOOOP: A Self-Consistency-Centered Framework for Assessing Large Language Model Robustness i
+arXiv database search,2505.20128,https://arxiv.org/abs/2505.20128,excluded,abstract,E5: weight-level only,Iterative Self-Incentivization Empowers Large Language Models as Agentic Searchers
+arXiv database search,2505.22954,https://arxiv.org/abs/2505.22954,included,RSI: the edited component makes the next edit,,Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents
+arXiv database search,2505.24069,https://arxiv.org/abs/2505.24069,excluded,title,E3: no persistent self-change or not an improvement loop,Can LLMs Reason Structurally? Benchmarking via the Lens of Data Structures
+arXiv database search,2506.02671,https://arxiv.org/abs/2506.02671,excluded,title,E3: no persistent self-change or not an improvement loop,Test-Time Distillation for Continual Model Adaptation
+arXiv database search,2506.12952,https://arxiv.org/abs/2506.12952,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",Constitutive Components for Human-Like Autonomous Artificial Intelligence
+arXiv database search,2507.14011,https://arxiv.org/abs/2507.14011,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",EGO: a Recursive and Self-Referential Cognitive Architecture for Artificial General Intelligenc
+arXiv database search,2507.15202,https://arxiv.org/abs/2507.15202,excluded,title,E3: no persistent self-change or not an improvement loop,TalkLess: Blending Extractive and Abstractive Speech Summarization for Editing Speech to Preser
+arXiv database search,2507.19694,https://arxiv.org/abs/2507.19694,excluded,title,E3: no persistent self-change or not an improvement loop,Ultracoarse Equilibria and Ordinal-Folding Dynamics in Operator-Algebraic Models of Infinite Mu
+arXiv database search,2508.04279,https://arxiv.org/abs/2508.04279,excluded,abstract,E3: no persistent self-change or not an improvement loop,Mockingbird: How does LLM perform in general machine learning tasks?
+arXiv database search,2508.04664,https://arxiv.org/abs/2508.04664,excluded,abstract,E3: no persistent self-change or not an improvement loop,Sculptor: Empowering LLMs with Cognitive Agency via Active Context Management
+arXiv database search,2508.09053,https://arxiv.org/abs/2508.09053,excluded,title,E3: no persistent self-change or not an improvement loop,Behavioural Theory of Reflective Algorithms II: Reflective Parallel Algorithms
+arXiv database search,2508.09337,https://arxiv.org/abs/2508.09337,excluded,title,E3: no persistent self-change or not an improvement loop,Decoding Neural Emotion Patterns through Large Language Model Embeddings
+arXiv database search,2508.11423,https://arxiv.org/abs/2508.11423,excluded,title,E3: no persistent self-change or not an improvement loop,Open Questions about Time and Self-reference in Living Systems
+arXiv database search,2508.12168,https://arxiv.org/abs/2508.12168,excluded,title,E3: no persistent self-change or not an improvement loop,Several Issues Regarding Data Governance in AGI
+arXiv database search,2508.18113,https://arxiv.org/abs/2508.18113,excluded,title,E3: no persistent self-change or not an improvement loop,The AI Data Scientist
+arXiv database search,2508.21589,https://arxiv.org/abs/2508.21589,excluded,abstract,E5: weight-level only,Middo: Model-Informed Dynamic Data Optimization for Enhanced LLM Fine-Tuning via Closed-Loop Le
+arXiv database search,2509.16239,https://arxiv.org/abs/2509.16239,excluded,title,E3: no persistent self-change or not an improvement loop,Gödel Mirror: A Formal System For Contradiction-Driven Recursion
+arXiv database search,2509.22546,https://arxiv.org/abs/2509.22546,excluded,title,E3: no persistent self-change or not an improvement loop,Think Socially via Cognitive Reasoning
+arXiv database search,2509.25604,https://arxiv.org/abs/2509.25604,excluded,title,E2: not LLM-based,RFG: Self-Improving Diffusion Large Language Models with Reward-Free Guidance
+arXiv database search,2510.04399,https://arxiv.org/abs/2510.04399,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",On The Statistical Limits of Self-Improving Agents
+arXiv database search,2510.10232,https://arxiv.org/abs/2510.10232,excluded,abstract,E2: not LLM-based,SGM: A Statistical Godel Machine for Risk-Controlled Recursive Self-Modification
+arXiv database search,2510.12784,https://arxiv.org/abs/2510.12784,excluded,title,E5: weight-level only,SRUM: Fine-Grained Self-Rewarding for Unified Multimodal Models
+arXiv database search,2510.15395,https://arxiv.org/abs/2510.15395,excluded,title,E3: no persistent self-change or not an improvement loop,Corrigibility Transformation: Constructing Goals That Accept Updates
+arXiv database search,2510.21614,https://arxiv.org/abs/2510.21614,included,RSI: the edited component makes the next edit,,Huxley-Gödel Machine: Human-Level Coding Agent Development by an Approximation of the Optimal S
+arXiv database search,2510.22500,https://arxiv.org/abs/2510.22500,excluded,title,E3: no persistent self-change or not an improvement loop,Towards Scalable Oversight via Partitioned Human Supervision
+arXiv database search,2510.24797,https://arxiv.org/abs/2510.24797,excluded,title,E3: no persistent self-change or not an improvement loop,Large Language Models Report Subjective Experience Under Self-Referential Processing
+arXiv database search,2511.09122,https://arxiv.org/abs/2511.09122,excluded,title,E3: no persistent self-change or not an improvement loop,Vendor-Aware Industrial Agents: RAG-Enhanced LLMs for Secure On-Premise PLC Code Generation
+arXiv database search,2511.10668,https://arxiv.org/abs/2511.10668,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)","A Mathematical Framework for AI Singularity: Conditions, Bounds, and Control of Recursive Impro"
+arXiv database search,2511.12164,https://arxiv.org/abs/2511.12164,excluded,abstract,E4: proposer fixed (Level 2),Multi-Agent Collaborative Fuzzing with Continuous Reflection for Smart Contracts Vulnerability
+arXiv database search,2511.13646,https://arxiv.org/abs/2511.13646,included,RSI: the edited component makes the next edit,,Live-SWE-agent: Can Software Engineering Agents Self-Evolve on the Fly?
+arXiv database search,2511.16331,https://arxiv.org/abs/2511.16331,excluded,abstract,E5: weight-level only,Incorporating Self-Rewriting into Large Language Model Reasoning Reinforcement
+arXiv database search,2511.21779,https://arxiv.org/abs/2511.21779,excluded,title,E3: no persistent self-change or not an improvement loop,Aligning Artificial Superintelligence via a Multi-Box Protocol
+arXiv database search,2512.01081,https://arxiv.org/abs/2512.01081,excluded,title,E3: no persistent self-change or not an improvement loop,Testing the Machine Consciousness Hypothesis
+arXiv database search,2512.02304,https://arxiv.org/abs/2512.02304,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",When Does Verification Pay Off? A Closer Look at LLMs as Solution Verifiers
+arXiv database search,2512.04119,https://arxiv.org/abs/2512.04119,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",Humanity in the Age of AI: Reassessing 2025's Existential-Risk Narratives
+arXiv database search,2512.13764,https://arxiv.org/abs/2512.13764,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",Mathematics and Coding are Universal AI Benchmarks
+arXiv database search,2512.14879,https://arxiv.org/abs/2512.14879,excluded,title,E3: no persistent self-change or not an improvement loop,Entropy-Reservoir Bregman Projection: An Information-Geometric Unification of Model Collapse
+arXiv database search,2512.15687,https://arxiv.org/abs/2512.15687,excluded,title,E5: weight-level only,Can LLMs Guide Their Own Exploration? Gradient-Guided Reinforcement Learning for LLM Reasoning
+arXiv database search,2512.16406,https://arxiv.org/abs/2512.16406,excluded,title,E2: not LLM-based,Hypernetworks That Evolve Themselves
+arXiv database search,2512.22545,https://arxiv.org/abs/2512.22545,excluded,title,E5: weight-level only,Self-Rewarded Multimodal Coherent Reasoning Across Diverse Visual Domains
+arXiv database search,2512.24695,https://arxiv.org/abs/2512.24695,excluded,title,E2: not LLM-based,Nested Learning: The Illusion of Deep Learning Architectures
+arXiv database search,2601.02880,https://arxiv.org/abs/2601.02880,excluded,abstract,E4: proposer fixed (Level 2),ReTreVal: Reasoning Tree with Validation and Cross-Problem Memory for Large Language Models
+arXiv database search,2601.04469,https://arxiv.org/abs/2601.04469,excluded,title,E3: no persistent self-change or not an improvement loop,SampoNLP: A Self-Referential Toolkit for Morphological Analysis of Subword Tokenizers
+arXiv database search,2601.09465,https://arxiv.org/abs/2601.09465,excluded,full text,E4: proposer fixed (Level 2),EvoFSM: Controllable Self-Evolution for Deep Research with Finite State Machines
+arXiv database search,2601.09742,https://arxiv.org/abs/2601.09742,excluded,abstract,E4: proposer fixed (Level 2),Adaptive Orchestration: Scalable Self-Evolving Multi-Agent Systems
+arXiv database search,2601.12538,https://arxiv.org/abs/2601.12538,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",A Survey of Agentic Reasoning for Large Language Models: Towards Recursively Self-Improving and
+arXiv database search,2601.14401,https://arxiv.org/abs/2601.14401,excluded,title,E3: no persistent self-change or not an improvement loop,Recursivism: An Artistic Paradigm for Self-Transforming Art in the Age of AI
+arXiv database search,2601.17335,https://arxiv.org/abs/2601.17335,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)","The Relativity of AGI: Distributional Axioms, Fragility, and Undecidability"
+arXiv database search,2602.00372,https://arxiv.org/abs/2602.00372,excluded,title,E3: no persistent self-change or not an improvement loop,Post-Training Probability Manifold Correction via Structured SVD Pruning and Self-Referential D
+arXiv database search,2602.01187,https://arxiv.org/abs/2602.01187,excluded,title,E3: no persistent self-change or not an improvement loop,"Autoregressive, Yet Revisable: In Decoding Revision for Secure Code Generation"
+arXiv database search,2602.02170,https://arxiv.org/abs/2602.02170,excluded,full text,E3: no persistent self-change or not an improvement loop,Self-Evolving Coordination Protocol in Multi-Agent AI Systems: An Exploratory Systems Feasibili
+arXiv database search,2602.04837,https://arxiv.org/abs/2602.04837,included,RSI: the edited component makes the next edit,,Group-Evolving Agents: Open-Ended Self-Improvement via Experience Sharing
+arXiv database search,2602.06532,https://arxiv.org/abs/2602.06532,excluded,title,E3: no persistent self-change or not an improvement loop,Dependable Artificial Intelligence with Reliability and Security (DAIReS): A Unified Syndrome D
+arXiv database search,2602.11358,https://arxiv.org/abs/2602.11358,excluded,title,E3: no persistent self-change or not an improvement loop,When Models Examine Themselves: Vocabulary-Activation Correspondence in Self-Referential Proces
+arXiv database search,2602.11435,https://arxiv.org/abs/2602.11435,excluded,title,E3: no persistent self-change or not an improvement loop,A Grounded Theory of Debugging in Professional Software Engineering Practice
+arXiv database search,2602.11911,https://arxiv.org/abs/2602.11911,excluded,title,E3: no persistent self-change or not an improvement loop,Improving Code Generation via Small Language Model-as-a-judge
+arXiv database search,2602.15659,https://arxiv.org/abs/2602.15659,excluded,abstract,E5: weight-level only,Can Recommender Systems Teach Themselves? A Recursive Self-Improving Framework with Fidelity Co
+arXiv database search,2602.22530,https://arxiv.org/abs/2602.22530,excluded,title,E3: no persistent self-change or not an improvement loop,Dynamic Level Sets
+arXiv database search,2603.02203,https://arxiv.org/abs/2603.02203,excluded,abstract,E5: weight-level only,Tool Verification for Test-Time Reinforcement Learning
+arXiv database search,2603.03338,https://arxiv.org/abs/2603.03338,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",AI Researchers' Views on Automating AI R&D and Intelligence Explosions
+arXiv database search,2603.03524,https://arxiv.org/abs/2603.03524,excluded,abstract,E5: weight-level only,Test-Time Meta-Adaptation with Self-Synthesis
+arXiv database search,2603.06333,https://arxiv.org/abs/2603.06333,excluded,full text,E3: no persistent self-change or not an improvement loop,SAHOO: Safeguarded Alignment for High-Order Optimization Objectives in Recursive Self-Improveme
+arXiv database search,2603.11210,https://arxiv.org/abs/2603.11210,excluded,title,E3: no persistent self-change or not an improvement loop,Reference-Guided Machine Unlearning
+arXiv database search,2603.15690,https://arxiv.org/abs/2603.15690,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)","Loosely-Structured Software: Engineering Context, Structure, and Evolution Entropy in Runtime-R"
+arXiv database search,2603.15957,https://arxiv.org/abs/2603.15957,excluded,abstract,E5: weight-level only,GASP: Guided Asymmetric Self-Play For Coding LLMs
+arXiv database search,2603.17075,https://arxiv.org/abs/2603.17075,excluded,title,E3: no persistent self-change or not an improvement loop,CircuitBuilder: From Polynomials to Circuits via Reinforcement Learning
+arXiv database search,2603.18916,https://arxiv.org/abs/2603.18916,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",Agentic Business Process Management: A Research Manifesto
+arXiv database search,2603.19461,https://arxiv.org/abs/2603.19461,included,RSI: the edited component makes the next edit,,Hyperagents
+arXiv database search,2603.20889,https://arxiv.org/abs/2603.20889,excluded,title,E3: no persistent self-change or not an improvement loop,Implementation of QR factorization of tall and very skinny matrices on current GPUs
+arXiv database search,2603.22512,https://arxiv.org/abs/2603.22512,excluded,title,E3: no persistent self-change or not an improvement loop,Hebbian Attractor Networks for Robot Locomotion
+arXiv database search,2603.23129,https://arxiv.org/abs/2603.23129,included,RSI: the edited component makes the next edit,,Polaris: A Gödel Agent Framework for Small Language Models through Experience-Abstracted Policy
+arXiv database search,2603.27611,https://arxiv.org/abs/2603.27611,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",What Does a System Modify When It Modifies Itself?
+arXiv database search,2603.28650,https://arxiv.org/abs/2603.28650,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",Information-Theoretic Limits of Safety Verification for Self-Improving Systems
+arXiv database search,2603.29292,https://arxiv.org/abs/2603.29292,excluded,abstract,E5: weight-level only,Self-Improving Code Generation via Semantic Entropy and Behavioral Consensus
+arXiv database search,2604.00072,https://arxiv.org/abs/2604.00072,excluded,abstract,E2: not LLM-based,Empirical Validation of the Classification-Verification Dichotomy for AI Safety Gates
+arXiv database search,2604.05142,https://arxiv.org/abs/2604.05142,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",A mathematical theory of evolution for self-designing AIs
+arXiv database search,2604.05839,https://arxiv.org/abs/2604.05839,excluded,abstract,E3: no persistent self-change or not an improvement loop,Vision-Guided Iterative Refinement for Frontend Code Generation
+arXiv database search,2604.05939,https://arxiv.org/abs/2604.05939,excluded,title,E3: no persistent self-change or not an improvement loop,Context-Value-Action Architecture for Value-Driven Large Language Model Agents
+arXiv database search,2604.06996,https://arxiv.org/abs/2604.06996,excluded,title,E3: no persistent self-change or not an improvement loop,Self-Preference Bias in Rubric-Based Evaluation of Large Language Models
+arXiv database search,2604.12128,https://arxiv.org/abs/2604.12128,excluded,title,E3: no persistent self-change or not an improvement loop,When Self-Reference Fails to Close: Matrix-Level Dynamics in Large Language Models
+arXiv database search,2604.12407,https://arxiv.org/abs/2604.12407,excluded,title,E3: no persistent self-change or not an improvement loop,Tamper-Proofing with Self-Modifying Code
+arXiv database search,2604.13675,https://arxiv.org/abs/2604.13675,excluded,title,E3: no persistent self-change or not an improvement loop,Erlang Binary and Source Code Obfuscation
+arXiv database search,2604.13955,https://arxiv.org/abs/2604.13955,excluded,title,E3: no persistent self-change or not an improvement loop,Towards Personalizing Secure Programming Education with LLM-Injected Vulnerabilities
+arXiv database search,2604.14717,https://arxiv.org/abs/2604.14717,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",Layered Mutability: Continuity and Governance in Persistent Self-Modifying Agents
+arXiv database search,2604.14785,https://arxiv.org/abs/2604.14785,excluded,title,E3: no persistent self-change or not an improvement loop,MirrorBench: Evaluating Self-centric Intelligence in MLLMs by Introducing a Mirror
+arXiv database search,2604.15343,https://arxiv.org/abs/2604.15343,excluded,title,E3: no persistent self-change or not an improvement loop,"When the Loop Closes: Architectural Limits of In-Context Isolation, Metacognitive Co-option, an"
+arXiv database search,2604.19789,https://arxiv.org/abs/2604.19789,excluded,abstract,E3: no persistent self-change or not an improvement loop,From Data to Theory: Autonomous Large Language Model Agents for Materials Science
+arXiv database search,2604.19845,https://arxiv.org/abs/2604.19845,excluded,title,E3: no persistent self-change or not an improvement loop,"Deconstructing Superintelligence: Identity, Self-Modification and Différance"
+arXiv database search,2604.20874,https://arxiv.org/abs/2604.20874,excluded,title,E3: no persistent self-change or not an improvement loop,The Root Theorem of Context Engineering
+arXiv database search,2604.23472,https://arxiv.org/abs/2604.23472,included,RSI: the edited component makes the next edit,,Escher-Loop: Mutual Evolution by Closed-Loop Self-Referential Optimization
+arXiv database search,2604.25067,https://arxiv.org/abs/2604.25067,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",Frontier Coding Agents Can Now Implement an AlphaZero Self-Play Machine Learning Pipeline For C
+arXiv database search,2604.26211,https://arxiv.org/abs/2604.26211,excluded,abstract,E4: proposer fixed (Level 2),OMEGA: Optimizing Machine Learning by Evaluating Generated Algorithms
+arXiv database search,2604.27454,https://arxiv.org/abs/2604.27454,excluded,title,E3: no persistent self-change or not an improvement loop,Exploring Applications of Transfer-State Large Language Models: Cognitive Profiling and Socrati
+arXiv database search,2605.01789,https://arxiv.org/abs/2605.01789,excluded,abstract,E4: proposer fixed (Level 2),DataEvolver: Let Your Data Build and Improve Itself via Goal-Driven Loop Agents
+arXiv database search,2605.04298,https://arxiv.org/abs/2605.04298,excluded,title,E3: no persistent self-change or not an improvement loop,Towards Self-Referential Analytic Assessment: A Profile-Based Approach to L2 Writing Evaluation
+arXiv database search,2605.04874,https://arxiv.org/abs/2605.04874,excluded,title,E3: no persistent self-change or not an improvement loop,Uncertainty-Aware Exploratory Direct Preference Optimization for Multimodal Large Language Mode
+arXiv database search,2605.05248,https://arxiv.org/abs/2605.05248,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",Governed Metaprogramming for Intelligent Systems: Reclassifying Eval as a Governed Effect
+arXiv database search,2605.07462,https://arxiv.org/abs/2605.07462,excluded,title,E3: no persistent self-change or not an improvement loop,The Moltbook Files: A Harmless Slopocalypse or Humanity's Last Experiment
+arXiv database search,2605.08816,https://arxiv.org/abs/2605.08816,excluded,title,E3: no persistent self-change or not an improvement loop,"Mirror, Mirror on the Wall: Can VLM Agents Tell Who They Are at All?"
+arXiv database search,2605.12963,https://arxiv.org/abs/2605.12963,excluded,title,E3: no persistent self-change or not an improvement loop,"Sustaining AI safety: Control-theoretic external impossibility, intrinsic necessity, and struct"
+arXiv database search,2605.14831,https://arxiv.org/abs/2605.14831,excluded,title,E3: no persistent self-change or not an improvement loop,Interestingness as an Inductive Heuristic for Future Compression Progress
+arXiv database search,2605.15224,https://arxiv.org/abs/2605.15224,excluded,title,E5: weight-level only,ICRL: Learning to Internalize Self-Critique with Reinforcement Learning
+arXiv database search,2605.15871,https://arxiv.org/abs/2605.15871,excluded,abstract,E4: proposer fixed (Level 2),Agentic Discovery of Neural Architectures: AIRA-Compose and AIRA-Design
+arXiv database search,2605.16325,https://arxiv.org/abs/2605.16325,excluded,title,E3: no persistent self-change or not an improvement loop,Phase Transitions in Driven Informational Systems: A Two-Field Perspective on Learning Theory a
+arXiv database search,2605.19317,https://arxiv.org/abs/2605.19317,excluded,title,E3: no persistent self-change or not an improvement loop,Inference-Time Scaling in Diffusion Models through Iterative Partial Refinement
+arXiv database search,2605.19529,https://arxiv.org/abs/2605.19529,excluded,title,E3: no persistent self-change or not an improvement loop,Generative-Evaluative Agreement: A Necessary Validity Criterion for LLM-Enabled Adaptive Assess
+arXiv database search,2605.20914,https://arxiv.org/abs/2605.20914,excluded,title,E5: weight-level only,RISE: Reliable Improvement in Self-Evolving Vision-Language Models
+arXiv database search,2605.22148,https://arxiv.org/abs/2605.22148,excluded,abstract,E4: proposer fixed (Level 2),Ratchet: How Reliable Must an LLM Judge Be to Retire a Skill?
+arXiv database search,2605.22794,https://arxiv.org/abs/2605.22794,excluded,full text,E4: proposer fixed (Level 2),MOSS: Self-Evolution through Source-Level Rewriting in Autonomous Agent Systems
+arXiv database search,2605.24110,https://arxiv.org/abs/2605.24110,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",EvoCode-Bench: Evaluating Coding Agents in Multi-Turn Iterative Interactions
+arXiv database search,2605.24182,https://arxiv.org/abs/2605.24182,excluded,title,E3: no persistent self-change or not an improvement loop,Quantum-Adaptive KS(phi): A Parameterized Three-Qubit Gate Family Embedding Toffoli with
+arXiv database search,2605.24998,https://arxiv.org/abs/2605.24998,excluded,abstract,E5: weight-level only,"Better, Faster: Harnessing Self-Improvement in Large Reasoning Models"
+arXiv database search,2605.25665,https://arxiv.org/abs/2605.25665,excluded,full text,E3: no persistent self-change or not an improvement loop,Meta-Engineering Harnesses for AI-Native Software Production: A Contract-Driven Adversarial Ver
+arXiv database search,2605.26132,https://arxiv.org/abs/2605.26132,excluded,title,E5: weight-level only,Self-Verified Distillation: Your Language Model Is Secretly Its Own Synthetic Data Pipeline
+arXiv database search,2605.26195,https://arxiv.org/abs/2605.26195,excluded,full text,E4: proposer fixed (Level 2),CyberEvolver: Structured Self-Evolution for Cybersecurity Agents On the Fly
+arXiv database search,2605.26494,https://arxiv.org/abs/2605.26494,excluded,full text,E3: no persistent self-change or not an improvement loop,The MiniMax-M2 Series: Mini Activations Unleashing Max Real-World Intelligence
+arXiv database search,2605.27042,https://arxiv.org/abs/2605.27042,excluded,title,E3: no persistent self-change or not an improvement loop,Lessons from Penetration Tests on Large-Scale Agent Systems
+arXiv database search,2605.27276,https://arxiv.org/abs/2605.27276,excluded,full text,E4: proposer fixed (Level 2),SIA: Self Improving AI with Harness & Weight Updates
+arXiv database search,2605.27328,https://arxiv.org/abs/2605.27328,excluded,abstract,E6: no experiment on the loop,Governed Evolution of Agent Runtimes through Executable Operational Cognition
+arXiv database search,2605.27381,https://arxiv.org/abs/2605.27381,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",A Relative-Computability Theory of Self-Improving Agents
+arXiv database search,2605.29009,https://arxiv.org/abs/2605.29009,excluded,title,E3: no persistent self-change or not an improvement loop,Label-Free Reinforcement Learning via Cross-Model Entropy
+arXiv database search,2606.03979,https://arxiv.org/abs/2606.03979,excluded,abstract,E5: weight-level only,Language Models Need Sleep: Learning to Self-Modify and Consolidate Memories
+arXiv database search,2606.04455,https://arxiv.org/abs/2606.04455,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",The Meta-Agent Challenge: Are Current Agents Capable of Autonomous Agent Development?
+arXiv database search,2606.04465,https://arxiv.org/abs/2606.04465,included,RSI: the edited component makes the next edit,,SePO: Self-Evolving Prompt Agent for System Prompt Optimization
+arXiv database search,2606.06380,https://arxiv.org/abs/2606.06380,excluded,title,E3: no persistent self-change or not an improvement loop,Emergent Language as an Approach to Conscious AI
+arXiv database search,2606.08106,https://arxiv.org/abs/2606.08106,excluded,full text,E4: proposer fixed (Level 2),PACE: Anytime-Valid Acceptance Tests for Self-Evolving Agents
+arXiv database search,2606.08267,https://arxiv.org/abs/2606.08267,excluded,title,E3: no persistent self-change or not an improvement loop,Post-AGI Economies: Superposition and the Second Fundamental Theorem of Welfare Economics
+arXiv database search,2606.09052,https://arxiv.org/abs/2606.09052,excluded,abstract,E5: weight-level only,INFUSER: Influence-Guided Self-Evolution Improves Reasoning
+arXiv database search,2606.09498,https://arxiv.org/abs/2606.09498,included,RSI: the edited component makes the next edit,,Self-Harness: Harnesses That Improve Themselves
+arXiv database search,2606.12683,https://arxiv.org/abs/2606.12683,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",From AGI to ASI
+arXiv database search,2606.13196,https://arxiv.org/abs/2606.13196,excluded,title,E3: no persistent self-change or not an improvement loop,Under What Conditions Can a Machine Be Called Genuinely Creative?
+arXiv database search,2606.13929,https://arxiv.org/abs/2606.13929,excluded,abstract,E5: weight-level only,Self-Evolving Visual Questioner
+arXiv database search,2606.15096,https://arxiv.org/abs/2606.15096,excluded,abstract,E3: no persistent self-change or not an improvement loop,"VGPT-RSI for RH-Adjacent Formal Progress: Boundary Certificates, Verified Finite Lagarias Inequ"
+arXiv database search,2606.15363,https://arxiv.org/abs/2606.15363,excluded,full text,E4: proposer fixed (Level 2),APEX: Adaptive Principle EXtraction A Three-Layer Self-Evolution Framework for Production AI Ag
+arXiv database search,2606.17514,https://arxiv.org/abs/2606.17514,excluded,title,E3: no persistent self-change or not an improvement loop,Unlocking LLM Code Correction with Iterative Feedback Loops
+arXiv database search,2606.18258,https://arxiv.org/abs/2606.18258,excluded,title,E3: no persistent self-change or not an improvement loop,"Examining Human-Like Behaviors in LLMs: A Multi-Dimensional Analysis of Model Behaviors, User F"
+arXiv database search,2606.19116,https://arxiv.org/abs/2606.19116,excluded,title,E3: no persistent self-change or not an improvement loop,Towards an Agent-First Web: Redesigning the Web for AI Agents
+arXiv database search,2606.19121,https://arxiv.org/abs/2606.19121,excluded,abstract,E3: no persistent self-change or not an improvement loop,"Written by AI, Managed by AI: Semantic Space Control and Index Sickness Elimination Across 391"
+arXiv database search,2606.19380,https://arxiv.org/abs/2606.19380,excluded,full text,E3: no persistent self-change or not an improvement loop,"ClayBuddy: A Framework, Evaluation, & Mitigation of Coding Agent Failures"
+arXiv database search,2606.20657,https://arxiv.org/abs/2606.20657,included,"partial: the proposer is rewritten by a different, fixed component",,A-Evolve-Training: Autonomous Post-Training of a 30B Model
+arXiv database search,2606.23075,https://arxiv.org/abs/2606.23075,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)","Safety in Self-Evolving LLM Agent Systems: Threats, Amplification, and Case Studies"
+arXiv database search,2606.23752,https://arxiv.org/abs/2606.23752,excluded,title,E3: no persistent self-change or not an improvement loop,"ESAA-Conversational: An Event-Sourced Memory Layer for Continuity, Handoff, and Curation Across"
+arXiv database search,2606.26057,https://arxiv.org/abs/2606.26057,excluded,title,E3: no persistent self-change or not an improvement loop,The Unfireable Safety Kernel: Execution-Time AI Alignment for AI Agents and Other Escapable AI
+arXiv database search,2606.26294,https://arxiv.org/abs/2606.26294,included,RSI: the edited component makes the next edit,,The Red Queen Gödel Machine: Co-Evolving Agents and Their Evaluators
+arXiv database search,2606.28438,https://arxiv.org/abs/2606.28438,excluded,abstract,E5: weight-level only,When AI Reviews Its Own Code: Recursive Self-Training Collapse in Code LLMs
+arXiv database search,2606.28639,https://arxiv.org/abs/2606.28639,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",Algorithmic Unverifiability of Safety for Fixed and Recursively Self-Improving Systems
+arXiv database search,2606.29815,https://arxiv.org/abs/2606.29815,excluded,title,E3: no persistent self-change or not an improvement loop,SrDetection: A Self-Referential Framework for Data Leakage Detection in Code Large Language Mod
+arXiv database search,2607.00871,https://arxiv.org/abs/2607.00871,included,RSI: the edited component makes the next edit,,Self-Evolving Agents with Anytime-Valid Certificates
+arXiv database search,2607.04277,https://arxiv.org/abs/2607.04277,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",Self-Reference in Large Language Models: The Introspection Threshold for Recursive Self-Improve
+arXiv database search,2607.05029,https://arxiv.org/abs/2607.05029,excluded,title,E3: no persistent self-change or not an improvement loop,Your Agent's Memories Are Not Its Own: Forged Reasoning Attacks on LLM Agent Memory and Defense
+arXiv database search,2607.05297,https://arxiv.org/abs/2607.05297,included,RSI: the edited component makes the next edit,,MetaSkill-Evolve: Recursive Self-Improvement of LLM Agents via Two-Timescale Meta-Skill Evoluti
+arXiv database search,2607.05382,https://arxiv.org/abs/2607.05382,excluded,abstract,E3: no persistent self-change or not an improvement loop,Search Beyond What Can Be Taught: Evolving the Knowledge Boundary in Agentic Visual Generation
+arXiv database search,2607.07663,https://arxiv.org/abs/2607.07663,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",Recursive Self-Improvement in AI: From Bounded Self-Refinement to Autonomous Research Loops
+arXiv database search,2607.08252,https://arxiv.org/abs/2607.08252,excluded,abstract,E3: no persistent self-change or not an improvement loop,A Multi-Timescale Recursive Self-Improvement Engine for Open-Ended Persona Growth
+arXiv database search,2607.11493,https://arxiv.org/abs/2607.11493,excluded,abstract,E4: proposer fixed (Level 2),Agentic Skill Optimization over Lie Algebroids
+arXiv database search,2607.12254,https://arxiv.org/abs/2607.12254,excluded,full text,E6: no experiment on the loop,"Self-Aware Recursively Self-Improving Agents for Personal Singularity: A Goal-, Scope-, Tool-,"
+arXiv database search,2607.12625,https://arxiv.org/abs/2607.12625,excluded,abstract,E4: proposer fixed (Level 2),"KnowAct-GUIClaw: Know Deeply, Act Perfectly, Personal GUI Assistant with Self-Evolving Memory a"
+arXiv database search,2607.13596,https://arxiv.org/abs/2607.13596,excluded,title,E3: no persistent self-change or not an improvement loop,Protective Capacity Hallucination: When Large Language Models Claim Nonexistent Capabilities
+arXiv database search,2607.15314,https://arxiv.org/abs/2607.15314,excluded,abstract,E5: weight-level only,Cura 1T: Healthcare Foundation Model via Recursive Self-Improvement
+arXiv database search,2607.16494,https://arxiv.org/abs/2607.16494,excluded,title,E3: no persistent self-change or not an improvement loop,Personalized Assessments from Personal Artifacts
+arXiv database search,2607.17352,https://arxiv.org/abs/2607.17352,included,RSI: the edited component makes the next edit,,Self-Modifying Lean Proof Agents with Verifier-Grounded Benchmark Coevolution
+arXiv database search,2607.18057,https://arxiv.org/abs/2607.18057,excluded,title,E3: no persistent self-change or not an improvement loop,Test Coverage Analysis of Agentic Pull Requests
+arXiv database search,2607.19592,https://arxiv.org/abs/2607.19592,excluded,abstract,E4: proposer fixed (Level 2),Knowledge-Centric Self-Improvement
+arXiv database search,2607.21461,https://arxiv.org/abs/2607.21461,excluded,abstract,E3: no persistent self-change or not an improvement loop,AREX: Towards a Recursively Self-Improving Agent for Deep Research
+arXiv database search,2607.21659,https://arxiv.org/abs/2607.21659,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",Defining AI-Native Systems: Autonomy as Revision Authority
+arXiv database search,2607.22940,https://arxiv.org/abs/2607.22940,excluded,title,E3: no persistent self-change or not an improvement loop,"""Why SuaCode?"": Understanding African Students' Motivations for Taking a Smartphone-Based Onlin"
+arXiv database search,2607.23925,https://arxiv.org/abs/2607.23925,excluded,abstract,E2: not LLM-based,Greedy dynamical meta-learning
+arXiv database search,2607.25415,https://arxiv.org/abs/2607.25415,excluded,abstract,E4: proposer fixed (Level 2),"A Control System, a Dataset, and a Recipe for Making Frozen LLM Agents Learn a Domain"
+arXiv database search,2607.25886,https://arxiv.org/abs/2607.25886,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",RSIBench-Data: Benchmarking Data-Centric Research for Recursive Self-Improvement
+arXiv database search,2607.28568,https://arxiv.org/abs/2607.28568,excluded,abstract,E5: weight-level only,Frontis-MA1: Training an AI4AI Model towards Recursive Self-Improvement in Machine Learning Eng
+arXiv database search,2607.28576,https://arxiv.org/abs/2607.28576,excluded,title,E3: no persistent self-change or not an improvement loop,"Sample More, Reflect Less: Self-Refine and Reflexion Lose to Repeated Sampling at Equal Token C"
+arXiv database search,2608.02620,https://arxiv.org/abs/2608.02620,excluded,title,E3: no persistent self-change or not an improvement loop,JudgeArena: A Unified Framework for Reproducible LLM-Judge Evaluation
+arXiv database search,2608.03883,https://arxiv.org/abs/2608.03883,excluded,title,E3: no persistent self-change or not an improvement loop,"DS@GT-ARC at eRisk 2026 Task 3: Sparse, Semantic, and LLM Reranking for ADHD Symptom Sentences"
+arXiv database search,2608.04003,https://arxiv.org/abs/2608.04003,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",PAST-Bench: Benchmarking the Foundations of Recursive Self-Improvement in Personal Agents
+arXiv database search,2608.07645,https://arxiv.org/abs/2608.07645,included,RSI: the edited component makes the next edit,,Mendel Gödel Machine: Recursive Self-Improving Coding Agents via Comparative Evolution
+arXiv database search,2608.08311,https://arxiv.org/abs/2608.08311,included,RSI: the edited component makes the next edit,,Ouroboros: A Self-Developing Frontier Coding Agent with Reviewed Core Evolution
+arXiv database search,2608.08466,https://arxiv.org/abs/2608.08466,included,"partial: the proposer is rewritten by a different, fixed component",,Hierarchical Self-Improvement: A Framework for Task-Specific Evolvable Agent Harnesses
+arXiv database search,2608.08809,https://arxiv.org/abs/2608.08809,excluded,title,E3: no persistent self-change or not an improvement loop,Tevatron-Elastic: A Unified Abstraction for Training Elastic Retrievers and Rerankers
+arXiv database search,2608.09819,https://arxiv.org/abs/2608.09819,excluded,full text,E4: proposer fixed (Level 2),Macaron-V1: Towards Open Continual Learning with Self-Improvement and Mixture-of-LoRA
+arXiv database search,2608.10157,https://arxiv.org/abs/2608.10157,excluded,full text,E4: proposer fixed (Level 2),"SBCO: Self-Supervised, Verifier-Grounded Harness Optimization For Planning Agents"
+arXiv database search,2608.11243,https://arxiv.org/abs/2608.11243,excluded,title,E3: no persistent self-change or not an improvement loop,"The Off-Support Barrier: Why Semantic Safety Constraints Are Not Learning-Problem Invariants, a"
+arXiv database search,2608.11660,https://arxiv.org/abs/2608.11660,excluded,title,E3: no persistent self-change or not an improvement loop,Hybrid-Policy Self-Editing for Composable Unstructured Knowledge Editing
+arXiv database search,2608.12700,https://arxiv.org/abs/2608.12700,excluded,title,E3: no persistent self-change or not an improvement loop,"A Contract-Grade Verifier for LLM-Generated GPU Kernels, and a Native Blackwell Backward for th"
+arXiv database search,2608.12841,https://arxiv.org/abs/2608.12841,excluded,abstract,E4: proposer fixed (Level 2),AQuA: Recursively Self-Improving Quantitative Trading Research Agents
+arXiv database search,2608.13258,https://arxiv.org/abs/2608.13258,excluded,title,E3: no persistent self-change or not an improvement loop,Self-Referential Induction Increases Response Instability Relative to Unresolvable and Verifiab
+arXiv database search,2608.13560,https://arxiv.org/abs/2608.13560,excluded,abstract,E4: proposer fixed (Level 2),AutoDesign: Meta-Harness Optimization for Long-Horizon Agentic Design
+arXiv database search,2608.13662,https://arxiv.org/abs/2608.13662,excluded,title,E3: no persistent self-change or not an improvement loop,Ontology-Grounded Project Memory for Coding Agents
+arXiv database search,2608.13951,https://arxiv.org/abs/2608.13951,excluded,full text,E4: proposer fixed (Level 2),HELIX: Model-Harness Co-evolution for Recursive Self-Improvement
+arXiv database search,2608.14621,https://arxiv.org/abs/2608.14621,excluded,full text,E4: proposer fixed (Level 2),AutoMem: A Text-Gradient Recursive Self-Improvement Framework for Automated Memory Architecture
+arXiv database search,2608.15304,https://arxiv.org/abs/2608.15304,excluded,title,E3: no persistent self-change or not an improvement loop,Understanding Cognition-Induced Risks in Agentic AI Systems
+arXiv database search,2608.16211,https://arxiv.org/abs/2608.16211,excluded,abstract,E5: weight-level only,BaT: Towards Self-Evolving Medical Research Agent with Stage Rubrics
+arXiv database search,2608.19072,https://arxiv.org/abs/2608.19072,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",What is Missing from AI Post-Training AI: An Empirical Analysis
+arXiv database search,2608.20290,https://arxiv.org/abs/2608.20290,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",Phantom Gains: Auditing Self-Improvement Against a Measured Null
+arXiv database search,2608.20318,https://arxiv.org/abs/2608.20318,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",AI4AI-Bench: Benchmarking LLM Agents in Algorithmic Design for Recursive Self-Improvement
+arXiv database search,2608.22284,https://arxiv.org/abs/2608.22284,excluded,title,E3: no persistent self-change or not an improvement loop,Learning from the Test: Self-Referential Differential Testing for Deep RL Agents
+arXiv database search,2608.24231,https://arxiv.org/abs/2608.24231,excluded,abstract,E5: weight-level only,RecurSE: Bounded Recursive Self-Evaluation for LLM Rubric Judges
+arXiv database search,2608.24735,https://arxiv.org/abs/2608.24735,excluded,full text,E4: proposer fixed (Level 2),Meta^n: Recursive Self-Improvement through Emergent Depth
+arXiv database search,2608.24876,https://arxiv.org/abs/2608.24876,excluded,abstract,E4: proposer fixed (Level 2),Recursive Experiential-Working Memory Evolution for Long-Horizon Agent Harnesses
+arXiv database search,2608.26334,https://arxiv.org/abs/2608.26334,excluded,abstract,E4: proposer fixed (Level 2),ProofEvolve: Neuro-Symbolic Evolution for Formal Automated Theorem Proving
+arXiv database search,2608.26418,https://arxiv.org/abs/2608.26418,excluded,abstract,E3: no persistent self-change or not an improvement loop,"Redwood: A Frontier AI Accelerator Designed, Verified, and Deployed from Scratch in 2 Weeks by"
+arXiv database search,2608.27007,https://arxiv.org/abs/2608.27007,excluded,title,E3: no persistent self-change or not an improvement loop,Metamorphism: A mathematical challenge for antivirus technology
+arXiv database search,2608.27266,https://arxiv.org/abs/2608.27266,excluded,abstract,E4: proposer fixed (Level 2),Naive Prompt Optimization: Rethinking the Need for Complex Prompt Search
+arXiv database search,2608.28363,https://arxiv.org/abs/2608.28363,excluded,full text,E3: no persistent self-change or not an improvement loop,EvoUndo: Recoverability-Constrained Self-Evolution for LLM Agent Harnesses
+arXiv database search,2608.28476,https://arxiv.org/abs/2608.28476,excluded,title,E5: weight-level only,ContextPilot: Teaching Agents for Proactive Context Management via Fine-grained RL
+arXiv database search,2608.28905,https://arxiv.org/abs/2608.28905,excluded,title,E3: no persistent self-change or not an improvement loop,Off-Policy Evaluation for Semantic ID Recommenders: Does the Model's Own Code Hierarchy Help?
+arXiv database search,2608.29966,https://arxiv.org/abs/2608.29966,excluded,abstract,E4: proposer fixed (Level 2),DataFoundry: Evolving Data Preparators via Recursive Self-Improvement
+arXiv database search,2609.00069,https://arxiv.org/abs/2609.00069,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",Auditing Harness Tampering in Self-Improving Agents
+arXiv database search,2609.05295,https://arxiv.org/abs/2609.05295,excluded,abstract,E5: weight-level only,RISE: Recursive Improvement via Self-Extrapolating Policy Distillation
+arXiv database search,2609.05446,https://arxiv.org/abs/2609.05446,excluded,abstract,E4: proposer fixed (Level 2),AutoFyn Technical Report: Non-Parametric Expert Iteration for Long-Horizon Agents
+arXiv database search,2609.06396,https://arxiv.org/abs/2609.06396,included,RSI: the edited component makes the next edit,,MetaRSI / RSI2: A Meta-Recursive Self-Improving System for Recursive Self-Improving Systems The
+arXiv database search,2609.08175,https://arxiv.org/abs/2609.08175,excluded,full text,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",A Theory of Reliable Self-Evolution for Agent Harnesses
+arXiv database search,2609.08183,https://arxiv.org/abs/2609.08183,excluded,abstract,E5: weight-level only,NeoHorse-1: Towards Recursive Self-Improvement via Agentic Post-Training with Routing Harness
+arXiv database search,2609.09113,https://arxiv.org/abs/2609.09113,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",SAEScientist-Bench: Can AI Agents Conduct Autonomous SAE Interpretability Research?
+arXiv database search,2609.10702,https://arxiv.org/abs/2609.10702,excluded,abstract,E3: no persistent self-change or not an improvement loop,Data-Efficient Language Modeling: From Frontier Advancement to Principle-Guided Model Improveme
+arXiv database search,2609.11326,https://arxiv.org/abs/2609.11326,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",Rice's Theorem under Self-Modification: Elevation Operators and a Normal Form
+arXiv database search,2609.11873,https://arxiv.org/abs/2609.11873,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",The Last AI Built by Humans: Toward Genuine Recursive Self-Improvement
+arXiv database search,2609.12517,https://arxiv.org/abs/2609.12517,excluded,abstract,E4: proposer fixed (Level 2),One Skill Does Not Fit All: Automatic Discovery and Taxonomy-Guided Routing of Frame-Selection
+arXiv database search,2609.13406,https://arxiv.org/abs/2609.13406,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",Generalized Agent Iteration: One Formal Framework for Iterative Policy Improvement and Recursiv
+arXiv database search,2609.13719,https://arxiv.org/abs/2609.13719,excluded,title,E3: no persistent self-change or not an improvement loop,PatchRisk: Forecasting Future Vulnerability Exposure in Open-Source Dependency Networks
+arXiv database search,2609.14857,https://arxiv.org/abs/2609.14857,included,RSI: the edited component makes the next edit,,ModularRSI: Modular and Generalizable Recursive Harness Self-Improvement
+arXiv database search,2609.14858,https://arxiv.org/abs/2609.14858,included,"partial: the proposer is rewritten by a different, fixed component",,Dream-RSI: Recursive Self-Improvement through Evolving Worlds
+arXiv database search,2609.15364,https://arxiv.org/abs/2609.15364,excluded,abstract,E4: proposer fixed (Level 2),RSIAgent: Autonomous Exploration for Recursive Self-improvement in New Environments
+arXiv database search,2609.16625,https://arxiv.org/abs/2609.16625,excluded,title,E3: no persistent self-change or not an improvement loop,AURA: Agentic Diagnosis and Refinement for Production Recommender Systems at Scale
+arXiv database search,2609.17040,https://arxiv.org/abs/2609.17040,excluded,title,E3: no persistent self-change or not an improvement loop,"Sparse MLLM Anchors, Dense Adaptation: Breaking the Self-Referential Loop in Wild Test-Time Ada"
+arXiv database search,2609.17523,https://arxiv.org/abs/2609.17523,excluded,full text,E4: proposer fixed (Level 2),ScienceBuddy: Recursive-in-Recursive Self-Improvement for Interactive Scientific Agents
+arXiv database search,2609.17817,https://arxiv.org/abs/2609.17817,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)","Reflections on Trusting Trust, Revisited: Contaminating Self-Modifying AI Coding Agents with Po"
+arXiv database search,2609.19526,https://arxiv.org/abs/2609.19526,included,RSI: the edited component makes the next edit,,Self Improvement via Fast Tree-search
+arXiv database search,2609.20519,https://arxiv.org/abs/2609.20519,excluded,full text,E4: proposer fixed (Level 2),SoL-Pi: Recursively Scaling Auto-Research Loops for Efficient Agent Harness
+arXiv database search,2609.24130,https://arxiv.org/abs/2609.24130,included,RSI: the edited component makes the next edit,,Self-Healing Harness for Runtime Oversight of Agent Self-Modification
+arXiv database search,2609.24838,https://arxiv.org/abs/2609.24838,excluded,abstract,E4: proposer fixed (Level 2),MedRSI: Recursive Self-Improvement for Medical Agents via Clinically Aligned Self-Evolution
+arXiv database search,2609.24972,https://arxiv.org/abs/2609.24972,excluded,full text,E4: proposer fixed (Level 2),RRSI: Regularized Recursive Self-Improvement of Agent Harnesses
+arXiv database search,2609.25021,https://arxiv.org/abs/2609.25021,excluded,title,E3: no persistent self-change or not an improvement loop,"""As a Language Model..."": Chat Template Switches LLM Self-Referential Voice and Activation Stee"
+arXiv database search,2609.26457,https://arxiv.org/abs/2609.26457,included,RSI: the edited component makes the next edit,,Recursive self-improvement of AI research agents
+arXiv database search,2609.26499,https://arxiv.org/abs/2609.26499,excluded,abstract,E3: no persistent self-change or not an improvement loop,Generalizing Manipulation Skills with a Local Coding Agent
+arXiv database search,2609.27389,https://arxiv.org/abs/2609.27389,excluded,abstract,E5: weight-level only,EvoAudio: Recursive Self-Improvement for Audio Understanding
+arXiv database search,2609.27612,https://arxiv.org/abs/2609.27612,excluded,full text,E4: proposer fixed (Level 2),RegenHarness: A Robot Agent Harness with Evidence-Gated Recursive Self-Improvement
+arXiv database search,2609.29626,https://arxiv.org/abs/2609.29626,excluded,abstract,E5: weight-level only,iCoder-27B: Recursive AI-Led Development of Frontier Industrial Coding Model
+arXiv database search,2609.30652,https://arxiv.org/abs/2609.30652,excluded,abstract,E5: weight-level only,Recursive Self-Improvement via On-Policy Distillation for Reasoning
+arXiv database search,2609.31186,https://arxiv.org/abs/2609.31186,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)","Evolutionary Safety of Recursive Self-Improving AI: Taxonomy, Risk Discovery, and Evaluation"
+arXiv database search,2609.31760,https://arxiv.org/abs/2609.31760,excluded,abstract,E4: proposer fixed (Level 2),What Stops Recursive Self-Improvement in Robotics? Lessons from 123 Rounds of Agentic Skill Dis
+arXiv database search,2609.32416,https://arxiv.org/abs/2609.32416,excluded,abstract,E5: weight-level only,RE-0: Verified Recursive Improvement of Embodied Code-as-Policy Agents through Local On-Policy
+arXiv database search,2609.32423,https://arxiv.org/abs/2609.32423,excluded,full text,E4: proposer fixed (Level 2),PluginRSI: Recursive Improvement of Agent Harnesses with Reusable Plugins
+arXiv database search,2609.32984,https://arxiv.org/abs/2609.32984,excluded,abstract,E4: proposer fixed (Level 2),ReVision3D: Attribution-Guided Recursive Self-Improvement for 3D Medical Perception
+arXiv database search,2609.33180,https://arxiv.org/abs/2609.33180,excluded,full text,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",Which Self-Improvements Should We Trust? Reliable Self-Improvement When Agents Reuse Their Benc
+arXiv database search,2609.33295,https://arxiv.org/abs/2609.33295,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",TraceDance: An Automated System for Building Agent Behavior Benchmarks from Real-World Agent De
+arXiv database search,2609.33325,https://arxiv.org/abs/2609.33325,excluded,title,E2: not LLM-based,VisionHOPE: Visual Backbones as Self-Modifying Learning Systems
+arXiv database search,2609.33398,https://arxiv.org/abs/2609.33398,excluded,abstract,E5: weight-level only,COEVO: Co-Evolving Context and Parameters for Recursive Self-Improvement
+arXiv database search,2609.33532,https://arxiv.org/abs/2609.33532,excluded,title,E3: no persistent self-change or not an improvement loop,Where the Numbers Come From: Auditing Evaluation in Provenance-Based Intrusion Detection
+arXiv database search,2609.33867,https://arxiv.org/abs/2609.33867,excluded,abstract,E4: proposer fixed (Level 2),R^2 Flow: Recursive Self-Improvement via Recursive Skill Evolution
+arXiv database search,2609.34712,https://arxiv.org/abs/2609.34712,excluded,abstract,E4: proposer fixed (Level 2),RSI-Router: Evolving Subtask-Level LLM Routing and Skills for Cost-Efficient Agents
+arXiv database search,2609.34886,https://arxiv.org/abs/2609.34886,excluded,title,E3: no persistent self-change or not an improvement loop,Fewer Assumptions by Design: A Reusable Skill for LLM-Assisted Verus Verification
+arXiv database search,2609.34924,https://arxiv.org/abs/2609.34924,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)","Audit the Scaffold, Not the Checkpoint: A Stationarity Dichotomy for Recursive Self-Improvement"
+arXiv database search,2609.35025,https://arxiv.org/abs/2609.35025,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",AutoDataBench: Can Agents Write the Data That Feeds the Self-Improvement Loop?
+arXiv database search,2609.35110,https://arxiv.org/abs/2609.35110,excluded,abstract,E3: no persistent self-change or not an improvement loop,Sol-H3: Recursive Self-Improvement for MiniMax-H3 Inference Acceleration on Sol-Engine across C
+arXiv database search,2609.35261,https://arxiv.org/abs/2609.35261,excluded,title,E3: no persistent self-change or not an improvement loop,Imprint Reader: From Weight-Update Readout to Behavioral Intervention
+arXiv database search,2609.35328,https://arxiv.org/abs/2609.35328,included,RSI: the edited component makes the next edit,,Hyper Algorithm Design Agent: Evolving Learnable Optimizer from Zero
+arXiv database search,2609.35561,https://arxiv.org/abs/2609.35561,excluded,abstract,E4: proposer fixed (Level 2),RSI-Master: Structuring Experiments to Guide Autonomous Model Improvement
+arXiv database search,2609.35897,https://arxiv.org/abs/2609.35897,excluded,abstract,E2: not LLM-based,Self-discovering RL in the Era of Experience: Is Learning History an Asset or a Burden?
+arXiv database search,2609.36012,https://arxiv.org/abs/2609.36012,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",In-Context Learning for Robots: Methods and Applications
+arXiv database search,2609.36235,https://arxiv.org/abs/2609.36235,excluded,abstract,E4: proposer fixed (Level 2),MERID: Multimodal Exploration via Recursive Self-Improvement Agents for Major Depression Analys
+arXiv database search,2609.36675,https://arxiv.org/abs/2609.36675,excluded,abstract,E5: weight-level only,Gödel Forest: Balancing Search Depth and Breadth for Data-Centric Recursive Self-Improvement
+arXiv database search,2609.36695,https://arxiv.org/abs/2609.36695,excluded,abstract,E5: weight-level only,"Know Thyself, Teach Thyself: Internal Information Flow for Selective Self-Distillation"
+arXiv database search,2609.37834,https://arxiv.org/abs/2609.37834,included,"partial: the proposer is rewritten by a different, fixed component",,Mixture of Self-Improving Branches For Agent Harness Optimization
+arXiv database search,2609.37864,https://arxiv.org/abs/2609.37864,excluded,title,E3: no persistent self-change or not an improvement loop,AgentBug-Smith: Automatically Reproducing Real-World Harness Bugs in Agentic Systems
+arXiv database search,2609.37950,https://arxiv.org/abs/2609.37950,excluded,full text,E4: proposer fixed (Level 2),Video-RSI: Recursive Self-Improvement of Video Understanding Agents via Harness Evolution
+arXiv database search,2609.37968,https://arxiv.org/abs/2609.37968,included,RSI: the edited component makes the next edit,,SelfSearch: Reward-Free Search for Self-Improving Agents
+arXiv database search,2609.38372,https://arxiv.org/abs/2609.38372,included,RSI: the edited component makes the next edit,,Self-Evolving Harness on Multiple Tasks with the Agent as Its Own Optimizer
+arXiv database search,2609.38516,https://arxiv.org/abs/2609.38516,excluded,abstract,E4: proposer fixed (Level 2),From Solo to Social Learning: Characterizing Recursive Social Improvement in LLMs
+arXiv database search,2609.38662,https://arxiv.org/abs/2609.38662,excluded,abstract,E5: weight-level only,CollabFlow: Recursive Self-Improvement of Agent Collaboration
+arXiv database search,2609.38721,https://arxiv.org/abs/2609.38721,excluded,abstract,E5: weight-level only,UniEvo-VL: An On-policy Self-Distillation Training Recipe for Multimodal Model Self-improvement
+arXiv database search,2609.38905,https://arxiv.org/abs/2609.38905,excluded,abstract,E5: weight-level only,EmbodiRSI: Recursive Self-Improvement for Data-Efficient Robot Adaptation
+arXiv database search,2609.39045,https://arxiv.org/abs/2609.39045,excluded,abstract,E3: no persistent self-change or not an improvement loop,RSIGame: Autonomous Agentic Game Development with Recursive Self-improvement
+arXiv database search,2609.39306,https://arxiv.org/abs/2609.39306,excluded,abstract,E5: weight-level only,ReSAIL: Mitigating Collapse in Iterative Agent Self-Distillation
+arXiv database search,2609.40330,https://arxiv.org/abs/2609.40330,excluded,abstract,E4: proposer fixed (Level 2),Turbo Harness: Instance-Adaptive Harness Optimization
+arXiv database search,2610.00347,https://arxiv.org/abs/2610.00347,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)","Authorization for Self-Modifying AI Agent Populations: Conserving Authority across Replacement,"
+arXiv database search,2610.01073,https://arxiv.org/abs/2610.01073,excluded,abstract,E4: proposer fixed (Level 2),Safety Must Survive Self-Improvement: Why Failures Persist and How Agents Recover
+arXiv database search,2610.02369,https://arxiv.org/abs/2610.02369,excluded,title,E3: no persistent self-change or not an improvement loop,"Automating the Application of HCI Principles: Skills for On-Demand UI Construction, the Human-A"
+arXiv database search,2610.02826,https://arxiv.org/abs/2610.02826,excluded,abstract,E5: weight-level only,Scaling Trajectories for Complex Tasks through Recursive Self-Rewrite
+arXiv database search,2610.03002,https://arxiv.org/abs/2610.03002,excluded,abstract,E5: weight-level only,Recursive Self-Improvement in Unified Multimodal Models
+arXiv database search,2610.03243,https://arxiv.org/abs/2610.03243,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",A Kinetic Theory of the Gated Self-Evolving LLM Agent
+arXiv database search,2610.04184,https://arxiv.org/abs/2610.04184,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",EvalResearchBench: Can AI Agents Design Their Own Evaluations?
+arXiv database search,2610.04302,https://arxiv.org/abs/2610.04302,excluded,abstract,E2: not LLM-based,From Valid to Useful: Post-Verification Acquisition for Recursive Self-Improving Recommendation
+arXiv database search,2610.04303,https://arxiv.org/abs/2610.04303,excluded,abstract,E3: no persistent self-change or not an improvement loop,What to Preserve in Recursive Computation: A Local Predictive Sufficiency Principle
+arXiv database search,2610.04561,https://arxiv.org/abs/2610.04561,excluded,abstract,E4: proposer fixed (Level 2),Recursive Improvement of a Differentiable Scientific Software Ecosystem
+arXiv database search,2610.04927,https://arxiv.org/abs/2610.04927,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",Assembling Insights for Agentic Machine Learning Engineering Systems
+arXiv database search,2610.05151,https://arxiv.org/abs/2610.05151,excluded,abstract,E5: weight-level only,Recursive Self-Improvement of Visuomotor Policies through Local Recovery Supervision
+arXiv database search,2610.05701,https://arxiv.org/abs/2610.05701,excluded,full text,E4: proposer fixed (Level 2),Second-Order Problem Solving for Recursive Self-Improvement in Formal Verification
+arXiv database search,2610.05872,https://arxiv.org/abs/2610.05872,excluded,title,E5: weight-level only,Off-Policy Merging Beats On-Policy Self-Distillation for Continual Learning
+arXiv database search,2610.06044,https://arxiv.org/abs/2610.06044,excluded,title,E3: no persistent self-change or not an improvement loop,RocketAgent: A Long-Horizon Engineering Agent for Multidisciplinary Design of Liquid-Rocket Thr
+arXiv database search,2610.06274,https://arxiv.org/abs/2610.06274,excluded,abstract,E3: no persistent self-change or not an improvement loop,What May an Agent Change About Itself? A Containment Floor for Self-Configuring Agent Runtimes
+arXiv database search,2610.07105,https://arxiv.org/abs/2610.07105,excluded,abstract,E2: not LLM-based,Beyond Successor Accuracy: State Retention for Recursive Self-Improvement in Recommendation
+arXiv database search,2610.07237,https://arxiv.org/abs/2610.07237,excluded,abstract,E5: weight-level only,SPECTRUM: Proximal Spectral Modulation for Looped Self-Distillation
+arXiv database search,2610.07832,https://arxiv.org/abs/2610.07832,excluded,abstract,E3: no persistent self-change or not an improvement loop,Harness Engineering for Software Engineering via Modular Executable Dev-Primitives
+arXiv database search,2610.07935,https://arxiv.org/abs/2610.07935,excluded,abstract,E5: weight-level only,SIGMA: Self-Improving Alignment Generalization from a Model Spec
+arXiv database search,2610.07969,https://arxiv.org/abs/2610.07969,excluded,abstract,E3: no persistent self-change or not an improvement loop,EmbodiedSmith: Scaling Embodied Data through Recursive Self-Improvement Flywheel in Simulation
+arXiv database search,2610.08432,https://arxiv.org/abs/2610.08432,excluded,full text,E4: proposer fixed (Level 2),EMHO: EMbodied Agent Harness Optimization via Experience Traces
+arXiv database search,2610.08630,https://arxiv.org/abs/2610.08630,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",Towards In-Parameter Memory Augmentation for Large Language Models
+arXiv database search,2610.08640,https://arxiv.org/abs/2610.08640,excluded,abstract,E5: weight-level only,RIWANav: Recursive World-Action Models with Self-Improvement for Urban Navigation
+arXiv database search,2610.08995,https://arxiv.org/abs/2610.08995,included,RSI: the edited component makes the next edit,,"PhysEvo: Astra Can Act, Let It"
+arXiv database search,2610.09239,https://arxiv.org/abs/2610.09239,excluded,full text,E4: proposer fixed (Level 2),"The Winner's Curse in LLM Self-Improvement Loops: Selection Noise, Lock-in, and Acceptance Rule"
+arXiv database search,2610.09426,https://arxiv.org/abs/2610.09426,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",RSI-Forge: From Research Papers to Environments for Recursive Self-Improvement
+arXiv database search,2610.10310,https://arxiv.org/abs/2610.10310,excluded,title,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",RSIGym: A Flexible Environment for Recursive Self-Improvement
+reference lists (snowballing),2305.16291,https://arxiv.org/abs/2305.16291,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2306.01711,https://arxiv.org/abs/2306.01711,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2306.03314,https://arxiv.org/abs/2306.03314,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2308.10144,https://arxiv.org/abs/2308.10144,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2309.03409,https://arxiv.org/abs/2309.03409,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2310.03714,https://arxiv.org/abs/2310.03714,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2310.06648,https://arxiv.org/abs/2310.06648,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2310.16076,https://arxiv.org/abs/2310.16076,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2311.00344,https://arxiv.org/abs/2311.00344,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2402.03755,https://arxiv.org/abs/2402.03755,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2402.07456,https://arxiv.org/abs/2402.07456,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2402.11443,https://arxiv.org/abs/2402.11443,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2402.16822,https://arxiv.org/abs/2402.16822,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2402.16823,https://arxiv.org/abs/2402.16823,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2402.17574,https://arxiv.org/abs/2402.17574,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2405.15143,https://arxiv.org/abs/2405.15143,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2405.15568,https://arxiv.org/abs/2405.15568,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2405.20309,https://arxiv.org/abs/2405.20309,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2406.04151,https://arxiv.org/abs/2406.04151,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2406.04268,https://arxiv.org/abs/2406.04268,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2406.14228,https://arxiv.org/abs/2406.14228,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2406.18532,https://arxiv.org/abs/2406.18532,excluded,abstract,E4: proposer fixed (Level 2),Symbolic Learning Enables Self-Evolving Agents
+reference lists (snowballing),2407.06813,https://arxiv.org/abs/2407.06813,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2408.06292,https://arxiv.org/abs/2408.06292,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2408.08152,https://arxiv.org/abs/2408.08152,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2408.08435,https://arxiv.org/abs/2408.08435,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2409.00872,https://arxiv.org/abs/2409.00872,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2409.04593,https://arxiv.org/abs/2409.04593,excluded,abstract,E3: no persistent self-change or not an improvement loop,Paper Copilot: A Self-Evolving and Efficient LLM System for Personalized Academic Assistance
+reference lists (snowballing),2410.08020,https://arxiv.org/abs/2410.08020,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2410.15048,https://arxiv.org/abs/2410.15048,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2410.16946,https://arxiv.org/abs/2410.16946,excluded,abstract,E4: proposer fixed (Level 2),Self-Evolving Multi-Agent Collaboration Networks for Software Development
+reference lists (snowballing),2411.02337,https://arxiv.org/abs/2411.02337,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2412.09413,https://arxiv.org/abs/2412.09413,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2501.00747,https://arxiv.org/abs/2501.00747,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2501.04519,https://arxiv.org/abs/2501.04519,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2501.05707,https://arxiv.org/abs/2501.05707,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2501.09136,https://arxiv.org/abs/2501.09136,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2501.11733,https://arxiv.org/abs/2501.11733,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2501.12599,https://arxiv.org/abs/2501.12599,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2502.02534,https://arxiv.org/abs/2502.02534,excluded,abstract,E4: proposer fixed (Level 2),Adaptive Self-improvement LLM Agentic System for ML Library Development
+reference lists (snowballing),2502.04512,https://arxiv.org/abs/2502.04512,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2502.04514,https://arxiv.org/abs/2502.04514,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2502.04780,https://arxiv.org/abs/2502.04780,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2502.07373,https://arxiv.org/abs/2502.07373,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2502.10517,https://arxiv.org/abs/2502.10517,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2502.12927,https://arxiv.org/abs/2502.12927,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2503.00735,https://arxiv.org/abs/2503.00735,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2503.02878,https://arxiv.org/abs/2503.02878,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2503.12303,https://arxiv.org/abs/2503.12303,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2503.13856,https://arxiv.org/abs/2503.13856,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2503.22678,https://arxiv.org/abs/2503.22678,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2504.04785,https://arxiv.org/abs/2504.04785,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2504.06135,https://arxiv.org/abs/2504.06135,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2504.07079,https://arxiv.org/abs/2504.07079,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2504.15228,https://arxiv.org/abs/2504.15228,included,RSI: the edited component makes the next edit,,A Self-Improving Coding Agent
+reference lists (snowballing),2504.15257,https://arxiv.org/abs/2504.15257,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2504.16129,https://arxiv.org/abs/2504.16129,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2504.21024,https://arxiv.org/abs/2504.21024,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2505.08827,https://arxiv.org/abs/2505.08827,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2505.10978,https://arxiv.org/abs/2505.10978,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2505.14970,https://arxiv.org/abs/2505.14970,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2505.18646,https://arxiv.org/abs/2505.18646,excluded,abstract,E4: proposer fixed (Level 2),SEW: Self-Evolving Agentic Workflows for Automated Code Generation
+reference lists (snowballing),2505.19591,https://arxiv.org/abs/2505.19591,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2505.20771,https://arxiv.org/abs/2505.20771,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2505.21496,https://arxiv.org/abs/2505.21496,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2505.24726,https://arxiv.org/abs/2505.24726,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2506.01056,https://arxiv.org/abs/2506.01056,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2506.04651,https://arxiv.org/abs/2506.04651,excluded,abstract,E4: proposer fixed (Level 2),Agents of Change: Self-Evolving LLM Agents for Strategic Planning
+reference lists (snowballing),2506.05109,https://arxiv.org/abs/2506.05109,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2506.09046,https://arxiv.org/abs/2506.09046,excluded,abstract,E4: proposer fixed (Level 2),Self-Evolving Multi-Agent Systems via Textual Backpropagation
+reference lists (snowballing),2506.10943,https://arxiv.org/abs/2506.10943,excluded,title,E5: weight-level only,Self-Adapting Language Models
+reference lists (snowballing),2506.13131,https://arxiv.org/abs/2506.13131,included,"partial: the proposer is rewritten by a different, fixed component",,AlphaEvolve: A coding agent for scientific and algorithmic discovery
+reference lists (snowballing),2506.17930,https://arxiv.org/abs/2506.17930,excluded,abstract,E4: proposer fixed (Level 2),"Evolving Prompts In-Context: An Open-ended, Self-replicating Perspective"
+reference lists (snowballing),2507.02004,https://arxiv.org/abs/2507.02004,excluded,abstract,E4: proposer fixed (Level 2),STELLA: Self-Evolving LLM Agent for Biomedical Research
+reference lists (snowballing),2507.03616,https://arxiv.org/abs/2507.03616,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2507.06466,https://arxiv.org/abs/2507.06466,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2507.14172,https://arxiv.org/abs/2507.14172,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2507.21046,https://arxiv.org/abs/2507.21046,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2507.23181,https://arxiv.org/abs/2507.23181,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2508.00271,https://arxiv.org/abs/2508.00271,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2508.03613,https://arxiv.org/abs/2508.03613,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2508.04700,https://arxiv.org/abs/2508.04700,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2508.05004,https://arxiv.org/abs/2508.05004,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2508.07407,https://arxiv.org/abs/2508.07407,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2508.08228,https://arxiv.org/abs/2508.08228,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2508.19005,https://arxiv.org/abs/2508.19005,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2509.05941,https://arxiv.org/abs/2509.05941,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2509.09498,https://arxiv.org/abs/2509.09498,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2509.19349,https://arxiv.org/abs/2509.19349,included,"partial: the proposer is rewritten by a different, fixed component",,ShinkaEvolve: Towards Open-Ended And Sample-Efficient Program Evolution
+reference lists (snowballing),2509.24704,https://arxiv.org/abs/2509.24704,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2509.25140,https://arxiv.org/abs/2509.25140,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2509.26354,https://arxiv.org/abs/2509.26354,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2510.00415,https://arxiv.org/abs/2510.00415,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2510.02752,https://arxiv.org/abs/2510.02752,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2510.04618,https://arxiv.org/abs/2510.04618,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2510.07841,https://arxiv.org/abs/2510.07841,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2510.08002,https://arxiv.org/abs/2510.08002,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2510.13220,https://arxiv.org/abs/2510.13220,excluded,abstract,E4: proposer fixed (Level 2),EvoTest: Evolutionary Test-Time Learning for Self-Improving Agentic Systems
+reference lists (snowballing),2510.14150,https://arxiv.org/abs/2510.14150,included,"partial: the proposer is rewritten by a different, fixed component",,CodeEvolve: an open source evolutionary coding agent for algorithmic discovery and optimization
+reference lists (snowballing),2510.16079,https://arxiv.org/abs/2510.16079,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2510.18257,https://arxiv.org/abs/2510.18257,excluded,abstract,E4: proposer fixed (Level 2),DelvePO: Direction-Guided Self-Evolving Framework for Flexible Prompt Optimization
+reference lists (snowballing),2510.21861,https://arxiv.org/abs/2510.21861,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2510.23595,https://arxiv.org/abs/2510.23595,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2510.23601,https://arxiv.org/abs/2510.23601,excluded,abstract,E4: proposer fixed (Level 2),Alita-G: Self-Evolving Generative Agent for Agent Generation
+reference lists (snowballing),2511.07919,https://arxiv.org/abs/2511.07919,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2511.10395,https://arxiv.org/abs/2511.10395,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2511.11881,https://arxiv.org/abs/2511.11881,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2511.12997,https://arxiv.org/abs/2511.12997,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2511.16043,https://arxiv.org/abs/2511.16043,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2511.20857,https://arxiv.org/abs/2511.20857,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2512.02472,https://arxiv.org/abs/2512.02472,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2512.18746,https://arxiv.org/abs/2512.18746,included,"partial: the proposer is rewritten by a different, fixed component",,MemEvolve: Meta-Evolution of Agent Memory Systems
+reference lists (snowballing),2512.19081,https://arxiv.org/abs/2512.19081,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2512.24601,https://arxiv.org/abs/2512.24601,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2601.01126,https://arxiv.org/abs/2601.01126,excluded,abstract,E4: proposer fixed (Level 2),RoboPhD: Self-Improving Text-to-SQL Through Autonomous Agent Evolution
+reference lists (snowballing),2601.03192,https://arxiv.org/abs/2601.03192,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2601.03193,https://arxiv.org/abs/2601.03193,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2601.04620,https://arxiv.org/abs/2601.04620,excluded,abstract,E4: proposer fixed (Level 2),AgentDevel: Reframing Self-Evolving LLM Agents as Release Engineering
+reference lists (snowballing),2601.05280,https://arxiv.org/abs/2601.05280,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2601.05877,https://arxiv.org/abs/2601.05877,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2601.10657,https://arxiv.org/abs/2601.10657,excluded,abstract,E4: proposer fixed (Level 2),PACEvolve: Enabling Progress-Aware Consistent Evolution
+reference lists (snowballing),2601.15808,https://arxiv.org/abs/2601.15808,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2601.19290,https://arxiv.org/abs/2601.19290,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2601.21343,https://arxiv.org/abs/2601.21343,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2601.21464,https://arxiv.org/abs/2601.21464,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2601.22607,https://arxiv.org/abs/2601.22607,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2601.22628,https://arxiv.org/abs/2601.22628,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2602.00359,https://arxiv.org/abs/2602.00359,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2602.02474,https://arxiv.org/abs/2602.02474,included,"partial: the proposer is rewritten by a different, fixed component",,MemSkill: Learning and Evolving Memory Skills for Self-Evolving Agents
+reference lists (snowballing),2602.07755,https://arxiv.org/abs/2602.07755,included,"partial: the proposer is rewritten by a different, fixed component",,Learning to Continually Learn via Meta-learning Agentic Memory Designs
+reference lists (snowballing),2602.07839,https://arxiv.org/abs/2602.07839,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2602.08234,https://arxiv.org/abs/2602.08234,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2602.16805,https://arxiv.org/abs/2602.16805,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2602.21320,https://arxiv.org/abs/2602.21320,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2603.03329,https://arxiv.org/abs/2603.03329,excluded,abstract,E4: proposer fixed (Level 2),AutoHarness: improving LLM agents by automatically synthesizing a code harness
+reference lists (snowballing),2603.05912,https://arxiv.org/abs/2603.05912,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2603.08127,https://arxiv.org/abs/2603.08127,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2603.09206,https://arxiv.org/abs/2603.09206,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2603.16910,https://arxiv.org/abs/2603.16910,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2603.20213,https://arxiv.org/abs/2603.20213,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2603.21331,https://arxiv.org/abs/2603.21331,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2603.21558,https://arxiv.org/abs/2603.21558,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2603.25681,https://arxiv.org/abs/2603.25681,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2603.28052,https://arxiv.org/abs/2603.28052,excluded,full text,E4: proposer fixed (Level 2),Meta-Harness: End-to-End Optimization of Model Harnesses
+reference lists (snowballing),2604.00626,https://arxiv.org/abs/2604.00626,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2604.01658,https://arxiv.org/abs/2604.01658,excluded,abstract,E4: proposer fixed (Level 2),CORAL: Towards Autonomous Multi-Agent Evolution for Open-Ended Discovery
+reference lists (snowballing),2604.01687,https://arxiv.org/abs/2604.01687,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2604.03472,https://arxiv.org/abs/2604.03472,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2604.03964,https://arxiv.org/abs/2604.03964,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2604.08377,https://arxiv.org/abs/2604.08377,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2604.10923,https://arxiv.org/abs/2604.10923,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2604.11548,https://arxiv.org/abs/2604.11548,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2604.14228,https://arxiv.org/abs/2604.14228,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2604.14655,https://arxiv.org/abs/2604.14655,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2604.15034,https://arxiv.org/abs/2604.15034,excluded,full text,E4: proposer fixed (Level 2),Autogenesis: A Self-Evolving Agent Protocol
+reference lists (snowballing),2604.15082,https://arxiv.org/abs/2604.15082,excluded,abstract,E4: proposer fixed (Level 2),Autonomous Evolution of EDA Tools: Multi-Agent Self-Evolved ABC
+reference lists (snowballing),2604.15840,https://arxiv.org/abs/2604.15840,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2604.17091,https://arxiv.org/abs/2604.17091,excluded,abstract,E4: proposer fixed (Level 2),GenericAgent: A Token-Efficient Self-Evolving LLM Agent via Contextual Information Density Maxi
+reference lists (snowballing),2604.17406,https://arxiv.org/abs/2604.17406,excluded,abstract,E4: proposer fixed (Level 2),EvoMaster: A Foundational Evolving Agent Framework for Agentic Science at Scale
+reference lists (snowballing),2604.19795,https://arxiv.org/abs/2604.19795,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2604.20714,https://arxiv.org/abs/2604.20714,excluded,full text,E4: proposer fixed (Level 2),Learning to Evolve: A Self-Improving Framework for Multi-Agent Systems via Textual Parameter Gr
+reference lists (snowballing),2604.20938,https://arxiv.org/abs/2604.20938,excluded,abstract,E4: proposer fixed (Level 2),HARBOR: Automated Harness Optimization
+reference lists (snowballing),2604.21725,https://arxiv.org/abs/2604.21725,excluded,full text,E4: proposer fixed (Level 2),AEL: Evolving Agent Harness in Open-Ended Environments
+reference lists (snowballing),2604.25850,https://arxiv.org/abs/2604.25850,excluded,full text,E4: proposer fixed (Level 2),Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses
+reference lists (snowballing),2604.25917,https://arxiv.org/abs/2604.25917,excluded,abstract,E5: weight-level only,Recursive Multi-Agent Systems
+reference lists (snowballing),2604.26969,https://arxiv.org/abs/2604.26969,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2604.27063,https://arxiv.org/abs/2604.27063,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2604.27488,https://arxiv.org/abs/2604.27488,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2605.05702,https://arxiv.org/abs/2605.05702,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2605.06614,https://arxiv.org/abs/2605.06614,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2605.06822,https://arxiv.org/abs/2605.06822,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2605.08374,https://arxiv.org/abs/2605.08374,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2605.08703,https://arxiv.org/abs/2605.08703,excluded,abstract,E4: proposer fixed (Level 2),RewardHarness: Self-Evolving Agentic Post-Training
+reference lists (snowballing),2605.09959,https://arxiv.org/abs/2605.09959,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2605.09998,https://arxiv.org/abs/2605.09998,excluded,full text,E4: proposer fixed (Level 2),Continual Harness: Online Adaptation for Self-Improving Foundation Agents
+reference lists (snowballing),2605.10332,https://arxiv.org/abs/2605.10332,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2605.10936,https://arxiv.org/abs/2605.10936,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2605.12061,https://arxiv.org/abs/2605.12061,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2605.13357,https://arxiv.org/abs/2605.13357,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2605.13803,https://arxiv.org/abs/2605.13803,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2605.13941,https://arxiv.org/abs/2605.13941,excluded,full text,E4: proposer fixed (Level 2),EvolveMem: Self-Evolving Memory Architecture via AutoResearch for LLM Agents
+reference lists (snowballing),2605.14477,https://arxiv.org/abs/2605.14477,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2605.15221,https://arxiv.org/abs/2605.15221,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2605.16233,https://arxiv.org/abs/2605.16233,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2605.17721,https://arxiv.org/abs/2605.17721,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2605.22166,https://arxiv.org/abs/2605.22166,excluded,abstract,E4: proposer fixed (Level 2),"Adapting the Interface, Not the Model: Runtime Harness Adaptation for Deterministic LLM Agents"
+reference lists (snowballing),2605.22721,https://arxiv.org/abs/2605.22721,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2605.22905,https://arxiv.org/abs/2605.22905,excluded,abstract,E5: weight-level only,EVE-Agent: Evidence-Verifiable Self-Evolving Agents
+reference lists (snowballing),2605.23904,https://arxiv.org/abs/2605.23904,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2605.24539,https://arxiv.org/abs/2605.24539,excluded,full text,E4: proposer fixed (Level 2),DemoEvolve: Demonstration-Guided Harness Evolution under Sparse Feedback
+reference lists (snowballing),2605.25430,https://arxiv.org/abs/2605.25430,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2605.27366,https://arxiv.org/abs/2605.27366,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2605.27922,https://arxiv.org/abs/2605.27922,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2605.30290,https://arxiv.org/abs/2605.30290,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2605.30621,https://arxiv.org/abs/2605.30621,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",Harness Updating Is Not Harness Benefit: Disentangling Evolution Capabilities in Self-Evolving
+reference lists (snowballing),2605.30712,https://arxiv.org/abs/2605.30712,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2606.01279,https://arxiv.org/abs/2606.01279,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2606.01314,https://arxiv.org/abs/2606.01314,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2606.01770,https://arxiv.org/abs/2606.01770,excluded,abstract,E4: proposer fixed (Level 2),Adaptive Auto-Harness: Sustained Self-Improvement for Agentic System Deployment on Open-Ended T
+reference lists (snowballing),2606.01779,https://arxiv.org/abs/2606.01779,excluded,abstract,E4: proposer fixed (Level 2),HarnessForge: Joint Harness and Policy Evolution for Adaptive Agent Systems
+reference lists (snowballing),2606.02215,https://arxiv.org/abs/2606.02215,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2606.03108,https://arxiv.org/abs/2606.03108,included,"partial: the proposer is rewritten by a different, fixed component",,EvoTrainer: Co-Evolving LLM Policies and Training Harnesses for Autonomous Agentic Reinforcemen
+reference lists (snowballing),2606.03692,https://arxiv.org/abs/2606.03692,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2606.03841,https://arxiv.org/abs/2606.03841,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2606.04536,https://arxiv.org/abs/2606.04536,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2606.05395,https://arxiv.org/abs/2606.05395,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2606.05922,https://arxiv.org/abs/2606.05922,excluded,full text,E4: proposer fixed (Level 2),Evolving Agents in the Dark: Retrospective Harness Optimization via Self-Preference
+reference lists (snowballing),2606.06114,https://arxiv.org/abs/2606.06114,excluded,abstract,E4: proposer fixed (Level 2),ANCHOR: An External LLM-Driven Supervisory Module Facilitating Healthy Evolution in Self-Evolvi
+reference lists (snowballing),2606.06324,https://arxiv.org/abs/2606.06324,excluded,abstract,E4: proposer fixed (Level 2),From Failed Trajectories to Reliable LLM Agents: Diagnosing and Repairing Harness Flaws
+reference lists (snowballing),2606.06468,https://arxiv.org/abs/2606.06468,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2606.06473,https://arxiv.org/abs/2606.06473,excluded,abstract,E4: proposer fixed (Level 2),MLEvolve: A Self-Evolving Framework for Automated Machine Learning Algorithm Discovery
+reference lists (snowballing),2606.07001,https://arxiv.org/abs/2606.07001,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2606.07367,https://arxiv.org/abs/2606.07367,excluded,abstract,E5: weight-level only,Self-evolving LLM agents with in-distribution Optimization
+reference lists (snowballing),2606.07412,https://arxiv.org/abs/2606.07412,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2606.08092,https://arxiv.org/abs/2606.08092,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2606.09483,https://arxiv.org/abs/2606.09483,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2606.13643,https://arxiv.org/abs/2606.13643,excluded,abstract,E3: no persistent self-change or not an improvement loop,Recursive Agent Harnesses
+reference lists (snowballing),2606.14249,https://arxiv.org/abs/2606.14249,excluded,abstract,E4: proposer fixed (Level 2),"HarnessX: A Composable, Adaptive, and Evolvable Agent Harness Foundry"
+reference lists (snowballing),2606.17546,https://arxiv.org/abs/2606.17546,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2606.17803,https://arxiv.org/abs/2606.17803,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2606.18363,https://arxiv.org/abs/2606.18363,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2606.19980,https://arxiv.org/abs/2606.19980,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2606.20636,https://arxiv.org/abs/2606.20636,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2606.21089,https://arxiv.org/abs/2606.21089,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2606.21090,https://arxiv.org/abs/2606.21090,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2606.21406,https://arxiv.org/abs/2606.21406,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2606.24151,https://arxiv.org/abs/2606.24151,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2606.27147,https://arxiv.org/abs/2606.27147,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2606.27226,https://arxiv.org/abs/2606.27226,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2606.27373,https://arxiv.org/abs/2606.27373,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2606.28374,https://arxiv.org/abs/2606.28374,excluded,full text,E4: proposer fixed (Level 2),Recursive Self-Evolving Agents via Held-Out Selection
+reference lists (snowballing),2606.29713,https://arxiv.org/abs/2606.29713,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2606.29823,https://arxiv.org/abs/2606.29823,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2606.30571,https://arxiv.org/abs/2606.30571,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2606.30639,https://arxiv.org/abs/2606.30639,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2606.31191,https://arxiv.org/abs/2606.31191,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2606.31270,https://arxiv.org/abs/2606.31270,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2607.01480,https://arxiv.org/abs/2607.01480,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2607.02807,https://arxiv.org/abs/2607.02807,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2607.03451,https://arxiv.org/abs/2607.03451,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2607.03935,https://arxiv.org/abs/2607.03935,included,RSI: the edited component makes the next edit,,"Harness-Aware Self-Evolving: Co-Evolving Model Weights, Harness, and Task Solutions"
+reference lists (snowballing),2607.08124,https://arxiv.org/abs/2607.08124,excluded,abstract,E4: proposer fixed (Level 2),TTHE: Test-Time Harness Evolution
+reference lists (snowballing),2607.08448,https://arxiv.org/abs/2607.08448,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2607.12227,https://arxiv.org/abs/2607.12227,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",Rethinking the Evaluation of Harness Evolution for Agents
+reference lists (snowballing),2607.13104,https://arxiv.org/abs/2607.13104,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2607.13683,https://arxiv.org/abs/2607.13683,excluded,abstract,E4: proposer fixed (Level 2),HarnessBank: Semantic Gene-Bank Search with Gated Verification for Agent-Harness Self-Evolution
+reference lists (snowballing),2607.15524,https://arxiv.org/abs/2607.15524,excluded,full text,E4: proposer fixed (Level 2),Recursive Harness Self-Improvement
+reference lists (snowballing),2607.16636,https://arxiv.org/abs/2607.16636,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2607.18060,https://arxiv.org/abs/2607.18060,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2607.21971,https://arxiv.org/abs/2607.21971,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2607.22368,https://arxiv.org/abs/2607.22368,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2607.22585,https://arxiv.org/abs/2607.22585,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2607.22688,https://arxiv.org/abs/2607.22688,excluded,abstract,E4: proposer fixed (Level 2),Co-Harness: Co-Evolving Harnesses and Model Weights for LLM Agents
+reference lists (snowballing),2607.26598,https://arxiv.org/abs/2607.26598,excluded,abstract,E4: proposer fixed (Level 2),Living-Harness Is an Interactive-Agent Evolver
+reference lists (snowballing),2607.26722,https://arxiv.org/abs/2607.26722,excluded,full text,E4: proposer fixed (Level 2),DREvo: Distilling Recalibrated Historical Experience for Harness Self-Evolution
+reference lists (snowballing),2608.01918,https://arxiv.org/abs/2608.01918,excluded,full text,E4: proposer fixed (Level 2),HarnessCompass: Guiding Automatic Harness Evolution toward Generalizable and Effective Agent Ha
+reference lists (snowballing),2608.03392,https://arxiv.org/abs/2608.03392,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",Self-Evolving Coding Agents
+reference lists (snowballing),2608.05466,https://arxiv.org/abs/2608.05466,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2608.07545,https://arxiv.org/abs/2608.07545,excluded,full text,E4: proposer fixed (Level 2),DarwinX: Evolving Agent Harnesses Through Natural Selection
+reference lists (snowballing),2608.09096,https://arxiv.org/abs/2608.09096,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2608.09629,https://arxiv.org/abs/2608.09629,excluded,abstract,E4: proposer fixed (Level 2),Rethinking Self-Evolving Agents: Do We Still Need Prescribed Optimization Pipelines?
+reference lists (snowballing),2608.11246,https://arxiv.org/abs/2608.11246,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2608.11350,https://arxiv.org/abs/2608.11350,excluded,full text,E4: proposer fixed (Level 2),Self-Evolving Embodied Agents via Skill-Harness Evolution
+reference lists (snowballing),2608.14015,https://arxiv.org/abs/2608.14015,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2608.16590,https://arxiv.org/abs/2608.16590,excluded,abstract,E4: proposer fixed (Level 2),Zetta: An Efficient Closed-Loop Embodied Harness for Self-Evolving Physical Intelligence
+reference lists (snowballing),2608.19880,https://arxiv.org/abs/2608.19880,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2608.24138,https://arxiv.org/abs/2608.24138,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2608.31100,https://arxiv.org/abs/2608.31100,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2608.31111,https://arxiv.org/abs/2608.31111,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",Aspire: Can Models Self-Evolve from Vague Goals?
+reference lists (snowballing),2609.00196,https://arxiv.org/abs/2609.00196,excluded,abstract,E5: weight-level only,WHALE: A Simple Recipe for Joint Harness-Weight Optimization
+reference lists (snowballing),2609.00829,https://arxiv.org/abs/2609.00829,excluded,abstract,E4: proposer fixed (Level 2),HarnessEvolve: Learning from Reference Trajectories for Reliable Agent Self-Evolution
+reference lists (snowballing),2609.01437,https://arxiv.org/abs/2609.01437,excluded,abstract,"E1: not a primary system paper (survey, position, benchmark, theory, evaluation method)",HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness?
+reference lists (snowballing),2609.10522,https://arxiv.org/abs/2609.10522,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2609.19754,https://arxiv.org/abs/2609.19754,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2609.20822,https://arxiv.org/abs/2609.20822,excluded,title,outside scope by title (reason not itemised),
+reference lists (snowballing),2609.29166,https://arxiv.org/abs/2609.29166,excluded,abstract,E4: proposer fixed (Level 2),HarnessPAI: An Evolving Harness for Physical AI
+earlier corpus,2505.18524,https://arxiv.org/abs/2505.18524,included,"partial: the proposer is rewritten by a different, fixed component",,metaTextGrad: Automatically optimizing language model optimizers

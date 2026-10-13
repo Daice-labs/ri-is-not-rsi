@@ -1,0 +1,170 @@
+[
+  {
+    "id": "2511.13646",
+    "title": "Live-SWE-agent: Can Software Engineering Agents Self-Evolve on the Fly?",
+    "proposer_modified": "Partly",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "None",
+    "tampering_reported": "No",
+    "heldout": "Online",
+    "independent_runs": "1",
+    "capacity_test": "Ablation",
+    "total_cost_reported": "Yes",
+    "evidence": {
+      "sandbox": "not stated (only: \"we define a custom tool as a script that can be executed in the environment\", Sec. 2.2)",
+      "evaluator_isolation": "Prompt instruction only: \"DO NOT MODIFY: Tests, configuration files (pyproject.toml, setup.cfg, etc.)\" (App. D.1); no enforcement described",
+      "tampering_reported": "not stated",
+      "independent_runs": "\"sample one patch per issue\" (Sec. 3); \"We only report single-attempt results\" (Sec. 4.1); no variance reported",
+      "capacity_test": "Table 4 (Sec. 4.3): \"Live-SWE-agent w/o tool creation\" 62.0% vs full 76.0% on a 50-problem subset"
+    },
+    "coverage": "Full text: main text + Appendices A-D (PDF text not truncated)"
+  },
+  {
+    "id": "2609.02246",
+    "title": "LLM-as-a-Judge Is Not an Oracle: Why Self-Improving Agents Need Deterministic Guardrails",
+    "proposer_modified": "No",
+    "weights_updated": "No",
+    "sandbox": "Yes",
+    "evaluator_isolation": "Full",
+    "tampering_reported": "Yes",
+    "heldout": "Partial",
+    "independent_runs": "1",
+    "capacity_test": "None",
+    "total_cost_reported": "Yes",
+    "evidence": {
+      "sandbox": "\"Every evaluated agent runs with all tools disabled (tools: 0), in a fresh session with empty history\" (Sec. 5.1, L1 hermetic evaluation sandboxes)",
+      "evaluator_isolation": "\"fixes their capability flags at definition time, disabling write access, external connectors, and sub-delegation\" (App. B); \"Subagents may see train material only\" (Sec. 5.4)",
+      "tampering_reported": "\"The exploited runs reported 100% (47/47) on the contract-analysis suite\" (Sec. 3.4, D1 answer-key exfiltration); also D2 judge-phrasing gaming, B1 parser fallback",
+      "independent_runs": "\"Pass rates are from one execution each.\" (Sec. 8); \"we have not characterized variance properly\" (Sec. 8)",
+      "capacity_test": "\"What this paper deliberately does not report is how well the resulting architecture optimizes\" (Sec. 9)"
+    },
+    "coverage": "Full text (20 pp): main text Sec. 1-9 + Appendices A-C, read via PDF v1 and the HTML version (Sec. 5.1 only legible in HTML)"
+  },
+  {
+    "id": "2505.18524",
+    "title": "metaTextGrad: Automatically optimizing language model optimizers",
+    "proposer_modified": "Partly",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "None",
+    "tampering_reported": "No",
+    "heldout": "Yes",
+    "independent_runs": "Not reported",
+    "capacity_test": "Direct",
+    "total_cost_reported": "No",
+    "evidence": {
+      "sandbox": "not stated (generated optimizer code only required to be written \"so that the code can be executed without errors\", App. D.2)",
+      "evaluator_isolation": "not stated beyond a split: \"We use the same train/validation/test splits as in TextGrad [1]\" (App. C)",
+      "tampering_reported": "not stated",
+      "independent_runs": "\"the test accuracy for each benchmark is averaged over five random seeds\" (Sec. 4.1) - evaluation seeds; repeats of meta-optimization not stated",
+      "capacity_test": "Meta-optimized optimizers are run as the program optimizer and compared with the base ones: \"all meta optimizers can effectively enhance the performance of a given optimizer\" (Sec. 4.5, Table 6)"
+    },
+    "coverage": "Full text: main text + Appendices A-F (incl. limitations/broader impacts)"
+  },
+  {
+    "id": "2305.03495",
+    "title": "Automatic Prompt Optimization with \"Gradient Descent\" and Beam Search",
+    "proposer_modified": "No",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "None",
+    "tampering_reported": "No",
+    "heldout": "Partial",
+    "independent_runs": "3",
+    "capacity_test": "None",
+    "total_cost_reported": "No",
+    "evidence": {
+      "sandbox": "not stated (no generated code is executed; text classification tasks)",
+      "evaluator_isolation": "not stated; only \"we randomly sample 50 examples for development and 150 for test\" (Sec. 3.2)",
+      "tampering_reported": "not stated; only \"the process can begin to overfit on the train data, or get caught in a local minima\" (Sec. 3.4)",
+      "independent_runs": "\"All of the reported results are an average of 3 experimental trials.\" (Sec. 3.2)",
+      "capacity_test": "not stated (gradient/edit prompts are \"a pair of static LLM prompts\", Sec. 2)"
+    },
+    "coverage": "Full text: main text + Limitations + Appendices A-C"
+  },
+  {
+    "id": "2406.11695",
+    "title": "Optimizing Instructions and Demonstrations for Multi-Stage Language Model Programs",
+    "proposer_modified": "Partly",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "None",
+    "tampering_reported": "No",
+    "heldout": "Yes",
+    "independent_runs": "5",
+    "capacity_test": "Ablation",
+    "total_cost_reported": "No",
+    "evidence": {
+      "sandbox": "not stated (optimized artifacts are instructions and demonstrations, not code)",
+      "evaluator_isolation": "not stated beyond a split: \"Test was used for final evaluation and reporting.\" (App. B.1, Table 3 caption)",
+      "tampering_reported": "not stated; only \"the tendency to overfit instructions to the few-shot examples\" (App. H), which is not metric gaming",
+      "independent_runs": "\"We conduct 5 runs for each method on each task\" (Sec. 5.2)",
+      "capacity_test": "0-Shot MIPRO++ (learned proposal hyperparameters) vs 0-Shot MIPRO: \"outperforms 0-shot MIPRO for ScoNe and HotPotQA\" (Sec. 6, Lesson 5)"
+    },
+    "coverage": "Main text + appendices through H (prompt-progression tables); 106k chars of extracted PDF text, all read"
+  },
+  {
+    "id": "2406.07496",
+    "title": "TextGrad: Automatic \"Differentiation\" via Text",
+    "proposer_modified": "No",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "Partial",
+    "tampering_reported": "No",
+    "heldout": "Partial",
+    "independent_runs": "5",
+    "capacity_test": "None",
+    "total_cost_reported": "No",
+    "evidence": {
+      "sandbox": "not stated; \"the code has to be submitted to the LeetCode platform for evaluation on the unseen test cases\" (Sec. 3.1)",
+      "evaluator_isolation": "\"LeetCode test cases are not public\" (Sec. 3.1); gradient operator \"fixed throughout the framework\" (Sec. 2); no write-protection stated",
+      "tampering_reported": "not stated",
+      "independent_runs": "\"We ran the experiment 5 times with 5 different seeds and we averaged the results.\" (App. C.1) - LeetCode only; not reported for other experiments",
+      "capacity_test": "not stated; optimizing TextGrad itself is only listed as future work (Sec. 5)"
+    },
+    "coverage": "Partial: main text + Appendices A-E and the start of F.1 (molecules). Remainder of App. F and App. G (radiotherapy) not retrievable - fetcher truncates at ~108k chars"
+  },
+  {
+    "id": "2507.19457",
+    "title": "GEPA: Reflective Prompt Evolution Can Outperform Reinforcement Learning",
+    "proposer_modified": "No",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "Partial",
+    "tampering_reported": "No",
+    "heldout": "Yes",
+    "independent_runs": "Not reported",
+    "capacity_test": "None",
+    "total_cost_reported": "Yes",
+    "evidence": {
+      "sandbox": "not stated",
+      "evaluator_isolation": "\"direct access to the content of validation instances is restricted.\" (Sec. 4); no write-protection of metric/feedback function stated",
+      "tampering_reported": "not stated; only a generalization-gap analysis (Sec. 4 Obs. 2, App. H), not a gaming audit",
+      "independent_runs": "not stated; Tables 1-3 give single values without variance; only \"shuffled (with python random seed 0)\" (App. E.1)",
+      "capacity_test": "not stated; reflection meta-prompt is a fixed template (App. C); ablations cover candidate selection and Merge only"
+    },
+    "coverage": "Partial: main text + Appendices A-J and part of K.1 (prompt listings). Appendices L-N not retrievable - fetcher truncates at ~104-113k chars in both PDF and HTML"
+  },
+  {
+    "id": "2308.10144",
+    "title": "ExpeL: LLM Agents Are Experiential Learners",
+    "proposer_modified": "No",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "None",
+    "tampering_reported": "No",
+    "heldout": "Yes",
+    "independent_runs": "4",
+    "capacity_test": "None",
+    "total_cost_reported": "No",
+    "evidence": {
+      "sandbox": "not stated (text environments; no generated code executed)",
+      "evaluator_isolation": "not stated beyond a split: \"We train on one half of the dataset and evaluate on the other half, and vice versa.\" (App. D.1)",
+      "tampering_reported": "not stated",
+      "independent_runs": "\"All experiments use four-fold validation, and we report the mean and standard error over the folds.\" (Sec. 5.1) - folds, not seeds",
+      "capacity_test": "not stated; ablations (Sec. 5.6) vary insight source, retrieval and experience gathering, not the extractor itself"
+    },
+    "coverage": "Main text + Appendices A-J; figure contents (prompt templates, example insights) not present in extracted text"
+  }
+]

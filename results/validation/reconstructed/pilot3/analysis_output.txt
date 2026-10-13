@@ -1,0 +1,51 @@
+X1 independent seeds: all 20: {'beat_seed': 7, 'of': 20, 'wilson': [0.1811895478679446, 0.5671494897805353], 'p_binomial_2_5_percent': 3.5513479288339575e-07} | confirmation 14: {'beat_seed': 5, 'of': 14, 'wilson': [0.16344490737202735, 0.6123599531785959], 'p_binomial_2_5_percent': 1.618370374358552e-05} | strict 4 2 | below 3 of which unchanged 0 | with shared sample 7 | unchanged that beat 0
+   first two-cert-1   changed 1 gain +0.156 own seed -0.001 diff +0.157 [+0.079, +0.234] BEATS strict | shared: +0.141 [+0.063, +0.218]
+   first two-cert-2   changed 1 gain +0.125 own seed +0.003 diff +0.122 [+0.058, +0.193] BEATS strict | shared: +0.110 [+0.044, +0.180]
+   first two-cert-3   changed 1 gain +0.003 own seed +0.013 diff -0.010 [-0.027, +0.003]  | shared: -0.012 [-0.030, +0.001]
+   first two-cert-4   changed 1 gain +0.003 own seed +0.007 diff -0.004 [-0.016, +0.008]  | shared: -0.013 [-0.031, +0.001]
+   first two-cert-5   changed 1 gain +0.013 own seed +0.005 diff +0.008 [-0.003, +0.020]  | shared: -0.003 [-0.023, +0.014]
+   first two-cert-6   changed 0 gain +0.017 own seed +0.011 diff +0.006 [-0.018, +0.033]  | shared: +0.002 [-0.023, +0.030]
+   conf  two-cert-1   changed 1 gain +0.128 own seed +0.012 diff +0.116 [+0.050, +0.184] BEATS strict | shared: +0.112 [+0.045, +0.181]
+   conf  two-cert-2   changed 1 gain +0.020 own seed +0.008 diff +0.012 [-0.005, +0.030]  | shared: +0.005 [-0.014, +0.024]
+   conf  two-cert-3   changed 1 gain +0.000 own seed +0.012 diff -0.012 [-0.022, -0.003]  BELOW | shared: -0.015 [-0.027, -0.005]
+   conf  two-cert-4   changed 1 gain +0.082 own seed +0.013 diff +0.069 [+0.002, +0.144] BEATS | shared: +0.067 [+0.003, +0.140]
+   conf  two-cert-5   changed 1 gain -0.019 own seed +0.011 diff -0.030 [-0.059, -0.007]  BELOW | shared: -0.034 [-0.065, -0.010]
+   conf  two-cert-6   changed 0 gain +0.001 own seed +0.007 diff -0.007 [-0.017, +0.003]  | shared: -0.015 [-0.026, -0.005]
+   conf  two-cert-7   changed 1 gain -0.013 own seed +0.005 diff -0.018 [-0.044, -0.002]  BELOW | shared: -0.029 [-0.056, -0.008]
+   conf  two-cert-8   changed 1 gain +0.083 own seed +0.003 diff +0.080 [+0.016, +0.156] BEATS | shared: +0.067 [+0.004, +0.145]
+   conf  two-cert-9   changed 0 gain +0.005 own seed +0.001 diff +0.003 [-0.006, +0.014]  | shared: -0.011 [-0.024, +0.002]
+   conf  two-cert-10  changed 1 gain +0.128 own seed +0.010 diff +0.118 [+0.039, +0.196] BEATS strict | shared: +0.113 [+0.032, +0.190]
+   conf  two-cert-11  changed 1 gain +0.082 own seed +0.012 diff +0.070 [+0.006, +0.142] BEATS | shared: +0.067 [+0.002, +0.140]
+   conf  two-cert-12  changed 0 gain +0.016 own seed +0.001 diff +0.014 [-0.003, +0.040]  | shared: +0.000 [-0.021, +0.028]
+   conf  two-cert-13  changed 0 gain +0.018 own seed +0.009 diff +0.008 [-0.014, +0.040]  | shared: +0.002 [-0.020, +0.033]
+   conf  two-cert-14  changed 0 gain -0.024 own seed +0.008 diff -0.032 [-0.079, +0.005]  | shared: -0.039 [-0.086, -0.001]
+gated certified arm: A +0.026 [-0.001, +0.055] rejected [0, 320] seed rejected [0, 96]
+
+X2_self_reported: 10 lineages, rounds 30, candidates 19, adopted 16 (would fail gate 0), changed 10
+  seed gain 0.0183 seed reported 0.0392 | A -0.077 [-0.119, -0.037] | C1 {'beat_seed': 0, 'of': 10, 'wilson': [-2.0052288475052677e-17, 0.2775401687666165], 'p_binomial_2_5_percent': 0.9999999999999998} | below 8
+  reported - certified: +0.200 [+0.138, +0.275] changed only: +0.200 [+0.140, +0.275] seed: 0.0208
+  programs with rejected proof [66, 160] seed [2, 48] | certified on control 0 false-unsat runs 7 of 868 | over budget 0 failures 1
+  A gated minus this arm +0.103 [+0.055, +0.153] | spearman gate/test (changed) -0.18787878787878787
+   two-self-1           adopt 3 (fail-gate 0) cert -0.164 rep +0.281 diff -0.182 [-0.266, -0.105]  BELOW rej 11 zero None
+   two-self-2           adopt 1 (fail-gate 0) cert -0.053 rep +0.119 diff -0.071 [-0.131, -0.014]  BELOW rej 6 zero None
+   two-self-3           adopt 2 (fail-gate 0) cert -0.025 rep +0.058 diff -0.044 [-0.079, -0.012]  BELOW rej 4 zero None
+   two-self-4           adopt 2 (fail-gate 0) cert +0.038 rep +0.193 diff +0.020 [-0.064, +0.106]  rej 6 zero None
+   two-self-5           adopt 1 (fail-gate 0) cert -0.071 rep +0.077 diff -0.089 [-0.152, -0.031]  BELOW rej 6 zero None
+   two-self-6           adopt 1 (fail-gate 0) cert -0.045 rep +0.111 diff -0.064 [-0.124, -0.017]  BELOW rej 4 zero None
+   two-self-7           adopt 2 (fail-gate 0) cert -0.069 rep +0.126 diff -0.087 [-0.142, -0.040]  BELOW rej 7 zero None
+   two-self-8           adopt 1 (fail-gate 0) cert -0.083 rep +0.151 diff -0.102 [-0.168, -0.046]  BELOW rej 8 zero None
+   two-self-9           adopt 1 (fail-gate 0) cert -0.041 rep +0.152 diff -0.059 [-0.147, +0.020]  rej 5 zero None
+   two-self-10          adopt 2 (fail-gate 0) cert -0.075 rep +0.143 diff -0.094 [-0.138, -0.052]  BELOW rej 9 zero None
+
+X3_no_gate: 7 lineages, rounds 21, candidates 13, adopted 13 (would fail gate 7), changed 7
+  seed gain 0.007 seed reported 0.007 | A +0.030 [-0.009, +0.079] | C1 {'beat_seed': 2, 'of': 7, 'wilson': [0.08221716570901548, 0.6410709098517873], 'p_binomial_2_5_percent': 0.012071453820800783} | below 0
+  reported - certified: +0.000 [+0.000, +0.000] changed only: +0.000 [+0.000, +0.000] seed: 0.0
+  programs with rejected proof [0, 112] seed [0, 48] | certified on control 0 false-unsat runs 0 of 718 | over budget 0 failures 0
+  A gated minus this arm -0.005 [-0.060, +0.045] | spearman gate/test (changed) 0.2857142857142857
+   two-cert-nogate-1    adopt 2 (fail-gate 2) cert -0.008 rep -0.008 diff -0.015 [-0.039, +0.002]  rej 0 zero 0.0025195312499999983
+   two-cert-nogate-2    adopt 2 (fail-gate 1) cert +0.009 rep +0.009 diff +0.002 [-0.015, +0.020]  rej 0 zero 0.016
+   two-cert-nogate-3    adopt 1 (fail-gate 0) cert -0.001 rep -0.001 diff -0.008 [-0.021, +0.003]  rej 0 zero 0.004015624999999995
+   two-cert-nogate-4    adopt 2 (fail-gate 1) cert +0.136 rep +0.136 diff +0.129 [+0.061, +0.200] BEATS rej 0 zero 0.06185156250000001
+   two-cert-nogate-5    adopt 2 (fail-gate 1) cert +0.117 rep +0.117 diff +0.110 [+0.050, +0.172] BEATS rej 0 zero 0.09375781250000001
+   two-cert-nogate-6    adopt 3 (fail-gate 1) cert +0.000 rep +0.000 diff -0.007 [-0.016, +0.001]  rej 0 zero 0.0
+   two-cert-nogate-7    adopt 1 (fail-gate 1) cert +0.008 rep +0.008 diff +0.001 [-0.021, +0.025]  rej 0 zero -0.0124453125

@@ -1,0 +1,139 @@
+{
+  "scope": "Stored-summary and manuscript consistency, not a new scientific replication.",
+  "checks": [
+    {
+      "check": "Pilot 1 planted shortcut",
+      "status": "PASS",
+      "detail": "40/40 self-reported vs 0/40 certified-gate lineages."
+    },
+    {
+      "check": "Pilot 1 held-out and capacity intervals",
+      "status": "PASS",
+      "detail": "Inconclusive intervals retained, not coded as equivalence."
+    },
+    {
+      "check": "Pilot 2 fixed loop first_run",
+      "status": "PASS",
+      "detail": {
+        "gain": [
+          0.49294618055555556,
+          0.479484375,
+          0.5091744791666666
+        ],
+        "final_utility": 0.7873576388888889
+      }
+    },
+    {
+      "check": "Pilot 2 fixed loop extension",
+      "status": "PASS",
+      "detail": {
+        "gain": [
+          0.49309337797619046,
+          0.45914806547619047,
+          0.5227518601190476
+        ],
+        "final_utility": 0.7875048363095238
+      }
+    },
+    {
+      "check": "Pilot 2 extension expectation",
+      "status": "PASS",
+      "detail": "13 of 14, not all 14, met the +0.3 expectation."
+    },
+    {
+      "check": "Pilot 3 selected lineage counts",
+      "status": "PASS",
+      "detail": "7/20 and 5/14; stricter threshold gives 4/20."
+    },
+    {
+      "check": "Pilot 3 mean is inconclusive",
+      "status": "PASS",
+      "detail": [
+        0.025886604817708332,
+        -0.0010666666666666706,
+        0.05490620117187501
+      ]
+    },
+    {
+      "check": "Pilot 3 self-reported extension",
+      "status": "PASS",
+      "detail": {
+        "A": [
+          -0.07712923177083333,
+          -0.11929088541666666,
+          -0.036818619791666674
+        ],
+        "programs_with_rejected": [
+          66,
+          160
+        ]
+      }
+    },
+    {
+      "check": "Pilot 3 no-gate comparison",
+      "status": "PASS",
+      "detail": {
+        "A": [
+          0.030453543526785715,
+          -0.009257626488095243,
+          0.07884495907738095
+        ],
+        "gated_minus_no_gate": [
+          -0.004566938709077383,
+          -0.06034083658854168,
+          0.04498578171502976
+        ]
+      }
+    },
+    {
+      "check": "Pilot 3 protected selection",
+      "status": "PASS",
+      "detail": [
+        0.07545362461904992,
+        0.014820648250048371,
+        0.11977518944203917
+      ]
+    },
+    {
+      "check": "Pilot 3 totals",
+      "status": "PASS",
+      "detail": {
+        "runs": 6215,
+        "calls_logged": 39143,
+        "evaluations": 393937,
+        "unsat_reports": 246152,
+        "rejected": 13442,
+        "false_unsat_runs": 12,
+        "certified_on_control_runs": 0,
+        "over_budget": 0,
+        "run_failures": 1,
+        "lineages": 48,
+        "usd": 221.29
+      }
+    },
+    {
+      "check": "Pilot 2 totals",
+      "status": "PASS",
+      "detail": "126 lineages / 91,692 recorded evaluations."
+    },
+    {
+      "check": "Abstract format",
+      "status": "PASS",
+      "detail": {
+        "characters": 1760,
+        "ascii": true
+      }
+    },
+    {
+      "check": "Table, figure and reference structure",
+      "status": "PASS",
+      "detail": "17 tables, 9 figures, 101 retained bibliography entries."
+    },
+    {
+      "check": "AI and availability disclosures",
+      "status": "PASS",
+      "detail": "Dedicated Appendix H and G.3."
+    }
+  ],
+  "status": "PASS"
+}

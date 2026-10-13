@@ -1,0 +1,26 @@
+# Credentials and local configuration
+.env
+.env.*
+*.key
+*.pem
+.hdr
+**/.hdr
+# Raw execution archive belongs in a GitHub Release
+*.tar.xz
+*.tar.gz
+*.zip
+**/calls.jsonl
+**/evals.jsonl
+**/runs_before_merge.jsonl
+**/programs/
+**/improvers/
+# Build/reconstruction products
+_work/
+__pycache__/
+*.pyc
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+.DS_Store

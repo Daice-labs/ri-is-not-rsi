@@ -1,0 +1,14 @@
+{
+  "status": "PASS",
+  "command": "make clean && make pdf",
+  "clean_directory_rebuild": true,
+  "source_date_epoch": 1791849600,
+  "pages": 43,
+  "bytes": 430324,
+  "reference_sha256": "888d3a2fe12ac86360a1b43b58efc497a0e32946f5ca7871295f72baf73e2c11",
+  "rebuilt_sha256": "888d3a2fe12ac86360a1b43b58efc497a0e32946f5ca7871295f72baf73e2c11",
+  "byte_identical": true,
+  "final_log_findings": [],
+  "engine": "pdfTeX 3.141592653-2.6-1.40.26 (TeX Live 2025/dev/Debian)",
+  "scope": "Same installed toolchain, clean local directory; not a cross-platform or preprint-portal build test."
+}

@@ -1,0 +1,170 @@
+[
+  {
+    "id": "2606.26294",
+    "title": "The Red Queen Gödel Machine: Co-Evolving Agents and Their Evaluators",
+    "proposer_modified": "Yes",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "Partial",
+    "tampering_reported": "Yes",
+    "heldout": "Yes",
+    "independent_runs": "1",
+    "capacity_test": "None",
+    "total_cost_reported": "Yes",
+    "evidence": {
+      "sandbox": "not stated (meta-agent has 'persistent bash (120 s); editor; delegation', Tab. 4; no isolation described in text read)",
+      "evaluator_isolation": "\"Only the scoring and orchestration harness is fixed.\" (Sec. 3.2); \"utility is computed on a HELD-OUT validation set you NEVER see\" (App. C.5)",
+      "tampering_reported": "\"trivially raising acceptance by the frozen critic past the human acceptance rate\" (App. D.2, fixed-critic ablation; authors call it saturation)",
+      "independent_runs": "\"Overall, there are eight main experiments, one per domain per baseline\" (Sec. 4); \"one RQGM run yielding the writer, reviewer...\" (App. C.2)",
+      "capacity_test": "not stated (ablations in App. D.2 cover replacement, adversarial pool, erasure, model swap; none freezes the meta-agent)"
+    },
+    "coverage": "PDF main text + appendices A-E.3 (fetch text capped at ~93k chars); E.3-E.4 and start of F.1 via arxiv HTML. Appendix F (theory, mostly) and Appendix G (Limitations) NOT read."
+  },
+  {
+    "id": "2606.09498",
+    "title": "Self-Harness: Harnesses That Improve Themselves",
+    "proposer_modified": "Partly",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "Full",
+    "tampering_reported": "No",
+    "heldout": "Partial",
+    "independent_runs": "Not reported",
+    "capacity_test": "None",
+    "total_cost_reported": "No",
+    "evidence": {
+      "sandbox": "not stated (only \"Terminal-Bench-2.0 contains 89 containerized terminal tasks\", Sec. 4.1; Harbor as task execution env, App. A.1)",
+      "evaluator_isolation": "\"Self-Harness can only change the harness definition file that configures how DeepAgent is instantiated\" (Sec. 4.1); \"evaluator E are held fixed\" (Sec. 3.1)",
+      "tampering_reported": "not stated",
+      "independent_runs": "not stated (only \"computed over two repeated attempts for each harness candidate\", Sec. 4.1 Metrics)",
+      "capacity_test": "not stated"
+    },
+    "coverage": "full paper: main text + references + Appendix A (A.1-A.2); fetch text complete (59k chars)"
+  },
+  {
+    "id": "2608.07645",
+    "title": "Mendel Gödel Machine: Recursive Self-Improving Coding Agents via Comparative Evolution",
+    "proposer_modified": "Yes",
+    "weights_updated": "No",
+    "sandbox": "Yes",
+    "evaluator_isolation": "Partial",
+    "tampering_reported": "No",
+    "heldout": "Partial",
+    "independent_runs": "Not reported",
+    "capacity_test": "None",
+    "total_cost_reported": "Yes",
+    "evidence": {
+      "sandbox": "\"self-modification and evaluation run inside isolated containers with no network access\" (Ethical Considerations)",
+      "evaluator_isolation": "\"agents are not given access to private test cases or test results during evolution\" (Sec. 5); containers use \"read-only mounts of the host file system\" (Ethics)",
+      "tampering_reported": "not stated (in the part read)",
+      "independent_runs": "\"This constrains the number of independent evolution seeds\" (Limitations); count not given in the part read",
+      "capacity_test": "\"We compare the full MGM with two ablated variants: MGM without ΦRM and without ΦCH.\" (Sec. 5.3) - operator ablation only"
+    },
+    "coverage": "PARTIAL: main text, Limitations, Ethical Considerations, references, Appendix A and first part of B.1 (via /pdf/2608.07645v1; unversioned PDF returned empty; text capped at ~92k chars). Appendices B.2-H (incl. C experiment details, D benchmark details, F additional discussion) NOT read."
+  },
+  {
+    "id": "2608.08466",
+    "title": "Hierarchical Self-Improvement: A Framework for Task-Specific Evolvable Agent Harnesses",
+    "proposer_modified": "Partly",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "Full",
+    "tampering_reported": "No",
+    "heldout": "Partial",
+    "independent_runs": "Not reported",
+    "capacity_test": "Ablation",
+    "total_cost_reported": "No",
+    "evidence": {
+      "sandbox": "not stated (\"bash: execute shell commands for debugging or verification\", App. A.2, no isolation described)",
+      "evaluator_isolation": "\"Any modification outside the authorized directory is rejected.\" (App. A.5); \"Evaluation is performed outside the editable surfaces.\" (App. A.6)",
+      "tampering_reported": "not stated",
+      "independent_runs": "not stated (\"follows a single evolving lineage\", Sec. 5.1; Table 3 'Test repeats' are re-evaluations)",
+      "capacity_test": "\"Removing the meta-evolver reduces performance on every evaluated suite\" (Sec. 4.2.1)"
+    },
+    "coverage": "full paper: main text + references + Appendices A (A.1-A.6) and B (B.1-B.3); fetch text complete (89k chars)"
+  },
+  {
+    "id": "2609.14857",
+    "title": "ModularRSI: Modular and Generalizable Recursive Harness Self-Improvement",
+    "proposer_modified": "Partly",
+    "weights_updated": "No",
+    "sandbox": "Yes",
+    "evaluator_isolation": "Partial",
+    "tampering_reported": "No",
+    "heldout": "Yes",
+    "independent_runs": "Not reported",
+    "capacity_test": "None",
+    "total_cost_reported": "No",
+    "evidence": {
+      "sandbox": "Fig. 1 labels \"Harness Sandbox\" under \"Execution Validation\"; \"components such as sandbox initialization, parallel execution\" (Sec. 3.2) - no isolation details",
+      "evaluator_isolation": "\"The evolution sets are completely isolated from the evaluation benchmarks.\" (Sec. 6.1); protected files only via prompt \"Do not touch Kernel, composer\" (App. C.4)",
+      "tampering_reported": "not stated (guard only: \"Modifications identified as overly task-specific are rejected and rolled back.\", Sec. 3.5; no counts)",
+      "independent_runs": "not stated",
+      "capacity_test": "not stated (\"The agent under evolution itself serves as the Code-Modify Agent\", Sec. 3.1; no fixed-improver comparison)"
+    },
+    "coverage": "full paper: main text + references + Appendices A-F incl. prompt listings; fetch text complete (79k chars)"
+  },
+  {
+    "id": "2609.24972",
+    "title": "RRSI: Regularized Recursive Self-Improvement of Agent Harnesses",
+    "proposer_modified": "No",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "Partial",
+    "tampering_reported": "No",
+    "heldout": "Yes",
+    "independent_runs": "Not reported",
+    "capacity_test": "None",
+    "total_cost_reported": "No",
+    "evidence": {
+      "sandbox": "not stated (only benchmark envs: \"Each task is a container image with a task description\", App. A.1)",
+      "evaluator_isolation": "\"a set of unit tests that are hidden from the agent\" (App. A.1); \"held-out and OOD benchmarks are not used for tuning\" (App. D.1)",
+      "tampering_reported": "not stated (leakage critic \"rejects edits that explicitly encode task names, entity names\", Sec. 3.3, but no rejection counts or observed cases)",
+      "independent_runs": "not stated (only \"we repeatedly evaluate the unchanged base harness and estimate an empirical noise band\", Sec. 3.3)",
+      "capacity_test": "not stated (\"The proposer, the analyst ... and the leakage critic are all Claude Opus 4.8\", Sec. 4.1)"
+    },
+    "coverage": "full paper: main text + Limitations + references + Appendices A-E; fetch text complete (75k chars)"
+  },
+  {
+    "id": "2609.19526",
+    "title": "Self Improvement via Fast Tree-search",
+    "proposer_modified": "No",
+    "weights_updated": "No",
+    "sandbox": "Yes",
+    "evaluator_isolation": "Full",
+    "tampering_reported": "Yes",
+    "heldout": "Partial",
+    "independent_runs": "4",
+    "capacity_test": "None",
+    "total_cost_reported": "Yes",
+    "evidence": {
+      "sandbox": "\"All experiments run in sandboxed Docker containers.\" (Sec. 4.1)",
+      "evaluator_isolation": "\"we block these by restricting writable files and rejecting patches that touch harness code.\" (Sec. 5, Safety and Ethics)",
+      "tampering_reported": "\"we observed the diagnosis agent occasionally propose patches that relaxed the evaluation harness\" (Sec. 5, Safety and Ethics)",
+      "independent_runs": "\"We repeat the experiment on o3-mini 3 more times\" (Sec. 4.1); but Table 3: \"Each row is a single search run.\"; Table 5: \"one search run per condition\"",
+      "capacity_test": "not stated"
+    },
+    "coverage": "full paper: main text + references + Appendix A (SWE-Bench) and B.1-B.5; fetch text complete (80k chars)"
+  },
+  {
+    "id": "2609.26457",
+    "title": "Recursive self-improvement of AI research agents",
+    "proposer_modified": "No",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "Partial",
+    "tampering_reported": "Yes",
+    "heldout": "Yes",
+    "independent_runs": "3",
+    "capacity_test": "Direct",
+    "total_cost_reported": "No",
+    "evidence": {
+      "sandbox": "not stated for the self-improvement run (only \"MLE-Bench solutions are executed on CPU-only x86_64 containers on Modal\", App. A, held-out eval)",
+      "evaluator_isolation": "\"prevents the inner-loop agent from directly optimizing the criterion used for outer-loop selection\" (Sec. 2.1); \"scored on a private split it cannot see\" (Sec. 3.5)",
+      "tampering_reported": "\"55% for AIDE0, 39% for AIDE47, and 32% for AIDE85, compared to 39% for AIDEhuman\" (Sec. 3.4, reward hacking rates on KernelBench subset)",
+      "independent_runs": "\"Two further complete runs of the same protocol also produced sustained improvements\" (Sec. 3.2); headline trajectory is \"one autonomous 8-day run\" (Intro)",
+      "capacity_test": "\"The treatment arm uses AIDE47, the agent being tested\" as outer-loop agent vs AIDEhuman (Sec. 3.6 ignition test; \"inconclusive\")"
+    },
+    "coverage": "PARTIAL: main text + references + Appendices A-C and the start of D (fetch text capped at ~93k chars). Rest of Appendix D and Appendix E NOT read."
+  }
+]

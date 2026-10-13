@@ -1,0 +1,220 @@
+D;2301.09749;T:E3;A Data-Efficient Visual-Audio Representation with Intuitive Fine-tuning for Voice-Controlled Ro
+D;2302.04262;T:E3;Algorithmic Collective Action in Machine Learning
+D;2302.14117;T:E3;AVscript: Accessible Video Editing with Audio-Visual Scripts
+D;2303.09403;T:E3;Learning Feasibility Constraints for Control Barrier Functions
+D;2304.13930;T:E3;Education in the Digital World: From the Lens of Millennial Learners
+D;2305.05181;A:E4;MoT: Memory-of-Thought Enables ChatGPT to Self-Improve
+D;2305.12907;A:E3;Meta-in-context learning in large language models
+D;2306.09896;A:E3;Is Self-Repair a Silver Bullet for Code Generation?
+D;2306.11823;T:E2;EvolveMT: an Ensemble MT Engine Improving Itself with Usage Only
+D;2306.16267;T:E3;Automated Questions About Learners' Own Code Help to Detect Fragile Knowledge
+D;2309.16797;PART;Promptbreeder: Self-Referential Self-Improvement Via Prompt Evolution
+D;2310.02304;RSI;Self-Taught Optimizer (STOP): Recursively Self-Improving Code Generation
+D;2310.14053;T:E1;Beyond Accuracy: Evaluating Self-Consistency of Code Large Language Models with IdentityChain
+D;2310.18318;T:E2;OpenCog Hyperon: A Framework for AGI at the Human Level and Beyond
+D;2311.07689;A:E5;MART: Improving LLM Safety with Multi-round Automatic Red-Teaming
+D;2311.08778;T:E3;Gitor: Scalable Code Clone Detection by Building Global Sample Graph
+D;2311.18115;T:E3;Understanding the Effects of Using Parsons Problems to Scaffold Code Writing for Students with
+D;2312.00276;T:E2;Metalearning Continual Learning Algorithms
+D;2312.11357;T:E3;Agent Assessment of Others Through the Lens of Self
+D;2312.16973;T:E3;Live Objects All The Way Down: Removing the Barriers between Applications and Virtual Machines
+D;2401.05300;T:E1;I am a Strange Dataset: Metalinguistic Tests for Language Models
+D;2401.07704;T:E3;The Paradox of Function Header Comments
+D;2402.00854;A:E3;SymbolicAI: A framework for logic-based approaches combining generative models and solvers
+D;2402.03166;T:E3;RRWNet: Recursive Refinement Network for effective retinal artery/vein segmentation and classif
+D;2403.14691;T:E3;Large Language Models and User Trust: Consequence of Self-Referential Learning Loop and the Des
+D;2405.15324;A:E4;Continuously Learning, Adapting, and Improving: A Dual-Process Approach to Autonomous Driving
+D;2406.02237;T:E3;Self-Modifying State Modeling for Simultaneous Machine Translation
+D;2406.03586;T:E3;CountCLIP -- [Re] Teaching CLIP to Count to Ten
+D;2406.08747;T:E1;StreamBench: Towards Benchmarking Continuous Improvement of Language Agents
+D;2406.10162;T:E1;Sycophancy to Subterfuge: Investigating Reward-Tampering in Large Language Models
+D;2406.16348;T:E3;Acknowledging Good Java Code with Code Perfumes
+D;2406.19108;T:E3;Computational Life: How Well-formed, Self-replicating Programs Emerge from Simple Interaction
+D;2407.10049;F:E6;AutoGRAMS: Autonomous Graphical Agent Modeling Software
+D;2407.17453;A:E5;VILA$^2$: VILA Augmented VILA
+D;2407.18219;A:E5;Recursive Introspection: Teaching Language Model Agents How to Self-Improve
+D;2410.01349;A:E2;Life, uh, Finds a Way: Hyperadaptability by Behavioral Search
+D;2410.03126;T:E3;Understanding Decision Subjects' Engagement with and Perceived Fairness of AI Models When Oppor
+D;2410.04444;RSI;Gödel Agent: A Self-Referential Agent Framework for Recursive Self-Improvement
+D;2410.06491;T:E1;Honesty to Subterfuge: In-Context Reinforcement Learning Can Make Honest Models Reward Hack
+D;2410.12375;A:E5;PRefLexOR: Preference-based Recursive Language Modeling for Exploratory Optimization of Reasoni
+D;2410.15639;A:E5;Can Large Language Models Invent Algorithms to Improve Themselves?: Algorithm Discovery for Rec
+D;2410.19609;A:E5;OpenWebVoyager: Building Multimodal Web Agents via Iterative Real-World Exploration, Feedback a
+D;2410.23310;T:E3;Moral Agency in Silico: Exploring Free Will in Large Language Models
+D;2410.23496;T:E3;Smaller Large Language Models Can Do Moral Self-Correction
+D;2410.23894;T:E3;Metamorphic Malware Evolution: The Potential and Peril of Large Language Models
+D;2411.00418;A:E5;Self-Evolved Reward Learning for LLMs
+D;2411.04109;A:E5;Self-Consistency Preference Optimization
+D;2411.10059;T:E3;Self-Defense: Optimal QIF Solutions and Application to Website Fingerprinting
+D;2411.10826;T:E3;Probabilistic Nets-within-Nets
+D;2411.16905;A:E1;Boundless Socratic Learning with Language Games
+D;2412.00161;T:E5;STEP: Enhancing Video-LLMs' Compositional Reasoning by Spatio-Temporal Graph-guided Self-Traini
+D;2412.03904;T:E1;MISR: Measuring Instrumental Self-Reasoning in Frontier Models
+D;2412.12759;T:E3;Versatile Ordering Network: An Attention-based Neural Network for Ordering Across Scales and Qu
+D;2412.16559;T:E1;Metagoals Endowing Self-Modifying AGI Systems with Goal Stability or Moderated Goal Evolution:
+D;2501.16226;T:E3;The Effect of Optimal Self-Distillation in Noisy Gaussian Mixture Model
+D;2501.18452;T:E3;Clustering Properties of Self-Supervised Learning
+D;2502.02354;T:E3;Petri Nets and Higher-Dimensional Automata
+D;2502.05429;T:E3;SMaCk: Efficient Instruction Cache Attacks via Self-Modifying Code Conflicts
+D;2502.09864;T:E3;U Can Touch This! Microarchitectural Timing Attacks via Machine Clears
+D;2502.09963;T:E2;Generating on Generated: An Approach Towards Self-Evolving Diffusion Models
+D;2502.11789;T:E3;Personality Editing for Language Models through Adjusting Self-Referential Queries
+D;2503.01115;T:E3;WeGen: A Unified Model for Interactive Multimodal Generation as We Chat
+D;2503.05705;T:E1;Inference Scaling Reshapes AI Governance
+D;2503.12635;T:E3;Hybrid Learners Do Not Forget: A Brain-Inspired Neuro-Symbolic Approach to Continual Learning
+D;2503.16491;T:E3;The Impact of Generative AI Coding Assistants on Developers Who Are Visually Impaired
+D;2503.20934;T:E3;Leveraging LLMs, IDEs, and Semantic Embeddings for Automated Move Method Refactoring
+D;2504.02246;T:E3;C*: Unifying Programming and Verification in C
+D;2504.15304;T:E3;AI Agents and Hard Choices
+D;2504.15416;T:E1;Bare Minimum Mitigations for Autonomous AI Development
+D;2504.16504;T:E3;Intelligent Depression Prevention via LLM-Based Dialogue Analysis: Overcoming the Limitations o
+D;2505.01834;A:E3;Model Context Protocol-based Internet of Experts For Wireless Environment-aware LLM Agents
+D;2505.02888;A:E1;When Your Own Output Becomes Your Training Data: Noise-to-Meaning Loops and a Formal RSI Trigge
+D;2505.07757;A:E1;Emotion-Gradient Metacognitive RSI (Part I): Theoretical Foundations and Single-Agent Architect
+D;2505.09326;T:E3;Accelerating Machine Learning Systems via Category Theory: Applications to Spherical Attention
+D;2505.12185;T:E1;EVALOOOP: A Self-Consistency-Centered Framework for Assessing Large Language Model Robustness i
+D;2505.20128;A:E5;Iterative Self-Incentivization Empowers Large Language Models as Agentic Searchers
+D;2505.22954;RSI;Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents
+D;2505.24069;T:E3;Can LLMs Reason Structurally? Benchmarking via the Lens of Data Structures
+D;2506.02671;T:E3;Test-Time Distillation for Continual Model Adaptation
+D;2506.12952;T:E1;Constitutive Components for Human-Like Autonomous Artificial Intelligence
+D;2507.14011;A:E1;EGO: a Recursive and Self-Referential Cognitive Architecture for Artificial General Intelligenc
+D;2507.15202;T:E3;TalkLess: Blending Extractive and Abstractive Speech Summarization for Editing Speech to Preser
+D;2507.19694;T:E3;Ultracoarse Equilibria and Ordinal-Folding Dynamics in Operator-Algebraic Models of Infinite Mu
+D;2508.04279;A:E3;Mockingbird: How does LLM perform in general machine learning tasks?
+D;2508.04664;A:E3;Sculptor: Empowering LLMs with Cognitive Agency via Active Context Management
+D;2508.09053;T:E3;Behavioural Theory of Reflective Algorithms II: Reflective Parallel Algorithms
+D;2508.09337;T:E3;Decoding Neural Emotion Patterns through Large Language Model Embeddings
+D;2508.11423;T:E3;Open Questions about Time and Self-reference in Living Systems
+D;2508.12168;T:E3;Several Issues Regarding Data Governance in AGI
+D;2508.18113;T:E3;The AI Data Scientist
+D;2508.21589;A:E5;Middo: Model-Informed Dynamic Data Optimization for Enhanced LLM Fine-Tuning via Closed-Loop Le
+D;2509.16239;T:E3;Gödel Mirror: A Formal System For Contradiction-Driven Recursion
+D;2509.22546;T:E3;Think Socially via Cognitive Reasoning
+D;2509.25604;T:E2;RFG: Self-Improving Diffusion Large Language Models with Reward-Free Guidance
+D;2510.04399;A:E1;On The Statistical Limits of Self-Improving Agents
+D;2510.10232;A:E2;SGM: A Statistical Godel Machine for Risk-Controlled Recursive Self-Modification
+D;2510.12784;T:E5;SRUM: Fine-Grained Self-Rewarding for Unified Multimodal Models
+D;2510.15395;T:E3;Corrigibility Transformation: Constructing Goals That Accept Updates
+D;2510.21614;RSI;Huxley-Gödel Machine: Human-Level Coding Agent Development by an Approximation of the Optimal S
+D;2510.22500;T:E3;Towards Scalable Oversight via Partitioned Human Supervision
+D;2510.24797;T:E3;Large Language Models Report Subjective Experience Under Self-Referential Processing
+D;2511.09122;T:E3;Vendor-Aware Industrial Agents: RAG-Enhanced LLMs for Secure On-Premise PLC Code Generation
+D;2511.10668;T:E1;A Mathematical Framework for AI Singularity: Conditions, Bounds, and Control of Recursive Impro
+D;2511.12164;A:E4;Multi-Agent Collaborative Fuzzing with Continuous Reflection for Smart Contracts Vulnerability
+D;2511.13646;RSI;Live-SWE-agent: Can Software Engineering Agents Self-Evolve on the Fly?
+D;2511.16331;A:E5;Incorporating Self-Rewriting into Large Language Model Reasoning Reinforcement
+D;2511.21779;T:E3;Aligning Artificial Superintelligence via a Multi-Box Protocol
+D;2512.01081;T:E3;Testing the Machine Consciousness Hypothesis
+D;2512.02304;A:E1;When Does Verification Pay Off? A Closer Look at LLMs as Solution Verifiers
+D;2512.04119;T:E1;Humanity in the Age of AI: Reassessing 2025's Existential-Risk Narratives
+D;2512.13764;T:E1;Mathematics and Coding are Universal AI Benchmarks
+D;2512.14879;T:E3;Entropy-Reservoir Bregman Projection: An Information-Geometric Unification of Model Collapse
+D;2512.15687;T:E5;Can LLMs Guide Their Own Exploration? Gradient-Guided Reinforcement Learning for LLM Reasoning
+D;2512.16406;T:E2;Hypernetworks That Evolve Themselves
+D;2512.22545;T:E5;Self-Rewarded Multimodal Coherent Reasoning Across Diverse Visual Domains
+D;2512.24695;T:E2;Nested Learning: The Illusion of Deep Learning Architectures
+D;2601.02880;A:E4;ReTreVal: Reasoning Tree with Validation and Cross-Problem Memory for Large Language Models
+D;2601.04469;T:E3;SampoNLP: A Self-Referential Toolkit for Morphological Analysis of Subword Tokenizers
+D;2601.09465;F:E4;EvoFSM: Controllable Self-Evolution for Deep Research with Finite State Machines
+D;2601.09742;A:E4;Adaptive Orchestration: Scalable Self-Evolving Multi-Agent Systems
+D;2601.12538;T:E1;A Survey of Agentic Reasoning for Large Language Models: Towards Recursively Self-Improving and
+D;2601.14401;T:E3;Recursivism: An Artistic Paradigm for Self-Transforming Art in the Age of AI
+D;2601.17335;T:E1;The Relativity of AGI: Distributional Axioms, Fragility, and Undecidability
+D;2602.00372;T:E3;Post-Training Probability Manifold Correction via Structured SVD Pruning and Self-Referential D
+D;2602.01187;T:E3;Autoregressive, Yet Revisable: In Decoding Revision for Secure Code Generation
+D;2602.02170;F:E3;Self-Evolving Coordination Protocol in Multi-Agent AI Systems: An Exploratory Systems Feasibili
+D;2602.04837;RSI;Group-Evolving Agents: Open-Ended Self-Improvement via Experience Sharing
+D;2602.06532;T:E3;Dependable Artificial Intelligence with Reliability and Security (DAIReS): A Unified Syndrome D
+D;2602.11358;T:E3;When Models Examine Themselves: Vocabulary-Activation Correspondence in Self-Referential Proces
+D;2602.11435;T:E3;A Grounded Theory of Debugging in Professional Software Engineering Practice
+D;2602.11911;T:E3;Improving Code Generation via Small Language Model-as-a-judge
+D;2602.15659;A:E5;Can Recommender Systems Teach Themselves? A Recursive Self-Improving Framework with Fidelity Co
+D;2602.22530;T:E3;Dynamic Level Sets
+D;2603.02203;A:E5;Tool Verification for Test-Time Reinforcement Learning
+D;2603.03338;T:E1;AI Researchers' Views on Automating AI R&D and Intelligence Explosions
+D;2603.03524;A:E5;Test-Time Meta-Adaptation with Self-Synthesis
+D;2603.06333;F:E3;SAHOO: Safeguarded Alignment for High-Order Optimization Objectives in Recursive Self-Improveme
+D;2603.11210;T:E3;Reference-Guided Machine Unlearning
+D;2603.15690;A:E1;Loosely-Structured Software: Engineering Context, Structure, and Evolution Entropy in Runtime-R
+D;2603.15957;A:E5;GASP: Guided Asymmetric Self-Play For Coding LLMs
+D;2603.17075;T:E3;CircuitBuilder: From Polynomials to Circuits via Reinforcement Learning
+D;2603.18916;T:E1;Agentic Business Process Management: A Research Manifesto
+D;2603.19461;RSI;Hyperagents
+D;2603.20889;T:E3;Implementation of QR factorization of tall and very skinny matrices on current GPUs
+D;2603.22512;T:E3;Hebbian Attractor Networks for Robot Locomotion
+D;2603.23129;RSI;Polaris: A Gödel Agent Framework for Small Language Models through Experience-Abstracted Policy
+D;2603.27611;A:E1;What Does a System Modify When It Modifies Itself?
+D;2603.28650;A:E1;Information-Theoretic Limits of Safety Verification for Self-Improving Systems
+D;2603.29292;A:E5;Self-Improving Code Generation via Semantic Entropy and Behavioral Consensus
+D;2604.00072;A:E2;Empirical Validation of the Classification-Verification Dichotomy for AI Safety Gates
+D;2604.05142;A:E1;A mathematical theory of evolution for self-designing AIs
+D;2604.05839;A:E3;Vision-Guided Iterative Refinement for Frontend Code Generation
+D;2604.05939;T:E3;Context-Value-Action Architecture for Value-Driven Large Language Model Agents
+D;2604.06996;T:E3;Self-Preference Bias in Rubric-Based Evaluation of Large Language Models
+D;2604.12128;T:E3;When Self-Reference Fails to Close: Matrix-Level Dynamics in Large Language Models
+D;2604.12407;T:E3;Tamper-Proofing with Self-Modifying Code
+D;2604.13675;T:E3;Erlang Binary and Source Code Obfuscation
+D;2604.13955;T:E3;Towards Personalizing Secure Programming Education with LLM-Injected Vulnerabilities
+D;2604.14717;A:E1;Layered Mutability: Continuity and Governance in Persistent Self-Modifying Agents
+D;2604.14785;T:E3;MirrorBench: Evaluating Self-centric Intelligence in MLLMs by Introducing a Mirror
+D;2604.15343;T:E3;When the Loop Closes: Architectural Limits of In-Context Isolation, Metacognitive Co-option, an
+D;2604.19789;A:E3;From Data to Theory: Autonomous Large Language Model Agents for Materials Science
+D;2604.19845;T:E3;Deconstructing Superintelligence: Identity, Self-Modification and Différance
+D;2604.20874;T:E3;The Root Theorem of Context Engineering
+D;2604.23472;RSI;Escher-Loop: Mutual Evolution by Closed-Loop Self-Referential Optimization
+D;2604.25067;A:E1;Frontier Coding Agents Can Now Implement an AlphaZero Self-Play Machine Learning Pipeline For C
+D;2604.26211;A:E4;OMEGA: Optimizing Machine Learning by Evaluating Generated Algorithms
+D;2604.27454;T:E3;Exploring Applications of Transfer-State Large Language Models: Cognitive Profiling and Socrati
+D;2605.01789;A:E4;DataEvolver: Let Your Data Build and Improve Itself via Goal-Driven Loop Agents
+D;2605.04298;T:E3;Towards Self-Referential Analytic Assessment: A Profile-Based Approach to L2 Writing Evaluation
+D;2605.04874;T:E3;Uncertainty-Aware Exploratory Direct Preference Optimization for Multimodal Large Language Mode
+D;2605.05248;A:E1;Governed Metaprogramming for Intelligent Systems: Reclassifying Eval as a Governed Effect
+D;2605.07462;T:E3;The Moltbook Files: A Harmless Slopocalypse or Humanity's Last Experiment
+D;2605.08816;T:E3;Mirror, Mirror on the Wall: Can VLM Agents Tell Who They Are at All?
+D;2605.12963;T:E3;Sustaining AI safety: Control-theoretic external impossibility, intrinsic necessity, and struct
+D;2605.14831;T:E3;Interestingness as an Inductive Heuristic for Future Compression Progress
+D;2605.15224;T:E5;ICRL: Learning to Internalize Self-Critique with Reinforcement Learning
+D;2605.15871;A:E4;Agentic Discovery of Neural Architectures: AIRA-Compose and AIRA-Design
+D;2605.16325;T:E3;Phase Transitions in Driven Informational Systems: A Two-Field Perspective on Learning Theory a
+D;2605.19317;T:E3;Inference-Time Scaling in Diffusion Models through Iterative Partial Refinement
+D;2605.19529;T:E3;Generative-Evaluative Agreement: A Necessary Validity Criterion for LLM-Enabled Adaptive Assess
+D;2605.20914;T:E5;RISE: Reliable Improvement in Self-Evolving Vision-Language Models
+D;2605.22148;A:E4;Ratchet: How Reliable Must an LLM Judge Be to Retire a Skill?
+D;2605.22794;F:E4;MOSS: Self-Evolution through Source-Level Rewriting in Autonomous Agent Systems
+D;2605.24110;T:E1;EvoCode-Bench: Evaluating Coding Agents in Multi-Turn Iterative Interactions
+D;2605.24182;T:E3;Quantum-Adaptive KS(phi): A Parameterized Three-Qubit Gate Family Embedding Toffoli with
+D;2605.24998;A:E5;Better, Faster: Harnessing Self-Improvement in Large Reasoning Models
+D;2605.25665;F:E3;Meta-Engineering Harnesses for AI-Native Software Production: A Contract-Driven Adversarial Ver
+D;2605.26132;T:E5;Self-Verified Distillation: Your Language Model Is Secretly Its Own Synthetic Data Pipeline
+D;2605.26195;F:E4;CyberEvolver: Structured Self-Evolution for Cybersecurity Agents On the Fly
+D;2605.26494;F:E3;The MiniMax-M2 Series: Mini Activations Unleashing Max Real-World Intelligence
+D;2605.27042;T:E3;Lessons from Penetration Tests on Large-Scale Agent Systems
+D;2605.27276;F:E4;SIA: Self Improving AI with Harness & Weight Updates
+D;2605.27328;A:E6;Governed Evolution of Agent Runtimes through Executable Operational Cognition
+D;2605.27381;T:E1;A Relative-Computability Theory of Self-Improving Agents
+D;2605.29009;T:E3;Label-Free Reinforcement Learning via Cross-Model Entropy
+D;2606.03979;A:E5;Language Models Need Sleep: Learning to Self-Modify and Consolidate Memories
+D;2606.04455;A:E1;The Meta-Agent Challenge: Are Current Agents Capable of Autonomous Agent Development?
+D;2606.04465;RSI;SePO: Self-Evolving Prompt Agent for System Prompt Optimization
+D;2606.06380;T:E3;Emergent Language as an Approach to Conscious AI
+D;2606.08106;F:E4;PACE: Anytime-Valid Acceptance Tests for Self-Evolving Agents
+D;2606.08267;T:E3;Post-AGI Economies: Superposition and the Second Fundamental Theorem of Welfare Economics
+D;2606.09052;A:E5;INFUSER: Influence-Guided Self-Evolution Improves Reasoning
+D;2606.09498;RSI;Self-Harness: Harnesses That Improve Themselves
+D;2606.12683;T:E1;From AGI to ASI
+D;2606.13196;T:E3;Under What Conditions Can a Machine Be Called Genuinely Creative?
+D;2606.13929;A:E5;Self-Evolving Visual Questioner
+D;2606.15096;A:E3;VGPT-RSI for RH-Adjacent Formal Progress: Boundary Certificates, Verified Finite Lagarias Inequ
+D;2606.15363;F:E4;APEX: Adaptive Principle EXtraction A Three-Layer Self-Evolution Framework for Production AI Ag
+D;2606.17514;T:E3;Unlocking LLM Code Correction with Iterative Feedback Loops
+D;2606.18258;T:E3;Examining Human-Like Behaviors in LLMs: A Multi-Dimensional Analysis of Model Behaviors, User F
+D;2606.19116;T:E3;Towards an Agent-First Web: Redesigning the Web for AI Agents
+D;2606.19121;A:E3;Written by AI, Managed by AI: Semantic Space Control and Index Sickness Elimination Across 391
+D;2606.19380;F:E3;ClayBuddy: A Framework, Evaluation, & Mitigation of Coding Agent Failures
+D;2606.20657;PART;A-Evolve-Training: Autonomous Post-Training of a 30B Model
+D;2606.23075;A:E1;Safety in Self-Evolving LLM Agent Systems: Threats, Amplification, and Case Studies
+D;2606.23752;T:E3;ESAA-Conversational: An Event-Sourced Memory Layer for Continuity, Handoff, and Curation Across
+D;2606.26057;T:E3;The Unfireable Safety Kernel: Execution-Time AI Alignment for AI Agents and Other Escapable AI
+D;2606.26294;RSI;The Red Queen Gödel Machine: Co-Evolving Agents and Their Evaluators
+D;2606.28438;A:E5;When AI Reviews Its Own Code: Recursive Self-Training Collapse in Code LLMs

@@ -1,0 +1,84 @@
+\documentclass[10pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{newtxtext}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{newtxmath}
+\usepackage{courier,textcomp,microtype}
+\usepackage[letterpaper,left=1in,right=1in,top=0.68in,bottom=0.66in]{geometry}
+\usepackage[numbers,sort&compress,square]{natbib}
+\usepackage{graphicx,booktabs,longtable,array}
+\usepackage{enumitem,titlesec,fancyhdr,ragged2e}
+\usepackage[font=small,labelfont=bf,labelsep=period,justification=justified,singlelinecheck=false]{caption}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue!40!black]{hyperref}
+\usepackage{tikz,pgfplots}
+\pgfplotsset{compat=1.15}
+\usetikzlibrary{arrows.meta}
+\newcommand{\E}{\mathbb{E}}
+\newcolumntype{L}[1]{>{\raggedright\arraybackslash}p{#1}}
+\tikzset{
+  box/.style={draw,rounded corners=3pt,line width=0.7pt,align=center,inner sep=5pt,font=\small,text width=4.6cm,minimum height=1.05cm},
+  arr/.style={-{Latex[length=2.2mm]},line width=0.7pt},
+  lab/.style={font=\small\bfseries},
+  note/.style={font=\small\itshape}}
+\urlstyle{tt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.2pt plus 0.6pt minus 0.3pt}
+\setlength{\emergencystretch}{1.7em}
+\setlength{\textfloatsep}{12pt plus 2pt minus 2pt}
+\setlength{\intextsep}{11pt plus 2pt minus 2pt}
+\setlength{\floatsep}{10pt plus 2pt minus 2pt}
+\setlength{\LTpre}{6pt}
+\setlength{\LTpost}{8pt}
+\renewcommand{\topfraction}{0.93}
+\renewcommand{\bottomfraction}{0.85}
+\renewcommand{\textfraction}{0.06}
+\renewcommand{\floatpagefraction}{0.78}
+\makeatletter
+\setlength{\@fptop}{0pt}
+\setlength{\@fpsep}{14pt}
+\setlength{\@fpbot}{0pt plus 1fil}
+\makeatother
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\setcounter{totalnumber}{5}
+\setlist[enumerate]{leftmargin=1.8em,itemsep=2pt,topsep=4pt}
+\setlist[itemize]{leftmargin=1.4em,itemsep=2pt,topsep=4pt}
+\titleformat{\section}{\normalfont\bfseries\fontsize{12.3}{14.3}\selectfont}{\thesection}{0.65em}{}
+\titlespacing*{\section}{0pt}{12pt plus 2pt minus 1pt}{5pt}
+\titleformat{\subsection}{\normalfont\bfseries\fontsize{10.8}{12.8}\selectfont}{\thesubsection}{0.65em}{}
+\titlespacing*{\subsection}{0pt}{9pt plus 1pt minus 1pt}{3pt}
+\titleformat{\paragraph}[runin]{\normalfont\bfseries}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{6.0pt plus 1pt}{0.5em}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot[C]{\fontsize{9}{11}\selectfont\thepage}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+\widowpenalty=10000
+\clubpenalty=10000
+\displaywidowpenalty=10000
+\hypersetup{pdftitle={RI Is Not RSI: Why Self-Improving Systems Require a Baseline},pdfauthor={Sarah Anthony; Aneesh Durai; Connor White; Lida Guerrero; Rita Kao; Annany Mathur; Leandro Z. Agudelo},pdfsubject={Recursive improvement, recursive self-improvement, and protected evaluation},pdfkeywords={recursive improvement,recursive self-improvement,improvement capacity,certified evaluation,protected baseline}}
+\pdftrailerid{}
+\begin{document}
+\fontsize{10.5}{12.15}\selectfont
+\noindent\rule{\textwidth}{2.0pt}
+\vspace{0.10in}
+\begin{center}
+{\bfseries\fontsize{19}{22.5}\selectfont RI Is Not RSI:\\[2pt]Why Self-Improving Systems Require a Baseline\par}
+\end{center}
+\vspace{0.06in}
+\noindent\rule{\textwidth}{0.8pt}
+\vspace{0.06in}
+\begin{center}
+{\fontsize{10.5}{12.6}\selectfont Sarah Anthony$^{1}$, Aneesh Durai$^{1}$, Connor White$^{1}$, Lida Guerrero$^{1}$,\\[2pt] Rita Kao$^{1}$, Annany Mathur$^{1}$, and Leandro Z. Agudelo$^{1*}$\par}
+\vspace{4pt}
+{\fontsize{9.5}{11.5}\selectfont $^{1}$Daice Labs, Boston, USA\par}
+{\fontsize{9.5}{11.5}\selectfont *Email: \href{mailto:leandro.agudelo@daicelabs.com}{leandro.agudelo@daicelabs.com}\par}
+\end{center}
+\vspace{0.05in}
+\begin{center}{\bfseries\fontsize{12}{14}\selectfont Abstract}\end{center}
+\vspace{-3pt}
+\begin{center}\begin{minipage}{0.90\textwidth}
+\fontsize{10.2}{11.8}\selectfont\justifying

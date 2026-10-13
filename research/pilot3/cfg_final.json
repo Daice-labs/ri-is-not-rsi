@@ -1,0 +1,2 @@
+{"models": [{"name": "haiku", "lineages": 8, "gens": 10, "max_out": 32000}, {"name": "opus", "lineages": 3, "gens": 8, "effort": "low", "max_out": 20000}],
+ "cap_gens": 4, "cap_usd": 70, "workers": 14, "spend_path": "/tmp/claude-0/-home-claude/87df988f-a1be-53e3-898d-799c390bb45b/scratchpad/pilot3/spend.json"}

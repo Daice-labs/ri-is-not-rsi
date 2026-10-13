@@ -1,0 +1,13 @@
+# full-text stage decisions (S1 records sent to full text: 60). id:decision:note
+# included, already coded in the 45-paper corpus (13)
+2309.16797:INC:Promptbreeder 2310.02304:INC:STOP 2410.04444:INC:Godel-Agent 2505.22954:INC:DGM 2510.21614:INC:HGM 2511.13646:INC:Live-SWE-agent 2606.09498:INC:Self-Harness 2606.26294:INC:RQGM 2608.07645:INC:MGM 2608.08466:INC:HSI 2609.14857:INC:ModularRSI(proposer-unclear) 2609.19526:INC:SIFT 2609.26457:INC:AIDE2
+2609.24972:E4:RRSI(coded-Level-2-in-corpus;proposer-separate)
+# included, new (18)
+2602.04837:INC:GEA 2603.19461:INC:Hyperagents 2603.23129:INC:Polaris 2604.23472:INC:Escher-Loop 2606.04465:INC:SePO 2606.20657:INC:A-Evolve-Training(partial:meta-agent-rewrites-search-policy) 2607.00871:INC:SEA 2607.05297:INC:MetaSkill-Evolve 2607.17352:INC:SelfMod-Lean-agents 2608.08311:INC:Ouroboros 2609.06396:INC:MetaRSI 2609.14858:INC:Dream-RSI(partial:exploration-policy-code) 2609.24130:INC:Self-Healing-Harness 2609.35328:INC:HADA 2609.37834:INC:MoSIB(partial:proposal-guidance) 2609.37968:INC:SelfSearch 2609.38372:INC:SEH-agent-as-own-optimizer 2610.08995:INC:PhysEvo
+# excluded at full text (28 + RRSI)
+2407.10049:E6:AutoGRAMS-no-experiment-on-loop 2607.12254:E6:SARSI-architecture-proposal-no-experiment
+2601.09465:E4:EvoFSM-critic-fixed 2605.22794:E4:MOSS-edits-by-external-coding-agent-CLI 2605.26195:E4:CyberEvolver-separate-mutation-operator 2605.27276:E4:SIA-fixed-feedback-agent 2606.08106:E4:PACE-separate-proposer 2606.15363:E4:APEX-external-pipeline 2608.09819:E4:Macaron-fixed-framework 2608.10157:E4:SBCO-fixed-meta-agent(states-not-self-referential) 2608.13951:E4:HELIX 2608.24735:E4:Meta^n-meta-operation-fixed 2609.17523:E4:ScienceBuddy-fixed-auxiliary-model 2609.20519:E4:SoL-Pi-research-AI-observes-separate-agent 2609.27612:E4:RegenHarness 2609.32423:E4:PluginRSI-separate-proposer 2609.37950:E4:Video-RSI-editor-separate-role 2610.05701:E4:SO-RSI-separate-improvement-agent 2610.08432:E4:EMHO-separate-optimizer 2610.09239:E4:Winners-curse-separate-proposer(evidence-source)
+2602.02170:E3:SECP-single-modification 2603.06333:E3:SAHOO-output-refinement 2605.25665:E3:Meta-engineering-harness 2605.26494:E3:MiniMax-M2-human-steered 2606.19380:E3:ClayBuddy 2608.28363:E3:EvoUndo-one-shot-mutations
+2609.08175:E1:theory 2609.33180:E1:REUSE-evaluation-method(evidence-source)
+# S3 other sources (5 corpus Level-3 systems not retrieved by S1)
+2505.18524:INC:metaTextGrad 2509.19349:INC:ShinkaEvolve 2506.13131:INC:AlphaEvolve 2504.15228:INC:SICA 2506.10943:E5:SEAL(weight-level;stays-in-comparison-sample)

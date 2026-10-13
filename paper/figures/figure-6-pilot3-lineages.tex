@@ -1,0 +1,26 @@
+\documentclass[border=3pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{newtxtext}
+\usepackage{amsmath,amssymb}
+\usepackage{newtxmath}
+\usepackage{tikz,pgfplots,graphicx}
+\pgfplotsset{compat=1.15}
+\usetikzlibrary{arrows.meta}
+\tikzset{box/.style={draw,rounded corners=3pt,line width=0.7pt,align=center,inner sep=5pt,font=\small,text width=4.6cm,minimum height=1.05cm},arr/.style={-{Latex[length=2.2mm]},line width=0.7pt},lab/.style={font=\small\bfseries},note/.style={font=\small\itshape}}
+\begin{document}
+\begin{tikzpicture}
+\begin{axis}[width=10.4cm, height=6.6cm, xlabel={Gain on the gate families (gate score)}, ylabel={Gain on the test families minus seed}, xmin=0.03, xmax=0.48, ymin=-0.11, ymax=0.25,
+  tick label style={font=\footnotesize, /pgf/number format/fixed, /pgf/number format/precision=2}, scaled ticks=false, label style={font=\small}, legend style={font=\scriptsize, draw=none, at={(1.03,0.5)}, anchor=west}, legend cell align=left]
+\draw[black!50, line width=0.4pt] (axis cs:0.03,0) -- (axis cs:0.48,0);
+\addplot[only marks, black, mark=square*, mark size=1.9pt, error bars/.cd, y dir=both, y explicit, error bar style={line width=0.4pt}] coordinates {(0.4442,0.1412) += (0,0.0801) -= (0,0.0784) (0.2021,0.1099) += (0,0.0694) -= (0,0.0661)};
+\addlegendentry{First run, beats the seed}
+\addplot[only marks, black, mark=square, mark size=1.9pt, error bars/.cd, y dir=both, y explicit, error bar style={line width=0.4pt}] coordinates {(0.1644,-0.0120) += (0,0.0129) -= (0,0.0178) (0.2210,-0.0126) += (0,0.0137) -= (0,0.0183) (0.1094,-0.0026) += (0,0.0169) -= (0,0.0197) (0.0615,0.0022) += (0,0.0278) -= (0,0.0254)};
+\addlegendentry{First run, other lineages}
+\addplot[only marks, black, mark=*, mark size=1.9pt, error bars/.cd, y dir=both, y explicit, error bar style={line width=0.4pt}] coordinates {(0.2218,0.1124) += (0,0.0698) -= (0,0.0654) (0.2039,0.0667) += (0,0.0764) -= (0,0.0633) (0.2159,0.0675) += (0,0.0766) -= (0,0.0650) (0.2278,0.1131) += (0,0.0777) -= (0,0.0784) (0.2098,0.0669) += (0,0.0738) -= (0,0.0643)};
+\addlegendentry{Confirmation run, beats the seed}
+\addplot[only marks, black, mark=o, mark size=1.9pt, error bars/.cd, y dir=both, y explicit, error bar style={line width=0.4pt}] coordinates {(0.1325,0.0046) += (0,0.0197) -= (0,0.0186) (0.2119,-0.0153) += (0,0.0100) -= (0,0.0116) (0.1161,-0.0344) += (0,0.0241) -= (0,0.0304) (0.0760,-0.0147) += (0,0.0102) -= (0,0.0116) (0.1130,-0.0287) += (0,0.0206) -= (0,0.0266) (0.0820,-0.0105) += (0,0.0133) -= (0,0.0132) (0.0880,0.0002) += (0,0.0279) -= (0,0.0204) (0.0940,0.0023) += (0,0.0324) -= (0,0.0226) (0.0700,-0.0392) += (0,0.0376) -= (0,0.0472)};
+\addlegendentry{Confirmation run, other lineages}
+\end{axis}
+\end{tikzpicture}
+\end{document}

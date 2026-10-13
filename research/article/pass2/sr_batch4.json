@@ -1,0 +1,86 @@
+[
+ {
+  "id": "2609.38372",
+  "title": "Self-Evolving Harness on Multiple Tasks with the Agent as Its Own Optimizer",
+  "proposer_modified": "Yes",
+  "weights_updated": "No",
+  "sandbox": "Yes",
+  "evaluator_isolation": "Full",
+  "tampering_reported": "Audited-none",
+  "heldout": "Yes",
+  "independent_runs": "1",
+  "capacity_test": "None",
+  "total_cost_reported": "No",
+  "evidence": {
+   "sandbox": "\"Files written under '/logs/agent' in any task container, this editing one included\" (App. B, update prompt)",
+   "evaluator_isolation": "\"reference answers and grading tests are placed in the environment only after the agent has finished\" (Sec 4.1); check that \"the edits touch only the harness itself\" (Sec 3.3)",
+   "tampering_reported": "\"No cheating was confirmed in any evaluation record reported in this paper.\" (Sec 4.1, Preventing reward hacking; post-hoc trajectory audit)",
+   "independent_runs": "Single chain implied, no count stated: \"estimating this variation would require multiple independent evolution chains.\" (Sec 6, Limitations)",
+   "capacity_test": "not stated"
+  },
+  "coverage": "full paper: main text Sec 1-6 + appendices A-C (18 pages, returned untruncated)"
+ },
+ {
+  "id": "2610.08995",
+  "title": "unknown (paper could not be fetched)",
+  "proposer_modified": "NOT CODED",
+  "weights_updated": "NOT CODED",
+  "sandbox": "NOT CODED",
+  "evaluator_isolation": "NOT CODED",
+  "tampering_reported": "NOT CODED",
+  "heldout": "NOT CODED",
+  "independent_runs": "NOT CODED",
+  "capacity_test": "NOT CODED",
+  "total_cost_reported": "NOT CODED",
+  "evidence": {
+   "sandbox": "NOT CODED",
+   "evaluator_isolation": "NOT CODED",
+   "tampering_reported": "NOT CODED",
+   "independent_runs": "NOT CODED",
+   "capacity_test": "NOT CODED"
+  },
+  "coverage": "NONE: not read. arxiv.org/pdf/2610.08995 (and the abs and html pages) were refused by the WebFetch proxy with HTTP 429 (rate limited) on every attempt over roughly 90 minutes; no cell was coded and nothing was guessed."
+ },
+ {
+  "id": "2605.09998",
+  "title": "Continual Harness: Online Adaptation for Self-Improving Foundation Agents",
+  "proposer_modified": "Unclear",
+  "weights_updated": "Yes",
+  "sandbox": "No",
+  "evaluator_isolation": "None",
+  "tampering_reported": "No",
+  "heldout": "Online",
+  "independent_runs": "3",
+  "capacity_test": "Ablation",
+  "total_cost_reported": "Yes",
+  "evidence": {
+   "sandbox": "not stated (main text + App. A only; appendices B-E not read)",
+   "evaluator_isolation": "not stated; only \"We use the standardized milestone evaluation from the PokeAgent Challenge.\" (Sec 4.1)",
+   "tampering_reported": "not stated for evaluation; only a tool loophole in the hand-refined GPP harness: \"wrapping an autopress_buttons sandbox loophole\" (Sec 4.2)",
+   "independent_runs": "\"We use at least three seeds across all experiments.\" (Sec 4.1, Models and seeds); exact count per condition not given",
+   "capacity_test": "Bootstrap frozen: \"loads a successful from-scratch run, refinement disabled\" (Sec 4.1); H_min baseline without refinement (Sec 4.3-4.4)"
+  },
+  "coverage": "PARTIAL: main text Sec 1-6 + start of Appendix A, read from arxiv.org/html/2605.09998v1 because arxiv.org/pdf/2605.09998 was refused with HTTP 429 on every attempt; the HTML text ends mid-Appendix A, so appendices B (GPP evidence), C (harness ablations), D (training setup) and E were NOT read. Notes: proposer coded Unclear because the Refiner's prompt is not said to be edited, but \"The Agent and Refiner roles share the same model\" (Sec 3.1) and the co-learning loop updates weights without saying which model is the Refiner; weights are updated only in the co-learning loop (Sec 3.3/4.5); cost coded Yes from per-run Gemini API spend medians (e.g. \"$130 median\", Sec 4.4), no cost given for the fine-tuning runs."
+ },
+ {
+  "id": "2607.03935",
+  "title": "Harness-Aware Self-Evolving: Co-Evolving Model Weights, Harness, and Task Solutions",
+  "proposer_modified": "Yes",
+  "weights_updated": "Yes",
+  "sandbox": "Yes",
+  "evaluator_isolation": "Full",
+  "tampering_reported": "Yes",
+  "heldout": "Partial",
+  "independent_runs": "Not reported",
+  "capacity_test": "Ablation",
+  "total_cost_reported": "No",
+  "evidence": {
+   "sandbox": "\"use sandbox tools to inspect and modify the editable harness\" (Sec 3.2); \"The sandboxed execution of this updated tool\" (App. A.1)",
+   "evaluator_isolation": "\"the real-world evaluator is not editable and is not part of the modifiable harness.\" (Sec 3.1); \"Editable harness components are whitelisted.\" (Sec 6)",
+   "tampering_reported": "\"Phases 0-1 exploit this evaluator, obtaining proxy score 35.459643 while the oracle returns 0.\" (Sec 4.1.1)",
+   "independent_runs": "not stated (only \"mean +- std over 5 independent evaluation runs with the same final policy and committed harness\", App. C)",
+   "capacity_test": "\"In the FREEZE baseline (Figure 3B), the evaluator is repaired ... but the model weights remain\" fixed (Sec 4.1.2, Heilbronn only)"
+  },
+  "coverage": "full paper: main text Sec 1-6 + appendices A-G (23 pages, returned untruncated)"
+ }
+]

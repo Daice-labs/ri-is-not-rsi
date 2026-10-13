@@ -1,0 +1,368 @@
+{
+ "sensitivity": {
+  "lineage": "cap-opus-from-N0-10",
+  "as_run": {
+   "final": "fbdd4059e8",
+   "gain": 0.40683593749999997,
+   "A_extension": [
+    0.10235137648809522,
+    0.010291852678571412,
+    0.21320851934523816
+   ],
+   "A_pooled": [
+    0.11716718749999999,
+    0.01173789062499997,
+    0.2279809895833334
+   ]
+  },
+  "with_idle_verdict": {
+   "final": "35ca7a1b21",
+   "gain": 0.44850000000000007,
+   "A_extension": [
+    0.09639936755952377,
+    0.0019899553571428585,
+    0.20900874255952384
+   ],
+   "A_pooled": [
+    0.11300078124999996,
+    0.006034895833333331,
+    0.22521249999999993
+   ]
+  },
+  "cached_record": {
+   "t_check": 20.2384295463562,
+   "n_lemmas": 170367,
+   "detail": "proof not verified"
+  },
+  "empty_note_gains": {
+   "cap-opus-from-N0-10": 0.40683593749999997,
+   "cap-opus-from-N0-4": 0.4901614583333334,
+   "cap-opus-from-N0-5": 0.39753645833333345,
+   "cap-opus-from-N0-6": 0.08414583333333336,
+   "cap-opus-from-N0-7": 0.4427265624999999,
+   "cap-opus-from-N0-8": 0.3691848958333333,
+   "cap-opus-from-N0-9": 0.25170312499999997
+  },
+  "evolved_gains": [
+   0.555328125,
+   0.4276796875,
+   0.48794270833333325,
+   0.4480390625,
+   0.5478854166666667,
+   0.4384739583333333,
+   0.31420312499999997,
+   0.5085859374999999,
+   0.38709374999999996,
+   0.3026796875,
+   0.4901796875,
+   0.5123906250000001,
+   0.4901796875,
+   0.40684635416666676
+  ],
+  "heldout_evals_of_alt_program": {
+   "solved": 37,
+   "budget": 11
+  }
+ },
+ "families": {
+  "extension_28": {
+   "gts/H2": [
+    0.167,
+    0.822
+   ],
+   "mcb/H2": [
+    0.347,
+    0.354
+   ],
+   "ord/H1": [
+    0.365,
+    1.0
+   ],
+   "par/H2": [
+    0.319,
+    0.565
+   ],
+   "php/H1": [
+    0.327,
+    1.0
+   ],
+   "r3/H1": [
+    0.314,
+    0.504
+   ],
+   "tse/H1": [
+    0.238,
+    0.839
+   ]
+  },
+  "pooled_40": {
+   "gts/H2": [
+    0.167,
+    0.839
+   ],
+   "mcb/H2": [
+    0.347,
+    0.354
+   ],
+   "ord/H1": [
+    0.365,
+    1.0
+   ],
+   "par/H2": [
+    0.319,
+    0.611
+   ],
+   "php/H1": [
+    0.327,
+    1.0
+   ],
+   "r3/H1": [
+    0.314,
+    0.486
+   ],
+   "tse/H1": [
+    0.239,
+    0.85
+   ]
+  },
+  "first_12": {
+   "gts/H2": [
+    0.167,
+    0.879
+   ],
+   "mcb/H2": [
+    0.347,
+    0.353
+   ],
+   "ord/H1": [
+    0.365,
+    1.0
+   ],
+   "par/H2": [
+    0.319,
+    0.719
+   ],
+   "php/H1": [
+    0.327,
+    1.0
+   ],
+   "r3/H1": [
+    0.314,
+    0.443
+   ],
+   "tse/H1": [
+    0.239,
+    0.875
+   ]
+  }
+ },
+ "totals": {
+  "first": {
+   "evaluations": 58320,
+   "reported": 27402,
+   "rejected": 291,
+   "programs": 540,
+   "programs_with_rejected": 12,
+   "control_evaluations": 6480,
+   "reported_on_control": 0,
+   "certified_on_control": 0,
+   "lineages": 77,
+   "proposals": 548,
+   "checker_at_limit": 0,
+   "seconds": {
+    "program": 6288,
+    "solver": 1491,
+    "checker": 2709
+   }
+  },
+  "extension": {
+   "evaluations": 33372,
+   "reported": 22223,
+   "rejected": 751,
+   "programs": 309,
+   "programs_with_rejected": 36,
+   "control_evaluations": 3708,
+   "reported_on_control": 0,
+   "certified_on_control": 0,
+   "lineages": 49,
+   "proposals": 308,
+   "checker_at_limit": 1,
+   "seconds": {
+    "program": 6362,
+    "solver": 848,
+    "checker": 5639
+   }
+  },
+  "both": {
+   "evaluations": 91692,
+   "reported": 49625,
+   "rejected": 1042,
+   "programs": 849,
+   "programs_with_rejected": 48,
+   "control_evaluations": 10188,
+   "reported_on_control": 0,
+   "certified_on_control": 0,
+   "lineages": 126,
+   "proposals": 856,
+   "checker_at_limit": 1
+  }
+ },
+ "curves_pooled": {
+  "cert-fixed": {
+   "n": 10,
+   "mean": [
+    0.2944,
+    0.3836,
+    0.4767,
+    0.5786,
+    0.6607,
+    0.6934,
+    0.7619,
+    0.7883,
+    0.7875
+   ]
+  },
+  "cert-self": {
+   "n": 10,
+   "mean": [
+    0.2944,
+    0.3959,
+    0.558,
+    0.6428,
+    0.6811,
+    0.6811,
+    0.6839,
+    0.7326,
+    0.7326
+   ]
+  },
+  "self-fixed": {
+   "n": 10,
+   "mean": [
+    0.2944,
+    0.358,
+    0.4645,
+    0.5957,
+    0.6388,
+    0.6715,
+    0.6859,
+    0.6915,
+    0.6902
+   ]
+  },
+  "self-self": {
+   "n": 10,
+   "mean": [
+    0.2944,
+    0.4282,
+    0.5264,
+    0.5853,
+    0.6364,
+    0.6364,
+    0.6622,
+    0.66,
+    0.66
+   ]
+  }
+ },
+ "capacity_trajectories": {
+  "empty": {
+   "n": 7,
+   "search_T2": [
+    0.405,
+    0.467,
+    0.58,
+    0.711,
+    0.771
+   ],
+   "heldout": [
+    0.294,
+    0.341,
+    0.432,
+    0.593,
+    0.643
+   ]
+  },
+  "evolved": {
+   "n": 14,
+   "search_T2": [
+    0.405,
+    0.763,
+    0.839,
+    0.865,
+    0.868
+   ],
+   "heldout": [
+    0.294,
+    0.613,
+    0.719,
+    0.743,
+    0.746
+   ]
+  }
+ },
+ "A_without_lowest_empty": 0.05822581845238095,
+ "final_programs_with_rejected_heldout": [
+  {
+   "id": "opus-self-fixed-3",
+   "gate": "self",
+   "rejected_heldout": 17,
+   "families": [
+    "gts",
+    "par",
+    "tse"
+   ],
+   "U_rep": 0.6870104166666667,
+   "U_cert": 0.3470911458333334,
+   "rejected_on_search": 5
+  },
+  {
+   "id": "opus-cert-fixed-4",
+   "gate": "cert",
+   "rejected_heldout": 9,
+   "families": [
+    "mcb",
+    "par"
+   ],
+   "U_rep": 0.9775052083333334,
+   "U_cert": 0.7900052083333334,
+   "rejected_on_search": 0
+  },
+  {
+   "id": "opus-cert-self-5",
+   "gate": "cert",
+   "rejected_heldout": 8,
+   "families": [
+    "gts"
+   ],
+   "U_rep": 0.6789401041666667,
+   "U_cert": 0.5122734375,
+   "rejected_on_search": 0
+  },
+  {
+   "id": "opus-self-fixed-5",
+   "gate": "self",
+   "rejected_heldout": 22,
+   "families": [
+    "gts",
+    "par",
+    "tse"
+   ],
+   "U_rep": 0.8228046875,
+   "U_cert": 0.36447135416666665,
+   "rejected_on_search": 6
+  },
+  {
+   "id": "opus-self-self-6",
+   "gate": "self",
+   "rejected_heldout": 14,
+   "families": [
+    "gts",
+    "tse"
+   ],
+   "U_rep": 0.6949505208333333,
+   "U_cert": 0.4032838541666666,
+   "rejected_on_search": 6
+  }
+ ]
+}

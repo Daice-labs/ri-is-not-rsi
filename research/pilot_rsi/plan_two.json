@@ -1,0 +1,1 @@
+{"cap_usd": 300, "concurrency": 96, "rounds": 3, "lineages": [{"config": "two", "view": "cert", "n": 6}, {"config": "two", "view": "self", "n": 3}]}

@@ -1,0 +1,39 @@
+{
+  "uploads": [
+    {
+      "name": "RI_is_not_RSI_v8(1).zip",
+      "bytes": 12448386,
+      "sha256": "e307efe679d41eeee4adb78bd5d51e020c4f2f0e8328cf753ba0f3d7a905c266",
+      "members": 1589,
+      "crc": "PASS"
+    },
+    {
+      "name": "RI_is_not_RSI_v8_full_archive_part1of4.zip",
+      "bytes": 29362630,
+      "sha256": "ab9bf368a1da8cb3db4e59151fb88813bde09049d2a7a975b0d82d820208f9a5",
+      "members": 3,
+      "crc": "PASS"
+    },
+    {
+      "name": "RI_is_not_RSI_v8_full_archive_part2of4.zip",
+      "bytes": 29360352,
+      "sha256": "f148b77e049a0f8b31a993c3255c6420d7f07cbad210fb172e9bbae83aeb9fc2",
+      "members": 1,
+      "crc": "PASS"
+    },
+    {
+      "name": "RI_is_not_RSI_v8_full_archive_part3of4(1).zip",
+      "bytes": 29360352,
+      "sha256": "7cd922a1605062eba85e63f8d998604a439ab839e41addab2d8a1309d6d2349e",
+      "members": 1,
+      "crc": "PASS"
+    },
+    {
+      "name": "RI_is_not_RSI_v8_full_archive_part4of4(1).zip",
+      "bytes": 12714736,
+      "sha256": "57decda250ef7fcfefd6ea7fffc33bfc4e46913c05555f5539b679e9464ae912",
+      "members": 1,
+      "crc": "PASS"
+    }
+  ]
+}

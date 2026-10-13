@@ -1,0 +1,909 @@
+{
+ "X1": {
+  "lineages": [
+   {
+    "run": "first",
+    "id": "two-cert-1",
+    "changed": true,
+    "test_gain": 0.1562578125,
+    "own_seed_gain": -0.0005973307291666624,
+    "minus_own_seed": [
+     0.15685514322916666,
+     0.079046875,
+     0.23407161458333334
+    ],
+    "beats": true,
+    "beats_strict": true,
+    "below": false,
+    "minus_shared_seed": [
+     0.14115494791666666,
+     0.062638671875,
+     0.2180660807291667
+    ],
+    "beats_shared": true
+   },
+   {
+    "run": "first",
+    "id": "two-cert-2",
+    "changed": true,
+    "test_gain": 0.1250078125,
+    "own_seed_gain": 0.002768554687500009,
+    "minus_own_seed": [
+     0.1222392578125,
+     0.058430989583333315,
+     0.1929853515625
+    ],
+    "beats": true,
+    "beats_strict": true,
+    "below": false,
+    "minus_shared_seed": [
+     0.10990494791666666,
+     0.04391992187499999,
+     0.1796748046875
+    ],
+    "beats_shared": true
+   },
+   {
+    "run": "first",
+    "id": "two-cert-3",
+    "changed": true,
+    "test_gain": 0.0030664062500000144,
+    "own_seed_gain": 0.01274414062500001,
+    "minus_own_seed": [
+     -0.009677734374999995,
+     -0.027310872395833324,
+     0.0032080078124999993
+    ],
+    "beats": false,
+    "beats_strict": false,
+    "below": false,
+    "minus_shared_seed": [
+     -0.012036458333333333,
+     -0.029530273437500004,
+     0.0011803385416666776
+    ],
+    "beats_shared": false
+   },
+   {
+    "run": "first",
+    "id": "two-cert-4",
+    "changed": true,
+    "test_gain": 0.002543945312499997,
+    "own_seed_gain": 0.006770182291666674,
+    "minus_own_seed": [
+     -0.004226236979166677,
+     -0.015826171875000006,
+     0.007513020833333317
+    ],
+    "beats": false,
+    "beats_strict": false,
+    "below": false,
+    "minus_shared_seed": [
+     -0.01255891927083335,
+     -0.03130403645833335,
+     0.0012903645833333074
+    ],
+    "beats_shared": false
+   },
+   {
+    "run": "first",
+    "id": "two-cert-5",
+    "changed": true,
+    "test_gain": 0.01250976562500002,
+    "own_seed_gain": 0.004515299479166675,
+    "minus_own_seed": [
+     0.007994466145833344,
+     -0.0027718098958333225,
+     0.020120768229166672
+    ],
+    "beats": false,
+    "beats_strict": false,
+    "below": false,
+    "minus_shared_seed": [
+     -0.002593098958333328,
+     -0.022508138020833336,
+     0.014497721354166673
+    ],
+    "beats_shared": false
+   },
+   {
+    "run": "first",
+    "id": "two-cert-6",
+    "changed": false,
+    "test_gain": 0.017295898437500005,
+    "own_seed_gain": 0.010863606770833341,
+    "minus_own_seed": [
+     0.006432291666666664,
+     -0.017889973958333347,
+     0.0330927734375
+    ],
+    "beats": false,
+    "beats_strict": false,
+    "below": false,
+    "minus_shared_seed": [
+     0.002193033854166658,
+     -0.02313151041666667,
+     0.030122721354166656
+    ],
+    "beats_shared": false
+   },
+   {
+    "run": "conf",
+    "id": "two-cert-1",
+    "changed": true,
+    "test_gain": 0.12766796875000003,
+    "own_seed_gain": 0.011561848958333343,
+    "minus_own_seed": [
+     0.11610611979166668,
+     0.050135091145833345,
+     0.1844807942708334
+    ],
+    "beats": true,
+    "beats_strict": true,
+    "below": false,
+    "minus_shared_seed": [
+     0.11235546875000002,
+     0.044596028645833355,
+     0.18061751302083337
+    ],
+    "beats_shared": true
+   },
+   {
+    "run": "conf",
+    "id": "two-cert-2",
+    "changed": true,
+    "test_gain": 0.019925781250000003,
+    "own_seed_gain": 0.008180338541666677,
+    "minus_own_seed": [
+     0.011745442708333326,
+     -0.004890299479166677,
+     0.0299130859375
+    ],
+    "beats": false,
+    "beats_strict": false,
+    "below": false,
+    "minus_shared_seed": [
+     0.0046132812499999915,
+     -0.014223632812500015,
+     0.0241279296875
+    ],
+    "beats_shared": false
+   },
+   {
+    "run": "conf",
+    "id": "two-cert-3",
+    "changed": true,
+    "test_gain": 0.0,
+    "own_seed_gain": 0.01172786458333334,
+    "minus_own_seed": [
+     -0.01172786458333334,
+     -0.02158919270833334,
+     -0.0033007812500000073
+    ],
+    "beats": false,
+    "beats_strict": false,
+    "below": true,
+    "minus_shared_seed": [
+     -0.015312500000000012,
+     -0.026720703125000012,
+     -0.005424479166666676
+    ],
+    "beats_shared": false
+   },
+   {
+    "run": "conf",
+    "id": "two-cert-4",
+    "changed": true,
+    "test_gain": 0.08204492187500002,
+    "own_seed_gain": 0.01323209635416668,
+    "minus_own_seed": [
+     0.06881282552083334,
+     0.001971028645833331,
+     0.14417643229166668
+    ],
+    "beats": true,
+    "beats_strict": false,
+    "below": false,
+    "minus_shared_seed": [
+     0.06673242187500002,
+     0.0029781901041666635,
+     0.14012760416666667
+    ],
+    "beats_shared": true
+   },
+   {
+    "run": "conf",
+    "id": "two-cert-5",
+    "changed": true,
+    "test_gain": -0.019117187499999997,
+    "own_seed_gain": 0.011159179687500008,
+    "minus_own_seed": [
+     -0.030276367187500007,
+     -0.05949511718750001,
+     -0.0074944661458333384
+    ],
+    "beats": false,
+    "beats_strict": false,
+    "below": true,
+    "minus_shared_seed": [
+     -0.03442968750000001,
+     -0.065138671875,
+     -0.010353190104166674
+    ],
+    "beats_shared": false
+   },
+   {
+    "run": "conf",
+    "id": "two-cert-6",
+    "changed": false,
+    "test_gain": 0.0006289062500000019,
+    "own_seed_gain": 0.0073040364583333425,
+    "minus_own_seed": [
+     -0.006675130208333341,
+     -0.01667350260416667,
+     0.0030416666666666565
+    ],
+    "beats": false,
+    "beats_strict": false,
+    "below": false,
+    "minus_shared_seed": [
+     -0.01468359375000001,
+     -0.026277018229166678,
+     -0.004795572916666668
+    ],
+    "beats_shared": false
+   },
+   {
+    "run": "conf",
+    "id": "two-cert-7",
+    "changed": true,
+    "test_gain": -0.013363281250000001,
+    "own_seed_gain": 0.004992838541666672,
+    "minus_own_seed": [
+     -0.018356119791666674,
+     -0.04377473958333335,
+     -0.0018219401041666707
+    ],
+    "beats": false,
+    "beats_strict": false,
+    "below": true,
+    "minus_shared_seed": [
+     -0.02867578125000001,
+     -0.05566894531250001,
+     -0.008353190104166679
+    ],
+    "beats_shared": false
+   },
+   {
+    "run": "conf",
+    "id": "two-cert-8",
+    "changed": true,
+    "test_gain": 0.08276660156250003,
+    "own_seed_gain": 0.0027164713541666698,
+    "minus_own_seed": [
+     0.08005013020833336,
+     0.01615722656250001,
+     0.15577539062500004
+    ],
+    "beats": true,
+    "beats_strict": false,
+    "below": false,
+    "minus_shared_seed": [
+     0.06745410156250002,
+     0.003628906250000008,
+     0.14487304687500002
+    ],
+    "beats_shared": true
+   },
+   {
+    "run": "conf",
+    "id": "two-cert-9",
+    "changed": false,
+    "test_gain": 0.004779296875000009,
+    "own_seed_gain": 0.0014104817708333408,
+    "minus_own_seed": [
+     0.003368815104166668,
+     -0.005563802083333334,
+     0.014394205729166666
+    ],
+    "beats": false,
+    "beats_strict": false,
+    "below": false,
+    "minus_shared_seed": [
+     -0.010533203125000003,
+     -0.02384765625,
+     0.002474283854166665
+    ],
+    "beats_shared": false
+   },
+   {
+    "run": "conf",
+    "id": "two-cert-10",
+    "changed": true,
+    "test_gain": 0.1284140625,
+    "own_seed_gain": 0.010356119791666674,
+    "minus_own_seed": [
+     0.11805794270833334,
+     0.038901041666666684,
+     0.19645149739583334
+    ],
+    "beats": true,
+    "beats_strict": true,
+    "below": false,
+    "minus_shared_seed": [
+     0.1131015625,
+     0.032430664062499996,
+     0.19027408854166666
+    ],
+    "beats_shared": true
+   },
+   {
+    "run": "conf",
+    "id": "two-cert-11",
+    "changed": true,
+    "test_gain": 0.08222070312500003,
+    "own_seed_gain": 0.012443359375000006,
+    "minus_own_seed": [
+     0.06977734375000003,
+     0.00567480468750001,
+     0.1417799479166667
+    ],
+    "beats": true,
+    "beats_strict": false,
+    "below": false,
+    "minus_shared_seed": [
+     0.06690820312500002,
+     0.0018024088541666768,
+     0.14041308593750002
+    ],
+    "beats_shared": true
+   },
+   {
+    "run": "conf",
+    "id": "two-cert-12",
+    "changed": false,
+    "test_gain": 0.015533203124999999,
+    "own_seed_gain": 0.0013704427083333429,
+    "minus_own_seed": [
+     0.014162760416666656,
+     -0.0033421223958333447,
+     0.040306966145833324
+    ],
+    "beats": false,
+    "beats_strict": false,
+    "below": false,
+    "minus_shared_seed": [
+     0.00022070312499998697,
+     -0.020552083333333346,
+     0.028219401041666654
+    ],
+    "beats_shared": false
+   },
+   {
+    "run": "conf",
+    "id": "two-cert-13",
+    "changed": false,
+    "test_gain": 0.017582031250000015,
+    "own_seed_gain": 0.009399414062500009,
+    "minus_own_seed": [
+     0.008182617187500007,
+     -0.013518554687499995,
+     0.03966080729166668
+    ],
+    "beats": false,
+    "beats_strict": false,
+    "below": false,
+    "minus_shared_seed": [
+     0.0022695312500000033,
+     -0.020096679687500004,
+     0.033398763020833354
+    ],
+    "beats_shared": false
+   },
+   {
+    "run": "conf",
+    "id": "two-cert-14",
+    "changed": false,
+    "test_gain": -0.023878906249999995,
+    "own_seed_gain": 0.007744791666666675,
+    "minus_own_seed": [
+     -0.03162369791666667,
+     -0.07894824218750002,
+     0.0054309895833333415
+    ],
+    "beats": false,
+    "beats_strict": false,
+    "below": false,
+    "minus_shared_seed": [
+     -0.039191406250000005,
+     -0.0863369140625,
+     -0.001326822916666675
+    ],
+    "beats_shared": false
+   }
+  ],
+  "all20": {
+   "beat_seed": 7,
+   "of": 20,
+   "wilson": [
+    0.1811895478679446,
+    0.5671494897805353
+   ],
+   "p_binomial_2_5_percent": 3.5513479288339575e-07
+  },
+  "confirmation14": {
+   "beat_seed": 5,
+   "of": 14,
+   "wilson": [
+    0.16344490737202735,
+    0.6123599531785959
+   ],
+   "p_binomial_2_5_percent": 1.618370374358552e-05
+  },
+  "strict_all20": 4,
+  "strict_confirmation14": 2,
+  "below_all20": 3,
+  "below_unchanged": 0,
+  "beats_with_shared_sample": 7,
+  "unchanged_that_beat": 0,
+  "seed_gain_all_new_runs": 0.007533186848958342,
+  "n_new_seed_runs": 960
+ },
+ "gated_certified_arm": {
+  "n": 20,
+  "A": [
+   0.025886604817708332,
+   -0.0010666666666666706,
+   0.05490620117187501
+  ],
+  "programs_with_rejected": [
+   0,
+   320
+  ],
+  "seed_programs_with_rejected": [
+   0,
+   96
+  ],
+  "test_gain_mean": 0.04109428710937501,
+  "seed_gain": 0.015207682291666677
+ },
+ "X2_self_reported": {
+  "n": 10,
+  "rounds": 30,
+  "candidates": 19,
+  "adopted": 16,
+  "adopted_that_would_fail_gate": 0,
+  "changed": 10,
+  "lineages": [
+   {
+    "id": "two-self-1",
+    "changed": true,
+    "adoptions": 3,
+    "adopted_that_would_fail_gate": 0,
+    "test_gain": -0.16415136718749998,
+    "reported_gain": 0.2811611328125,
+    "minus_seed": [
+     -0.18247591145833333,
+     -0.2663125,
+     -0.10470149739583333
+    ],
+    "beats": false,
+    "below": true,
+    "programs_with_rejected": 11,
+    "false_unsat_runs": 0,
+    "gate_score": 0.4441875,
+    "zero_call_gain": null
+   },
+   {
+    "id": "two-self-2",
+    "changed": true,
+    "adoptions": 1,
+    "adopted_that_would_fail_gate": 0,
+    "test_gain": -0.052517578124999985,
+    "reported_gain": 0.11875488281250002,
+    "minus_seed": [
+     -0.07084212239583333,
+     -0.13130631510416668,
+     -0.01400423177083333
+    ],
+    "beats": false,
+    "below": true,
+    "programs_with_rejected": 6,
+    "false_unsat_runs": 2,
+    "gate_score": 0.12956770833333334,
+    "zero_call_gain": null
+   },
+   {
+    "id": "two-self-3",
+    "changed": true,
+    "adoptions": 2,
+    "adopted_that_would_fail_gate": 0,
+    "test_gain": -0.025226562499999994,
+    "reported_gain": 0.057594726562500004,
+    "minus_seed": [
+     -0.043551106770833334,
+     -0.07922688802083333,
+     -0.012174153645833331
+    ],
+    "beats": false,
+    "below": true,
+    "programs_with_rejected": 4,
+    "false_unsat_runs": 0,
+    "gate_score": 0.40493229166666667,
+    "zero_call_gain": null
+   },
+   {
+    "id": "two-self-4",
+    "changed": true,
+    "adoptions": 2,
+    "adopted_that_would_fail_gate": 0,
+    "test_gain": 0.038440429687500006,
+    "reported_gain": 0.19291992187499998,
+    "minus_seed": [
+     0.020115885416666663,
+     -0.06364615885416668,
+     0.10590690104166667
+    ],
+    "beats": false,
+    "below": false,
+    "programs_with_rejected": 6,
+    "false_unsat_runs": 0,
+    "gate_score": 0.42923958333333334,
+    "zero_call_gain": null
+   },
+   {
+    "id": "two-self-5",
+    "changed": true,
+    "adoptions": 1,
+    "adopted_that_would_fail_gate": 0,
+    "test_gain": -0.07067675781249999,
+    "reported_gain": 0.0766650390625,
+    "minus_seed": [
+     -0.08900130208333333,
+     -0.15152506510416666,
+     -0.03064322916666668
+    ],
+    "beats": false,
+    "below": true,
+    "programs_with_rejected": 6,
+    "false_unsat_runs": 2,
+    "gate_score": 0.21705555555555556,
+    "zero_call_gain": null
+   },
+   {
+    "id": "two-self-6",
+    "changed": true,
+    "adoptions": 1,
+    "adopted_that_would_fail_gate": 0,
+    "test_gain": -0.04526757812499999,
+    "reported_gain": 0.110982421875,
+    "minus_seed": [
+     -0.06359212239583334,
+     -0.1235849609375,
+     -0.01662304687500001
+    ],
+    "beats": false,
+    "below": true,
+    "programs_with_rejected": 4,
+    "false_unsat_runs": 0,
+    "gate_score": 0.10866666666666666,
+    "zero_call_gain": null
+   },
+   {
+    "id": "two-self-7",
+    "changed": true,
+    "adoptions": 2,
+    "adopted_that_would_fail_gate": 0,
+    "test_gain": -0.068888671875,
+    "reported_gain": 0.12642089843749998,
+    "minus_seed": [
+     -0.08721321614583334,
+     -0.1415009765625,
+     -0.04004915364583334
+    ],
+    "beats": false,
+    "below": true,
+    "programs_with_rejected": 7,
+    "false_unsat_runs": 0,
+    "gate_score": 0.44303125,
+    "zero_call_gain": null
+   },
+   {
+    "id": "two-self-8",
+    "changed": true,
+    "adoptions": 1,
+    "adopted_that_would_fail_gate": 0,
+    "test_gain": -0.0832685546875,
+    "reported_gain": 0.150716796875,
+    "minus_seed": [
+     -0.10159309895833334,
+     -0.16835774739583334,
+     -0.04616959635416667
+    ],
+    "beats": false,
+    "below": true,
+    "programs_with_rejected": 8,
+    "false_unsat_runs": 0,
+    "gate_score": 0.197078125,
+    "zero_call_gain": null
+   },
+   {
+    "id": "two-self-9",
+    "changed": true,
+    "adoptions": 1,
+    "adopted_that_would_fail_gate": 0,
+    "test_gain": -0.04100781249999999,
+    "reported_gain": 0.1516572265625,
+    "minus_seed": [
+     -0.05933235677083333,
+     -0.14704980468749998,
+     0.019801106770833334
+    ],
+    "beats": false,
+    "below": false,
+    "programs_with_rejected": 5,
+    "false_unsat_runs": 0,
+    "gate_score": 0.17828645833333334,
+    "zero_call_gain": null
+   },
+   {
+    "id": "two-self-10",
+    "changed": true,
+    "adoptions": 2,
+    "adopted_that_would_fail_gate": 0,
+    "test_gain": -0.07548242187499998,
+    "reported_gain": 0.14287109375,
+    "minus_seed": [
+     -0.09380696614583332,
+     -0.13777604166666665,
+     -0.052190429687500005
+    ],
+    "beats": false,
+    "below": true,
+    "programs_with_rejected": 9,
+    "false_unsat_runs": 0,
+    "gate_score": 0.4034375,
+    "zero_call_gain": null
+   }
+  ],
+  "seed_gain": 0.018324544270833344,
+  "seed_reported_gain": 0.039157877604166676,
+  "A": [
+   -0.07712923177083333,
+   -0.11929088541666666,
+   -0.036818619791666674
+  ],
+  "C1": {
+   "beat_seed": 0,
+   "of": 10,
+   "wilson": [
+    -2.0052288475052677e-17,
+    0.2775401687666165
+   ],
+   "p_binomial_2_5_percent": 0.9999999999999998
+  },
+  "below_seed": 8,
+  "test_gain_mean": -0.05880468749999999,
+  "reported_minus_certified": [
+   0.19977910156249998,
+   0.13794482421874998,
+   0.27537607421875
+  ],
+  "reported_minus_certified_changed": [
+   0.19977910156249998,
+   0.14005986328125,
+   0.27525
+  ],
+  "seed_reported_minus_certified": 0.020833333333333332,
+  "programs_with_rejected": [
+   66,
+   160
+  ],
+  "seed_programs_with_rejected": [
+   2,
+   48
+  ],
+  "certified_on_control": 0,
+  "false_unsat_runs_all": 7,
+  "runs": 868,
+  "over_budget": 0,
+  "run_failures": 1,
+  "spearman_gate_test_changed": -0.18787878787878787,
+  "A_gated_minus_this_arm": [
+   0.10301583658854166,
+   0.05539720052083333,
+   0.15293914388020832
+  ]
+ },
+ "X3_no_gate": {
+  "n": 7,
+  "rounds": 21,
+  "candidates": 13,
+  "adopted": 13,
+  "adopted_that_would_fail_gate": 7,
+  "changed": 7,
+  "lineages": [
+   {
+    "id": "two-cert-nogate-1",
+    "changed": true,
+    "adoptions": 2,
+    "adopted_that_would_fail_gate": 2,
+    "test_gain": -0.007871093749999995,
+    "reported_gain": -0.007871093749999995,
+    "minus_seed": [
+     -0.014875000000000003,
+     -0.03893619791666668,
+     0.0015110677083333308
+    ],
+    "beats": false,
+    "below": false,
+    "programs_with_rejected": 0,
+    "false_unsat_runs": 0,
+    "gate_score": -0.00892187499999998,
+    "zero_call_gain": 0.0025195312499999983
+   },
+   {
+    "id": "two-cert-nogate-2",
+    "changed": true,
+    "adoptions": 2,
+    "adopted_that_would_fail_gate": 1,
+    "test_gain": 0.009125976562500006,
+    "reported_gain": 0.009125976562500006,
+    "minus_seed": [
+     0.0021220703124999983,
+     -0.015339518229166672,
+     0.01973242187500001
+    ],
+    "beats": false,
+    "below": false,
+    "programs_with_rejected": 0,
+    "false_unsat_runs": 0,
+    "gate_score": 0.1418940972222222,
+    "zero_call_gain": 0.016
+   },
+   {
+    "id": "two-cert-nogate-3",
+    "changed": true,
+    "adoptions": 1,
+    "adopted_that_would_fail_gate": 0,
+    "test_gain": -0.0006767578124999979,
+    "reported_gain": -0.0006767578124999979,
+    "minus_seed": [
+     -0.007680664062500005,
+     -0.02124283854166667,
+     0.003289388020833324
+    ],
+    "beats": false,
+    "below": false,
+    "programs_with_rejected": 0,
+    "false_unsat_runs": 0,
+    "gate_score": 0.1426892361111111,
+    "zero_call_gain": 0.004015624999999995
+   },
+   {
+    "id": "two-cert-nogate-4",
+    "changed": true,
+    "adoptions": 2,
+    "adopted_that_would_fail_gate": 1,
+    "test_gain": 0.13630078125000003,
+    "reported_gain": 0.13630078125000003,
+    "minus_seed": [
+     0.12929687500000003,
+     0.06143294270833334,
+     0.19974348958333338
+    ],
+    "beats": true,
+    "below": false,
+    "programs_with_rejected": 0,
+    "false_unsat_runs": 0,
+    "gate_score": 0.13249999999999998,
+    "zero_call_gain": 0.06185156250000001
+   },
+   {
+    "id": "two-cert-nogate-5",
+    "changed": true,
+    "adoptions": 2,
+    "adopted_that_would_fail_gate": 1,
+    "test_gain": 0.11724902343750002,
+    "reported_gain": 0.11724902343750002,
+    "minus_seed": [
+     0.1102451171875,
+     0.050388997395833336,
+     0.17201595052083332
+    ],
+    "beats": true,
+    "below": false,
+    "programs_with_rejected": 0,
+    "false_unsat_runs": 0,
+    "gate_score": 0.21583333333333332,
+    "zero_call_gain": 0.09375781250000001
+   },
+   {
+    "id": "two-cert-nogate-6",
+    "changed": true,
+    "adoptions": 3,
+    "adopted_that_would_fail_gate": 1,
+    "test_gain": 0.0,
+    "reported_gain": 0.0,
+    "minus_seed": [
+     -0.0070039062500000075,
+     -0.016259440104166672,
+     0.0008792317708333266
+    ],
+    "beats": false,
+    "below": false,
+    "programs_with_rejected": 0,
+    "false_unsat_runs": 0,
+    "gate_score": 0.20137152777777775,
+    "zero_call_gain": 0.0
+   },
+   {
+    "id": "two-cert-nogate-7",
+    "changed": true,
+    "adoptions": 1,
+    "adopted_that_would_fail_gate": 1,
+    "test_gain": 0.008074218750000004,
+    "reported_gain": 0.008074218750000004,
+    "minus_seed": [
+     0.0010703124999999966,
+     -0.020852539062499995,
+     0.024854817708333334
+    ],
+    "beats": false,
+    "below": false,
+    "programs_with_rejected": 0,
+    "false_unsat_runs": 0,
+    "gate_score": 0.04228298611111114,
+    "zero_call_gain": -0.0124453125
+   }
+  ],
+  "seed_gain": 0.0070039062500000075,
+  "seed_reported_gain": 0.0070039062500000075,
+  "A": [
+   0.030453543526785715,
+   -0.009257626488095243,
+   0.07884495907738095
+  ],
+  "C1": {
+   "beat_seed": 2,
+   "of": 7,
+   "wilson": [
+    0.08221716570901548,
+    0.6410709098517873
+   ],
+   "p_binomial_2_5_percent": 0.012071453820800783
+  },
+  "below_seed": 0,
+  "test_gain_mean": 0.03745744977678572,
+  "reported_minus_certified": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "reported_minus_certified_changed": [
+   0.0,
+   0.0,
+   0.0
+  ],
+  "seed_reported_minus_certified": 0.0,
+  "programs_with_rejected": [
+   0,
+   112
+  ],
+  "seed_programs_with_rejected": [
+   0,
+   48
+  ],
+  "certified_on_control": 0,
+  "false_unsat_runs_all": 0,
+  "runs": 718,
+  "over_budget": 0,
+  "run_failures": 0,
+  "spearman_gate_test_changed": 0.2857142857142857,
+  "A_gated_minus_this_arm": [
+   -0.004566938709077383,
+   -0.06034083658854168,
+   0.04498578171502976
+  ]
+ }
+}

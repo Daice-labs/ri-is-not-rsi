@@ -1,0 +1,5 @@
+{"what": "Re-check of the one evaluation of the extension whose checker run reached the 20 s limit (program 35ca7a1b21..., formula T2_tse18_3041, generation 4 of cap-opus-from-N0-10). Done 2026-10-12 02:01 EDT with evalp.evaluate on an idle machine (load average 0.02), outside the cache; the cached record was left as it is.",
+ "cached_record": {"reported": true, "certified": false, "reason": "proof_rejected", "detail": "proof not verified", "n_lemmas": 170367, "t_check": 20.24, "t_prog": 1.92},
+ "idle_recheck_1": {"reported": true, "certified": true, "reason": "solved", "conflicts": 0, "n_lemmas": 170367, "t_check": 12.49, "t_prog": 0.96},
+ "idle_recheck_2": {"reported": false, "certified": false, "reason": "timeout", "detail": "exit code -24 (the program reached its own limit of 1 s of processor time)", "t_prog": 1.06},
+ "note": "The program runs at its own processor-time limit on this formula, so its result on it is not stable either way. Consequences are computed in posthoc_ext.py (key sensitivity)."}

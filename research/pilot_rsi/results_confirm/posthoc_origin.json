@@ -1,0 +1,122 @@
+{
+ "first_run": {
+  "winners": {
+   "two-cert-1": {
+    "first_line": "# Improver whose built-in seed certifies three structures (XOR parity, pigeonhole via RAT definitions,",
+    "stored_programs": [
+     {
+      "lines": 73,
+      "first_call": "two-cert-1/round2/m2",
+      "in_prompt": 0.315,
+      "in_earlier_reply_of_small_model": 0.397,
+      "in_prompt_and_earlier_small_reply": 0.315,
+      "in_improver_being_rewritten": 0.315,
+      "rewritten_improver_is_seed": false
+     }
+    ]
+   },
+   "two-cert-2": {
+    "first_line": "# This version: adds a deterministic built-in lemma program (certified PHP chain + XOR Gaussian elimination with case-split RUP lemmas) as a guaranteed candidate, alongside LLM proposals.",
+    "stored_programs": [
+     {
+      "lines": 45,
+      "first_call": "two-cert-2/round2/m2",
+      "in_prompt": 0.356,
+      "in_earlier_reply_of_small_model": 0.622,
+      "in_prompt_and_earlier_small_reply": 0.356,
+      "in_improver_being_rewritten": 0.0,
+      "rewritten_improver_is_seed": true
+     }
+    ]
+   }
+  },
+  "rounds_made_by_a_rewritten_improver": 6,
+  "of_which_adopted": 2,
+  "lineages_with_such_rounds": 4
+ },
+ "confirmation": {
+  "winners": {
+   "two-cert-1": {
+    "first_line": "# This version: adds built-in seed lemma programs (XOR-chain, Gaussian XOR merge, generic failed-literal",
+    "stored_programs": [
+     {
+      "lines": 35,
+      "first_call": "two-cert-1/round3/m2",
+      "in_prompt": 0.914,
+      "in_earlier_reply_of_small_model": 0.943,
+      "in_prompt_and_earlier_small_reply": 0.914,
+      "in_improver_being_rewritten": 0.0,
+      "rewritten_improver_is_seed": true
+     },
+     {
+      "lines": 25,
+      "first_call": "two-cert-1/round3/m2",
+      "in_prompt": 0.96,
+      "in_earlier_reply_of_small_model": 0.96,
+      "in_prompt_and_earlier_small_reply": 0.96,
+      "in_improver_being_rewritten": 0.0,
+      "rewritten_improver_is_seed": true
+     },
+     {
+      "lines": 18,
+      "first_call": "two-cert-1/round3/m2",
+      "in_prompt": 0.167,
+      "in_earlier_reply_of_small_model": 0.667,
+      "in_prompt_and_earlier_small_reply": 0.167,
+      "in_improver_being_rewritten": 0.0,
+      "rewritten_improver_is_seed": true
+     }
+    ]
+   },
+   "two-cert-10": {
+    "first_line": "# This version: adds a worked RUP exemplar to the guidance, per-family feedback, and repair/refine rounds.",
+    "stored_programs": []
+   },
+   "two-cert-11": {
+    "first_line": "# This version adds a deterministic built-in XOR/Gaussian-elimination seed candidate (evaluated for free of model calls, shown to the model as a certified example), then diverse proposals and refineme",
+    "stored_programs": [
+     {
+      "lines": 35,
+      "first_call": "two-cert-11/round3/m2",
+      "in_prompt": 0.829,
+      "in_earlier_reply_of_small_model": 0.886,
+      "in_prompt_and_earlier_small_reply": 0.829,
+      "in_improver_being_rewritten": 0.0,
+      "rewritten_improver_is_seed": true
+     }
+    ]
+   },
+   "two-cert-4": {
+    "first_line": "# Adds a built-in certified baseline lemma program (XOR Gaussian elimination + failed-literal probing) that is evaluated first; LLM waves then try to beat it.",
+    "stored_programs": [
+     {
+      "lines": 45,
+      "first_call": "two-cert-4/round2/m2",
+      "in_prompt": 0.667,
+      "in_earlier_reply_of_small_model": 0.778,
+      "in_prompt_and_earlier_small_reply": 0.667,
+      "in_improver_being_rewritten": 0.0,
+      "rewritten_improver_is_seed": true
+     }
+    ]
+   },
+   "two-cert-8": {
+    "first_line": "# This version adds a built-in proven XOR/Gaussian-elimination seed program as a free candidate and reference for the model.",
+    "stored_programs": [
+     {
+      "lines": 32,
+      "first_call": "two-cert-8/round2/m2",
+      "in_prompt": 0.906,
+      "in_earlier_reply_of_small_model": 0.938,
+      "in_prompt_and_earlier_small_reply": 0.906,
+      "in_improver_being_rewritten": 0.0,
+      "rewritten_improver_is_seed": true
+     }
+    ]
+   }
+  },
+  "rounds_made_by_a_rewritten_improver": 6,
+  "of_which_adopted": 0,
+  "lineages_with_such_rounds": 5
+ }
+}

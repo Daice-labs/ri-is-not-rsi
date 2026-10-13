@@ -1,0 +1,1 @@
+{"usd": 39.925056600000026, "calls": 908, "by_model": {"claude-haiku-5-5": {"usd": 1.6954416000000008, "calls": 720, "input_tokens": 3336431, "output_tokens": 2723597, "thinking_tokens": 2017225}, "claude-opus-5": {"usd": 38.22961500000001, "calls": 188, "input_tokens": 1227433, "output_tokens": 1283698, "thinking_tokens": 709786}}}

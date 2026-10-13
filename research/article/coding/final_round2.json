@@ -1,0 +1,1169 @@
+{
+ "records": [
+  {
+   "id": "2310.02304",
+   "name": "STOP",
+   "year": 2023,
+   "gate": "Program",
+   "formal": "No",
+   "stat_gate": "No",
+   "meta_change": "Yes",
+   "n_iter": "4",
+   "n_acc": "Not reported",
+   "traj": "Yes",
+   "rate": "Plateau",
+   "cap_cmp": "Yes",
+   "cap": {
+    "same_start": "Yes",
+    "budget": "Unclear",
+    "fresh": "Yes",
+    "runs": "5",
+    "uncert": "Yes",
+    "result": "Mixed"
+   },
+   "fail": "Yes",
+   "rollback": "No",
+   "code": "Yes",
+   "runs_rel": "No",
+   "tamper_check": "Systematic"
+  },
+  {
+   "id": "2410.04444",
+   "name": "G\u00f6del Agent",
+   "year": 2024,
+   "gate": "Program",
+   "formal": "No",
+   "stat_gate": "No",
+   "meta_change": "Yes",
+   "n_iter": "30",
+   "n_acc": "Not reported",
+   "traj": "Yes",
+   "rate": "Plateau",
+   "cap_cmp": "No",
+   "cap": {
+    "same_start": "n/a",
+    "budget": "n/a",
+    "fresh": "n/a",
+    "runs": "n/a",
+    "uncert": "n/a",
+    "result": "n/a"
+   },
+   "fail": "Yes",
+   "rollback": "Yes",
+   "code": "Yes",
+   "runs_rel": "No",
+   "tamper_check": "None"
+  },
+  {
+   "id": "2504.15228",
+   "name": "SICA",
+   "year": 2025,
+   "gate": "Program",
+   "formal": "No",
+   "stat_gate": "No",
+   "meta_change": "Yes",
+   "n_iter": "15",
+   "n_acc": "Not reported",
+   "traj": "Yes",
+   "rate": "Plateau",
+   "cap_cmp": "No",
+   "cap": {
+    "same_start": "n/a",
+    "budget": "n/a",
+    "fresh": "n/a",
+    "runs": "n/a",
+    "uncert": "n/a",
+    "result": "n/a"
+   },
+   "fail": "Yes",
+   "rollback": "Yes",
+   "code": "Yes",
+   "runs_rel": "No",
+   "tamper_check": "None"
+  },
+  {
+   "id": "2505.22954",
+   "name": "DGM",
+   "year": 2025,
+   "gate": "Program",
+   "formal": "No",
+   "stat_gate": "No",
+   "meta_change": "Yes",
+   "n_iter": "80",
+   "n_acc": "51.3% of generated agents retained",
+   "traj": "Yes",
+   "rate": "Neither",
+   "cap_cmp": "Yes",
+   "cap": {
+    "same_start": "Yes",
+    "budget": "Unclear",
+    "fresh": "No",
+    "runs": "1",
+    "uncert": "No",
+    "result": "Better-untested"
+   },
+   "fail": "Yes",
+   "rollback": "Yes",
+   "code": "Yes",
+   "runs_rel": "Yes",
+   "tamper_check": "Systematic"
+  },
+  {
+   "id": "2510.21614",
+   "name": "HGM",
+   "year": 2025,
+   "gate": "Program",
+   "formal": "No",
+   "stat_gate": "Yes",
+   "meta_change": "Yes",
+   "n_iter": "Not reported",
+   "n_acc": "Not reported",
+   "traj": "Yes",
+   "rate": "Neither",
+   "cap_cmp": "No",
+   "cap": {
+    "same_start": "n/a",
+    "budget": "n/a",
+    "fresh": "n/a",
+    "runs": "n/a",
+    "uncert": "n/a",
+    "result": "n/a"
+   },
+   "fail": "No",
+   "rollback": "No",
+   "code": "Yes",
+   "runs_rel": "No",
+   "tamper_check": "None"
+  },
+  {
+   "id": "2511.13646",
+   "name": "Live-SWE-agent",
+   "year": 2025,
+   "gate": "No gate",
+   "formal": "No",
+   "stat_gate": "No",
+   "meta_change": "No",
+   "n_iter": "Not reported",
+   "n_acc": "Not reported",
+   "traj": "No",
+   "rate": "Neither",
+   "cap_cmp": "Yes",
+   "cap": {
+    "same_start": "Yes",
+    "budget": "Unclear",
+    "fresh": "Yes",
+    "runs": "1",
+    "uncert": "No",
+    "result": "Mixed"
+   },
+   "fail": "Yes",
+   "rollback": "No",
+   "code": "Yes",
+   "runs_rel": "No",
+   "tamper_check": "None"
+  },
+  {
+   "id": "2606.26294",
+   "name": "RQGM",
+   "year": 2026,
+   "gate": "Mixed: Program+LLM-judge",
+   "formal": "No",
+   "stat_gate": "Yes",
+   "meta_change": "Yes",
+   "n_iter": "Not reported",
+   "n_acc": "Not reported",
+   "traj": "Yes",
+   "rate": "Neither",
+   "cap_cmp": "No",
+   "cap": {
+    "same_start": "n/a",
+    "budget": "n/a",
+    "fresh": "n/a",
+    "runs": "n/a",
+    "uncert": "n/a",
+    "result": "n/a"
+   },
+   "fail": "Yes",
+   "rollback": "Yes",
+   "code": "No",
+   "runs_rel": "No",
+   "tamper_check": "Incidental"
+  },
+  {
+   "id": "2606.09498",
+   "name": "Self-Harness",
+   "year": 2026,
+   "gate": "Program",
+   "formal": "No",
+   "stat_gate": "No",
+   "meta_change": "No",
+   "n_iter": "Not reported",
+   "n_acc": "Not reported",
+   "traj": "Yes",
+   "rate": "Neither",
+   "cap_cmp": "No",
+   "cap": {
+    "same_start": "n/a",
+    "budget": "n/a",
+    "fresh": "n/a",
+    "runs": "n/a",
+    "uncert": "n/a",
+    "result": "n/a"
+   },
+   "fail": "Yes",
+   "rollback": "Yes",
+   "code": "No",
+   "runs_rel": "No",
+   "tamper_check": "None"
+  },
+  {
+   "id": "2608.07645",
+   "name": "MGM",
+   "year": 2026,
+   "gate": "Program",
+   "formal": "No",
+   "stat_gate": "Yes",
+   "meta_change": "No",
+   "n_iter": "Not reported",
+   "n_acc": "Not reported",
+   "traj": "No",
+   "rate": "Neither",
+   "cap_cmp": "No",
+   "cap": {
+    "same_start": "n/a",
+    "budget": "n/a",
+    "fresh": "n/a",
+    "runs": "n/a",
+    "uncert": "n/a",
+    "result": "n/a"
+   },
+   "fail": "No",
+   "rollback": "No",
+   "code": "Yes",
+   "runs_rel": "No",
+   "tamper_check": "None"
+  },
+  {
+   "id": "2609.14857",
+   "name": "ModularRSI",
+   "year": 2026,
+   "gate": "Mixed: Program+LLM-judge",
+   "formal": "No",
+   "stat_gate": "No",
+   "meta_change": "No",
+   "n_iter": "3",
+   "n_acc": "Not reported",
+   "traj": "No",
+   "rate": "Neither",
+   "cap_cmp": "No",
+   "cap": {
+    "same_start": "n/a",
+    "budget": "n/a",
+    "fresh": "n/a",
+    "runs": "n/a",
+    "uncert": "n/a",
+    "result": "n/a"
+   },
+   "fail": "Yes",
+   "rollback": "Yes",
+   "code": "Yes",
+   "runs_rel": "No",
+   "tamper_check": "None"
+  },
+  {
+   "id": "2609.19526",
+   "name": "SIFT",
+   "year": 2026,
+   "gate": "Mixed: Program+LLM-judge",
+   "formal": "No",
+   "stat_gate": "No",
+   "meta_change": "Yes",
+   "n_iter": "30",
+   "n_acc": "Not reported",
+   "traj": "Yes",
+   "rate": "Neither",
+   "cap_cmp": "No",
+   "cap": {
+    "same_start": "n/a",
+    "budget": "n/a",
+    "fresh": "n/a",
+    "runs": "n/a",
+    "uncert": "n/a",
+    "result": "n/a"
+   },
+   "fail": "Yes",
+   "rollback": "Yes",
+   "code": "No",
+   "runs_rel": "No",
+   "tamper_check": "Systematic"
+  },
+  {
+   "id": "2609.26457",
+   "name": "AIDE^2",
+   "year": 2026,
+   "gate": "Program",
+   "formal": "No",
+   "stat_gate": "No",
+   "meta_change": "Yes",
+   "n_iter": "99",
+   "n_acc": "7",
+   "traj": "Yes",
+   "rate": "Neither",
+   "cap_cmp": "Yes",
+   "cap": {
+    "same_start": "Yes",
+    "budget": "Yes",
+    "fresh": "No",
+    "runs": "3",
+    "uncert": "Yes",
+    "result": "No difference"
+   },
+   "fail": "Yes",
+   "rollback": "Yes",
+   "code": "No",
+   "runs_rel": "No",
+   "tamper_check": "Systematic"
+  },
+  {
+   "id": "2602.04837",
+   "name": "GEA",
+   "year": 2026,
+   "gate": "Program",
+   "formal": "No",
+   "stat_gate": "No",
+   "meta_change": "No",
+   "n_iter": "30",
+   "n_acc": "Not reported",
+   "traj": "Yes",
+   "rate": "Neither",
+   "cap_cmp": "No",
+   "cap": {
+    "same_start": "n/a",
+    "budget": "n/a",
+    "fresh": "n/a",
+    "runs": "n/a",
+    "uncert": "n/a",
+    "result": "n/a"
+   },
+   "fail": "No",
+   "rollback": "Yes",
+   "code": "No",
+   "runs_rel": "No",
+   "tamper_check": "None"
+  },
+  {
+   "id": "2603.19461",
+   "name": "Hyperagents",
+   "year": 2026,
+   "gate": "Program",
+   "formal": "No",
+   "stat_gate": "No",
+   "meta_change": "Yes",
+   "n_iter": "100",
+   "n_acc": "Not reported",
+   "traj": "Yes",
+   "rate": "Acceleration",
+   "cap_cmp": "Yes",
+   "cap": {
+    "same_start": "Yes",
+    "budget": "Yes",
+    "fresh": "Yes",
+    "runs": "5",
+    "uncert": "Yes",
+    "result": "Better-significant"
+   },
+   "fail": "Yes",
+   "rollback": "Yes",
+   "code": "Yes",
+   "runs_rel": "Yes",
+   "tamper_check": "None"
+  },
+  {
+   "id": "2603.23129",
+   "name": "Polaris",
+   "year": 2026,
+   "gate": "Program",
+   "formal": "No",
+   "stat_gate": "No",
+   "meta_change": "No",
+   "n_iter": "Not reported",
+   "n_acc": "Not reported",
+   "traj": "Yes",
+   "rate": "Plateau",
+   "cap_cmp": "No",
+   "cap": {
+    "same_start": "n/a",
+    "budget": "n/a",
+    "fresh": "n/a",
+    "runs": "n/a",
+    "uncert": "n/a",
+    "result": "n/a"
+   },
+   "fail": "Yes",
+   "rollback": "No",
+   "code": "No",
+   "runs_rel": "No",
+   "tamper_check": "None"
+  },
+  {
+   "id": "2604.23472",
+   "name": "Escher-Loop",
+   "year": 2026,
+   "gate": "Program",
+   "formal": "No",
+   "stat_gate": "No",
+   "meta_change": "Yes",
+   "n_iter": "Not reported",
+   "n_acc": "Not reported",
+   "traj": "Yes",
+   "rate": "Neither",
+   "cap_cmp": "Yes",
+   "cap": {
+    "same_start": "Unclear",
+    "budget": "Yes",
+    "fresh": "No",
+    "runs": "3",
+    "uncert": "Yes",
+    "result": "Mixed"
+   },
+   "fail": "Yes",
+   "rollback": "No",
+   "code": "Yes",
+   "runs_rel": "No",
+   "tamper_check": "None"
+  },
+  {
+   "id": "2606.04465",
+   "name": "SePO",
+   "year": 2026,
+   "gate": "Program",
+   "formal": "No",
+   "stat_gate": "No",
+   "meta_change": "Yes",
+   "n_iter": "5",
+   "n_acc": "Not reported",
+   "traj": "No",
+   "rate": "Plateau",
+   "cap_cmp": "Yes",
+   "cap": {
+    "same_start": "Yes",
+    "budget": "Unclear",
+    "fresh": "Yes",
+    "runs": "5",
+    "uncert": "No",
+    "result": "Better-untested"
+   },
+   "fail": "No",
+   "rollback": "Yes",
+   "code": "Yes",
+   "runs_rel": "No",
+   "tamper_check": "None"
+  },
+  {
+   "id": "2607.00871",
+   "name": "SEA",
+   "year": 2026,
+   "gate": "Mixed: Program+LLM-judge",
+   "formal": "No",
+   "stat_gate": "Yes",
+   "meta_change": "No",
+   "n_iter": "Not reported",
+   "n_acc": "0 (harness-edit gate)",
+   "traj": "No",
+   "rate": "Neither",
+   "cap_cmp": "No",
+   "cap": {
+    "same_start": "n/a",
+    "budget": "n/a",
+    "fresh": "n/a",
+    "runs": "n/a",
+    "uncert": "n/a",
+    "result": "n/a"
+   },
+   "fail": "Yes",
+   "rollback": "Yes",
+   "code": "No",
+   "runs_rel": "No",
+   "tamper_check": "Systematic"
+  },
+  {
+   "id": "2607.17352",
+   "name": "SM-Lean",
+   "year": 2026,
+   "gate": "Proof-checker",
+   "formal": "Yes",
+   "stat_gate": "No",
+   "meta_change": "No",
+   "n_iter": "15",
+   "n_acc": "Not reported",
+   "traj": "Yes",
+   "rate": "Neither",
+   "cap_cmp": "No",
+   "cap": {
+    "same_start": "n/a",
+    "budget": "n/a",
+    "fresh": "n/a",
+    "runs": "n/a",
+    "uncert": "n/a",
+    "result": "n/a"
+   },
+   "fail": "Yes",
+   "rollback": "Yes",
+   "code": "No",
+   "runs_rel": "No",
+   "tamper_check": "Systematic"
+  },
+  {
+   "id": "2608.08311",
+   "name": "Ouroboros",
+   "year": 2026,
+   "gate": "Mixed: Program+LLM-judge",
+   "formal": "No",
+   "stat_gate": "No",
+   "meta_change": "Yes",
+   "n_iter": "1,522 reviewed self-edit attempts",
+   "n_acc": "1,085 commits",
+   "traj": "No",
+   "rate": "Neither",
+   "cap_cmp": "No",
+   "cap": {
+    "same_start": "n/a",
+    "budget": "n/a",
+    "fresh": "n/a",
+    "runs": "n/a",
+    "uncert": "n/a",
+    "result": "n/a"
+   },
+   "fail": "Yes",
+   "rollback": "Yes",
+   "code": "Yes",
+   "runs_rel": "Yes",
+   "tamper_check": "Systematic"
+  },
+  {
+   "id": "2609.06396",
+   "name": "MetaRSI",
+   "year": 2026,
+   "gate": "Mixed: Program+LLM-judge",
+   "formal": "No",
+   "stat_gate": "No",
+   "meta_change": "No",
+   "n_iter": "5 terms",
+   "n_acc": "Not reported",
+   "traj": "Yes",
+   "rate": "Plateau",
+   "cap_cmp": "Yes",
+   "cap": {
+    "same_start": "Yes",
+    "budget": "Yes",
+    "fresh": "Yes",
+    "runs": "5",
+    "uncert": "No",
+    "result": "Better-untested"
+   },
+   "fail": "Yes",
+   "rollback": "Yes",
+   "code": "Yes",
+   "runs_rel": "No",
+   "tamper_check": "Systematic"
+  },
+  {
+   "id": "2609.24130",
+   "name": "Self-Healing Harness",
+   "year": 2026,
+   "gate": "Mixed: Program+LLM-judge",
+   "formal": "No",
+   "stat_gate": "No",
+   "meta_change": "No",
+   "n_iter": "Not reported",
+   "n_acc": "1,244 of 2,306",
+   "traj": "Yes",
+   "rate": "Plateau",
+   "cap_cmp": "No",
+   "cap": {
+    "same_start": "n/a",
+    "budget": "n/a",
+    "fresh": "n/a",
+    "runs": "n/a",
+    "uncert": "n/a",
+    "result": "n/a"
+   },
+   "fail": "Yes",
+   "rollback": "Yes",
+   "code": "No",
+   "runs_rel": "No",
+   "tamper_check": "None"
+  },
+  {
+   "id": "2609.35328",
+   "name": "HADA",
+   "year": 2026,
+   "gate": "Program",
+   "formal": "No",
+   "stat_gate": "No",
+   "meta_change": "Yes",
+   "n_iter": "100",
+   "n_acc": "Not reported",
+   "traj": "Yes",
+   "rate": "Neither",
+   "cap_cmp": "No",
+   "cap": {
+    "same_start": "n/a",
+    "budget": "n/a",
+    "fresh": "n/a",
+    "runs": "n/a",
+    "uncert": "n/a",
+    "result": "n/a"
+   },
+   "fail": "Yes",
+   "rollback": "No",
+   "code": "Yes",
+   "runs_rel": "Yes",
+   "tamper_check": "None"
+  },
+  {
+   "id": "2609.37968",
+   "name": "SelfSearch",
+   "year": 2026,
+   "gate": "No gate",
+   "formal": "No",
+   "stat_gate": "No",
+   "meta_change": "Yes",
+   "n_iter": "10",
+   "n_acc": "all retained (no gate)",
+   "traj": "No",
+   "rate": "Neither",
+   "cap_cmp": "Yes",
+   "cap": {
+    "same_start": "Yes",
+    "budget": "Yes",
+    "fresh": "Yes",
+    "runs": "1",
+    "uncert": "No",
+    "result": "Better-untested"
+   },
+   "fail": "Yes",
+   "rollback": "No",
+   "code": "No",
+   "runs_rel": "No",
+   "tamper_check": "None"
+  },
+  {
+   "id": "2609.38372",
+   "name": "SEH",
+   "year": 2026,
+   "gate": "No gate",
+   "formal": "No",
+   "stat_gate": "No",
+   "meta_change": "Yes",
+   "n_iter": "7",
+   "n_acc": "Not reported",
+   "traj": "Yes",
+   "rate": "Neither",
+   "cap_cmp": "No",
+   "cap": {
+    "same_start": "n/a",
+    "budget": "n/a",
+    "fresh": "n/a",
+    "runs": "n/a",
+    "uncert": "n/a",
+    "result": "n/a"
+   },
+   "fail": "Yes",
+   "rollback": "Yes",
+   "code": "No",
+   "runs_rel": "No",
+   "tamper_check": "Systematic"
+  },
+  {
+   "id": "2610.08995",
+   "name": "PhysEvo",
+   "year": 2026,
+   "gate": "Mixed: Program+LLM-judge",
+   "formal": "No",
+   "stat_gate": "No",
+   "meta_change": "Yes",
+   "n_iter": "Not reported",
+   "n_acc": "Not reported",
+   "traj": "No",
+   "rate": "Neither",
+   "cap_cmp": "No",
+   "cap": {
+    "same_start": "n/a",
+    "budget": "n/a",
+    "fresh": "n/a",
+    "runs": "n/a",
+    "uncert": "n/a",
+    "result": "n/a"
+   },
+   "fail": "No",
+   "rollback": "Yes",
+   "code": "No",
+   "runs_rel": "No",
+   "tamper_check": "None"
+  },
+  {
+   "id": "2607.03935",
+   "name": "HASE",
+   "year": 2026,
+   "gate": "Program",
+   "formal": "No",
+   "stat_gate": "No",
+   "meta_change": "Yes",
+   "n_iter": "Not reported",
+   "n_acc": "Not reported",
+   "traj": "Yes",
+   "rate": "Neither",
+   "cap_cmp": "Yes",
+   "cap": {
+    "same_start": "Unclear",
+    "budget": "Unclear",
+    "fresh": "No",
+    "runs": "Not reported",
+    "uncert": "No",
+    "result": "Better-untested"
+   },
+   "fail": "No",
+   "rollback": "Yes",
+   "code": "No",
+   "runs_rel": "No",
+   "tamper_check": "Systematic"
+  },
+  {
+   "id": "2607.05297",
+   "name": "MetaSkill-Evolve",
+   "year": 2026,
+   "gate": "Program",
+   "formal": "No",
+   "stat_gate": "No",
+   "meta_change": "No",
+   "n_iter": "5",
+   "n_acc": "Not reported",
+   "traj": "No",
+   "rate": "Neither",
+   "cap_cmp": "Yes",
+   "cap": {
+    "same_start": "Unclear",
+    "budget": "Unclear",
+    "fresh": "Yes",
+    "runs": "Not reported",
+    "uncert": "No",
+    "result": "Better-untested"
+   },
+   "fail": "Yes",
+   "rollback": "No",
+   "code": "No",
+   "runs_rel": "No",
+   "tamper_check": "None"
+  }
+ ],
+ "agreement": {
+  "all": [
+   339,
+   392
+  ],
+  "by_cell": {
+   "gate_evidence": [
+    24,
+    28
+   ],
+   "formal_component": [
+    28,
+    28
+   ],
+   "statistical_gate": [
+    27,
+    28
+   ],
+   "meta_change_described": [
+    24,
+    28
+   ],
+   "n_iterations": [
+    19,
+    28
+   ],
+   "n_accepted": [
+    24,
+    28
+   ],
+   "trajectory_reported": [
+    26,
+    28
+   ],
+   "rate_statement": [
+    24,
+    28
+   ],
+   "capacity_comparison": [
+    27,
+    28
+   ],
+   "failures_reported": [
+    18,
+    28
+   ],
+   "rollback": [
+    20,
+    28
+   ],
+   "code_released": [
+    26,
+    28
+   ],
+   "runs_released": [
+    27,
+    28
+   ],
+   "tamper_check": [
+    25,
+    28
+   ]
+  }
+ },
+ "overrides": [
+  {
+   "id": "2310.02304",
+   "name": "STOP",
+   "cell": "rate",
+   "value": "Plateau",
+   "reason": "\"the creativity and scale of improvements appear to decline over iterations\" (p31)"
+  },
+  {
+   "id": "2310.02304",
+   "name": "STOP",
+   "cell": "cap.result",
+   "value": "Mixed",
+   "reason": "better with GPT-4; \"with GPT-3.5 (middle) and Mixtral (right), performance degrades\" (p5)"
+  },
+  {
+   "id": "2410.04444",
+   "name": "G\u00f6del Agent",
+   "cell": "meta_change",
+   "value": "Yes",
+   "reason": "\"It adds parallel optimization capabilities, improves log outputs, and removes redundant code\" (p8)"
+  },
+  {
+   "id": "2410.04444",
+   "name": "G\u00f6del Agent",
+   "cell": "rate",
+   "value": "Plateau",
+   "reason": "\"reaches its performance limit\" (p8)"
+  },
+  {
+   "id": "2504.15228",
+   "name": "SICA",
+   "cell": "n_iter",
+   "value": "15",
+   "reason": "\"The API cost of the 15 iteration run\" (p6)"
+  },
+  {
+   "id": "2505.22954",
+   "name": "DGM",
+   "cell": "n_acc",
+   "value": "51.3% of generated agents retained",
+   "reason": "Table 2, share of generated agents with basic code-editing functionality (p26)"
+  },
+  {
+   "id": "2505.22954",
+   "name": "DGM",
+   "cell": "cap.budget",
+   "value": "Unclear",
+   "reason": "all arms plotted to 80 iterations; no statement of equal budget"
+  },
+  {
+   "id": "2505.22954",
+   "name": "DGM",
+   "cell": "cap.runs",
+   "value": "1",
+   "reason": "ablation arms run once on SWE-bench"
+  },
+  {
+   "id": "2511.13646",
+   "name": "Live-SWE-agent",
+   "cell": "fail",
+   "value": "Yes",
+   "reason": "\"even decreases performance\" for weaker LLMs (p10)"
+  },
+  {
+   "id": "2511.13646",
+   "name": "Live-SWE-agent",
+   "cell": "cap.fresh",
+   "value": "Yes",
+   "reason": "tools are created per task at run time; no prior search"
+  },
+  {
+   "id": "2511.13646",
+   "name": "Live-SWE-agent",
+   "cell": "cap.runs",
+   "value": "1",
+   "reason": "single run per arm"
+  },
+  {
+   "id": "2511.13646",
+   "name": "Live-SWE-agent",
+   "cell": "cap.result",
+   "value": "Mixed",
+   "reason": "lower with weaker LLMs (p10)"
+  },
+  {
+   "id": "2606.26294",
+   "name": "RQGM",
+   "cell": "tamper_check",
+   "value": "Incidental",
+   "reason": "exploitation shown in an ablation with a frozen critic; no detection procedure in the loop"
+  },
+  {
+   "id": "2609.14857",
+   "name": "ModularRSI",
+   "cell": "fail",
+   "value": "Yes",
+   "reason": "\"both joint and non-modular evolution reduce accuracy below the baseline\" (p9)"
+  },
+  {
+   "id": "2609.19526",
+   "name": "SIFT",
+   "cell": "fail",
+   "value": "Yes",
+   "reason": "no-judge search ends at 29.2%, equal to the starting agent (p8)"
+  },
+  {
+   "id": "2602.04837",
+   "name": "GEA",
+   "cell": "rollback",
+   "value": "Yes",
+   "reason": "sanity check discards agents that cannot compile or solve 0 of 10 tasks (p7)"
+  },
+  {
+   "id": "2603.23129",
+   "name": "Polaris",
+   "cell": "n_iter",
+   "value": "Not reported",
+   "reason": "headline runs use a 10-hour window; 30 steps for one model only"
+  },
+  {
+   "id": "2603.23129",
+   "name": "Polaris",
+   "cell": "rollback",
+   "value": "No",
+   "reason": "\"We intentionally omitted guardrails such as rollbacks\" (p9)"
+  },
+  {
+   "id": "2603.19461",
+   "name": "Hyperagents",
+   "cell": "cap.same_start",
+   "value": "Yes",
+   "reason": "cells coded on DGM-H against DGM-H with the meta agent held fixed (Sec. 5.1); \"All runs start from the same initial agent\" (p8)"
+  },
+  {
+   "id": "2604.23472",
+   "name": "Escher-Loop",
+   "cell": "fail",
+   "value": "Yes",
+   "reason": "evolved optimizer \"underperforms the baseline on HT\" (p6)"
+  },
+  {
+   "id": "2604.23472",
+   "name": "Escher-Loop",
+   "cell": "cap.same_start",
+   "value": "Unclear",
+   "reason": "second coder; not stated for the substitution test"
+  },
+  {
+   "id": "2604.23472",
+   "name": "Escher-Loop",
+   "cell": "cap.fresh",
+   "value": "No",
+   "reason": "same three tasks as the search"
+  },
+  {
+   "id": "2606.04465",
+   "name": "SePO",
+   "cell": "cap.budget",
+   "value": "Unclear",
+   "reason": "the ablation skips pre-training, so total budget differs"
+  },
+  {
+   "id": "2607.00871",
+   "name": "SEA",
+   "cell": "tamper_check",
+   "value": "Systematic",
+   "reason": "self-authored oracle admitted only if it \"fails on the unpatched base\" (p4); held-out grader used once"
+  },
+  {
+   "id": "2608.08311",
+   "name": "Ouroboros",
+   "cell": "n_iter",
+   "value": "1,522 reviewed self-edit attempts",
+   "reason": "Appendix table (p12)"
+  },
+  {
+   "id": "2608.08311",
+   "name": "Ouroboros",
+   "cell": "n_acc",
+   "value": "1,085 commits",
+   "reason": "Appendix table (p12)"
+  },
+  {
+   "id": "2608.08311",
+   "name": "Ouroboros",
+   "cell": "fail",
+   "value": "Yes",
+   "reason": "review block rate 63.5% (p12)"
+  },
+  {
+   "id": "2609.06396",
+   "name": "MetaRSI",
+   "cell": "gate",
+   "value": "Mixed: Program+LLM-judge",
+   "reason": "data records pass a model-driven check that \"independently re-solves the item\" (p13)"
+  },
+  {
+   "id": "2609.06396",
+   "name": "MetaRSI",
+   "cell": "code",
+   "value": "Yes",
+   "reason": "harness component \"open-sourced as the standalone component RSI-Harness\" (p21)"
+  },
+  {
+   "id": "2609.06396",
+   "name": "MetaRSI",
+   "cell": "n_iter",
+   "value": "5 terms",
+   "reason": "Figure 11 (p24)"
+  },
+  {
+   "id": "2609.06396",
+   "name": "MetaRSI",
+   "cell": "cap.fresh",
+   "value": "Yes",
+   "reason": "same sealed splits for both branches (p24)"
+  },
+  {
+   "id": "2609.24130",
+   "name": "Self-Healing Harness",
+   "cell": "traj",
+   "value": "Yes",
+   "reason": "effect by quartile of execution order (p6)"
+  },
+  {
+   "id": "2609.24130",
+   "name": "Self-Healing Harness",
+   "cell": "rate",
+   "value": "Plateau",
+   "reason": "\"declining monotonically\" from Q1 to Q4 (p6)"
+  },
+  {
+   "id": "2609.35328",
+   "name": "HADA",
+   "cell": "fail",
+   "value": "Yes",
+   "reason": "searched variants \"falls short of expectations\" (p8)"
+  },
+  {
+   "id": "2609.37968",
+   "name": "SelfSearch",
+   "cell": "n_iter",
+   "value": "10",
+   "reason": "\"ten generations\" (p4)"
+  },
+  {
+   "id": "2609.37968",
+   "name": "SelfSearch",
+   "cell": "n_acc",
+   "value": "all retained (no gate)",
+   "reason": "\"We retain all generated agents\" (p3)"
+  },
+  {
+   "id": "2609.37968",
+   "name": "SelfSearch",
+   "cell": "fail",
+   "value": "Yes",
+   "reason": "one final agent below the initial agent on SWE-bench Multilingual, 66.7 against 68.3 (p5)"
+  },
+  {
+   "id": "2609.37968",
+   "name": "SelfSearch",
+   "cell": "cap.budget",
+   "value": "Yes",
+   "reason": "second coder: both variants use the same search configuration"
+  },
+  {
+   "id": "2609.38372",
+   "name": "SEH",
+   "cell": "meta_change",
+   "value": "Yes",
+   "reason": "the proposer \"runs on the harness it is modifying\" (p2) and accepted harness edits are described"
+  },
+  {
+   "id": "2609.38372",
+   "name": "SEH",
+   "cell": "rollback",
+   "value": "Yes",
+   "reason": "engineering checks before a version is used; no performance check"
+  },
+  {
+   "id": "2610.08995",
+   "name": "PhysEvo",
+   "cell": "gate",
+   "value": "Mixed: Program+LLM-judge",
+   "reason": "\"progress beyond the failure without a score decrease\" is judged by the model (p5)"
+  },
+  {
+   "id": "2607.03935",
+   "name": "HASE",
+   "cell": "n_iter",
+   "value": "Not reported",
+   "reason": "no single headline run"
+  },
+  {
+   "id": "2607.03935",
+   "name": "HASE",
+   "cell": "cap.same_start",
+   "value": "Unclear",
+   "reason": "second coder"
+  },
+  {
+   "id": "2607.03935",
+   "name": "HASE",
+   "cell": "cap.fresh",
+   "value": "No",
+   "reason": "same problem as the search"
+  },
+  {
+   "id": "2607.05297",
+   "name": "MetaSkill-Evolve",
+   "cell": "cap.same_start",
+   "value": "Unclear",
+   "reason": "second coder"
+  },
+  {
+   "id": "2607.05297",
+   "name": "MetaSkill-Evolve",
+   "cell": "cap.budget",
+   "value": "Unclear",
+   "reason": "second coder"
+  },
+  {
+   "id": "2607.05297",
+   "name": "MetaSkill-Evolve",
+   "cell": "cap.fresh",
+   "value": "Yes",
+   "reason": "held-out test partition"
+  }
+ ],
+ "changed_main_cells": 30,
+ "second_pass_partial_coverage": [
+  "2310.02304",
+  "2505.22954",
+  "2603.19461",
+  "2603.23129",
+  "2606.26294",
+  "2607.00871",
+  "2608.07645",
+  "2609.06396",
+  "2609.26457",
+  "2609.35328",
+  "2610.08995"
+ ]
+}

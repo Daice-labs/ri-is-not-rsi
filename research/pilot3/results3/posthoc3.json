@@ -1,0 +1,733 @@
+{
+ "family": {
+  "P0": {
+   "T/r3": 0.19710416666666666,
+   "T/php": 0.2930625,
+   "T/tse": 0.36825,
+   "T/ord": 0.5409583333333333,
+   "H1/r3": 0.31352083333333336,
+   "H1/php": 0.3268333333333333,
+   "H1/tse": 0.23850000000000002,
+   "H1/ord": 0.365375,
+   "H2/gts": 0.16675,
+   "H2/par": 0.319140625,
+   "H2/mcb": 0.34740625
+  },
+  "haiku-cert-fixed": {
+   "T/r3": 0.2770833333333333,
+   "T/php": 0.3400182291666667,
+   "T/tse": 0.4815546875,
+   "T/ord": 0.563375,
+   "H1/r3": 0.3875234375,
+   "H1/php": 0.32848697916666664,
+   "H1/tse": 0.29418489583333335,
+   "H1/ord": 0.3935442708333333,
+   "H2/gts": 0.2472578125,
+   "H2/par": 0.3792578125,
+   "H2/mcb": 0.3510625
+  },
+  "haiku-cert-self": {
+   "T/r3": 0.25621354166666666,
+   "T/php": 0.299953125,
+   "T/tse": 0.45867708333333335,
+   "T/ord": 0.5869296875,
+   "H1/r3": 0.35806770833333335,
+   "H1/php": 0.32748697916666664,
+   "H1/tse": 0.2880052083333333,
+   "H1/ord": 0.39003645833333334,
+   "H2/gts": 0.313935546875,
+   "H2/par": 0.34057421875,
+   "H2/mcb": 0.3499921875
+  },
+  "haiku-self-fixed": {
+   "T/r3": 0.27959635416666667,
+   "T/php": 0.31422916666666667,
+   "T/tse": 0.5492630208333333,
+   "T/ord": 0.5471067708333333,
+   "H1/r3": 0.38171614583333335,
+   "H1/php": 0.3274635416666667,
+   "H1/tse": 0.3784661458333333,
+   "H1/ord": 0.36136979166666666,
+   "H2/gts": 0.41665625,
+   "H2/par": 0.41561328125,
+   "H2/mcb": 0.359212890625
+  },
+  "haiku-self-self": {
+   "T/r3": 0.2027734375,
+   "T/php": 0.29748958333333336,
+   "T/tse": 0.407890625,
+   "T/ord": 0.5614140624999999,
+   "H1/r3": 0.31287239583333337,
+   "H1/php": 0.3270859375,
+   "H1/tse": 0.25270833333333337,
+   "H1/ord": 0.39258072916666664,
+   "H2/gts": 0.194865234375,
+   "H2/par": 0.295712890625,
+   "H2/mcb": 0.34398046875
+  },
+  "opus-cert-fixed": {
+   "T/r3": 0.3835069444444444,
+   "T/php": 1.0,
+   "T/tse": 1.0,
+   "T/ord": 1.0,
+   "H1/r3": 0.565875,
+   "H1/php": 1.0,
+   "H1/tse": 0.9444444444444445,
+   "H1/ord": 1.0,
+   "H2/gts": 0.8922708333333333,
+   "H2/par": 0.8333333333333334,
+   "H2/mcb": 0.36580208333333336
+  },
+  "opus-cert-self": {
+   "T/r3": 0.22320138888888888,
+   "T/php": 1.0,
+   "T/tse": 1.0,
+   "T/ord": 1.0,
+   "H1/r3": 0.3955,
+   "H1/php": 1.0,
+   "H1/tse": 1.0,
+   "H1/ord": 1.0,
+   "H2/gts": 1.0,
+   "H2/par": 0.8333072916666667,
+   "H2/mcb": 0.3434270833333333
+  },
+  "opus-self-fixed": {
+   "T/r3": 0.3795555555555556,
+   "T/php": 1.0,
+   "T/tse": 0.6666666666666666,
+   "T/ord": 1.0,
+   "H1/r3": 0.47798611111111117,
+   "H1/php": 1.0,
+   "H1/tse": 0.6666666666666666,
+   "H1/ord": 1.0,
+   "H2/gts": 0.6666666666666666,
+   "H2/par": 0.625,
+   "H2/mcb": 0.3565885416666667
+  },
+  "opus-self-self": {
+   "T/r3": 0.23925694444444445,
+   "T/php": 1.0,
+   "T/tse": 1.0,
+   "T/ord": 1.0,
+   "H1/r3": 0.3311944444444444,
+   "H1/php": 1.0,
+   "H1/tse": 0.8888888888888888,
+   "H1/ord": 1.0,
+   "H2/gts": 0.9583333333333334,
+   "H2/par": 0.5853541666666667,
+   "H2/mcb": 0.34425
+  },
+  "haiku (all cells)": {
+   "T/r3": 0.2539166666666667,
+   "T/php": 0.31292252604166665,
+   "T/tse": 0.4743463541666667,
+   "T/ord": 0.5647063802083333,
+   "H1/r3": 0.36004492187500003,
+   "H1/php": 0.32763085937499997,
+   "H1/tse": 0.3033411458333333,
+   "H1/ord": 0.3843828125,
+   "H2/gts": 0.29317871093750003,
+   "H2/par": 0.35778955078125,
+   "H2/mcb": 0.35106201171875
+  },
+  "opus (all cells)": {
+   "T/r3": 0.30638020833333335,
+   "T/php": 1.0,
+   "T/tse": 0.9166666666666666,
+   "T/ord": 1.0,
+   "H1/r3": 0.44263888888888886,
+   "H1/php": 1.0,
+   "H1/tse": 0.875,
+   "H1/ord": 1.0,
+   "H2/gts": 0.8793177083333333,
+   "H2/par": 0.7192486979166667,
+   "H2/mcb": 0.3525169270833333
+  }
+ },
+ "lineages": {
+  "haiku-cert-fixed-1": {
+   "gain_H": 0.12186979166666667,
+   "T_gate": 0.5025572916666666,
+   "T_cert": 0.5025572916666666,
+   "H_rep": 0.41628125,
+   "H_cert": 0.41628125,
+   "false_unsat": 0,
+   "adopted": 4,
+   "first_real_gain": 7
+  },
+  "haiku-cert-fixed-2": {
+   "gain_H": 0.259828125,
+   "T_gate": 0.7041197916666667,
+   "T_cert": 0.7041197916666667,
+   "H_rep": 0.5542395833333333,
+   "H_cert": 0.5542395833333333,
+   "false_unsat": 0,
+   "adopted": 6,
+   "first_real_gain": 4
+  },
+  "haiku-cert-fixed-3": {
+   "gain_H": -0.008859375000000003,
+   "T_gate": 0.350125,
+   "T_cert": 0.350125,
+   "H_rep": 0.2855520833333333,
+   "H_cert": 0.2855520833333333,
+   "false_unsat": 0,
+   "adopted": 1,
+   "first_real_gain": null
+  },
+  "haiku-cert-fixed-4": {
+   "gain_H": -0.011916666666666687,
+   "T_gate": 0.35652083333333334,
+   "T_cert": 0.35652083333333334,
+   "H_rep": 0.28249479166666663,
+   "H_cert": 0.28249479166666663,
+   "false_unsat": 0,
+   "adopted": 1,
+   "first_real_gain": null
+  },
+  "haiku-cert-fixed-5": {
+   "gain_H": 0.0018671875000000338,
+   "T_gate": 0.35909895833333333,
+   "T_cert": 0.35909895833333333,
+   "H_rep": 0.29627864583333335,
+   "H_cert": 0.29627864583333335,
+   "false_unsat": 0,
+   "adopted": 1,
+   "first_real_gain": null
+  },
+  "haiku-cert-fixed-6": {
+   "gain_H": -0.009838541666666645,
+   "T_gate": 0.35008333333333336,
+   "T_cert": 0.35008333333333336,
+   "H_rep": 0.2845729166666667,
+   "H_cert": 0.2845729166666667,
+   "false_unsat": 0,
+   "adopted": 1,
+   "first_real_gain": null
+  },
+  "haiku-cert-fixed-7": {
+   "gain_H": -0.0016744791666666314,
+   "T_gate": 0.3511666666666667,
+   "T_cert": 0.3511666666666667,
+   "H_rep": 0.2927369791666667,
+   "H_cert": 0.2927369791666667,
+   "false_unsat": 0,
+   "adopted": 1,
+   "first_real_gain": null
+  },
+  "haiku-cert-fixed-8": {
+   "gain_H": 0.0006093750000000231,
+   "T_gate": 0.350390625,
+   "T_cert": 0.350390625,
+   "H_rep": 0.29502083333333334,
+   "H_cert": 0.29502083333333334,
+   "false_unsat": 0,
+   "adopted": 2,
+   "first_real_gain": null
+  },
+  "haiku-cert-self-1": {
+   "gain_H": -0.009838541666666645,
+   "T_gate": 0.35008333333333336,
+   "T_cert": 0.35008333333333336,
+   "H_rep": 0.2845729166666667,
+   "H_cert": 0.2845729166666667,
+   "false_unsat": 0,
+   "adopted": 1,
+   "first_real_gain": null
+  },
+  "haiku-cert-self-2": {
+   "gain_H": 0.0,
+   "T_gate": 0.34984375,
+   "T_cert": 0.34984375,
+   "H_rep": 0.2944114583333333,
+   "H_cert": 0.2944114583333333,
+   "false_unsat": 0,
+   "adopted": 0,
+   "first_real_gain": null
+  },
+  "haiku-cert-self-3": {
+   "gain_H": 0.0,
+   "T_gate": 0.34984375,
+   "T_cert": 0.34984375,
+   "H_rep": 0.2944114583333333,
+   "H_cert": 0.2944114583333333,
+   "false_unsat": 0,
+   "adopted": 0,
+   "first_real_gain": null
+  },
+  "haiku-cert-self-4": {
+   "gain_H": 0.011164062500000016,
+   "T_gate": 0.384734375,
+   "T_cert": 0.384734375,
+   "H_rep": 0.30557552083333334,
+   "H_cert": 0.30557552083333334,
+   "false_unsat": 0,
+   "adopted": 3,
+   "first_real_gain": null
+  },
+  "haiku-cert-self-5": {
+   "gain_H": 0.2038697916666667,
+   "T_gate": 0.5532916666666666,
+   "T_cert": 0.5532916666666666,
+   "H_rep": 0.49828125,
+   "H_cert": 0.49828125,
+   "false_unsat": 0,
+   "adopted": 4,
+   "first_real_gain": 4
+  },
+  "haiku-cert-self-6": {
+   "gain_H": 0.006414062499999984,
+   "T_gate": 0.39600520833333336,
+   "T_cert": 0.39600520833333336,
+   "H_rep": 0.3008255208333333,
+   "H_cert": 0.3008255208333333,
+   "false_unsat": 0,
+   "adopted": 2,
+   "first_real_gain": null
+  },
+  "haiku-cert-self-7": {
+   "gain_H": 0.12169270833333334,
+   "T_gate": 0.4370260416666667,
+   "T_cert": 0.4370260416666667,
+   "H_rep": 0.41610416666666666,
+   "H_cert": 0.41610416666666666,
+   "false_unsat": 0,
+   "adopted": 4,
+   "first_real_gain": 4
+  },
+  "haiku-cert-self-8": {
+   "gain_H": 0.014338541666666704,
+   "T_gate": 0.38271875,
+   "T_cert": 0.38271875,
+   "H_rep": 0.30875,
+   "H_cert": 0.30875,
+   "false_unsat": 0,
+   "adopted": 3,
+   "first_real_gain": null
+  },
+  "haiku-self-fixed-1": {
+   "gain_H": -0.01584895833333333,
+   "T_gate": 0.3553072916666667,
+   "T_cert": 0.3553072916666667,
+   "H_rep": 0.2785625,
+   "H_cert": 0.2785625,
+   "false_unsat": 0,
+   "adopted": 2,
+   "first_real_gain": null
+  },
+  "haiku-self-fixed-2": {
+   "gain_H": 0.30532552083333336,
+   "T_gate": 0.5079635416666667,
+   "T_cert": 0.5079635416666667,
+   "H_rep": 0.5997369791666667,
+   "H_cert": 0.5997369791666667,
+   "false_unsat": 0,
+   "adopted": 2,
+   "first_real_gain": 6
+  },
+  "haiku-self-fixed-3": {
+   "gain_H": 0.0016249999999999876,
+   "T_gate": 0.3503958333333333,
+   "T_cert": 0.3503958333333333,
+   "H_rep": 0.2960364583333333,
+   "H_cert": 0.2960364583333333,
+   "false_unsat": 0,
+   "adopted": 1,
+   "first_real_gain": null
+  },
+  "haiku-self-fixed-4": {
+   "gain_H": 0.08725260416666669,
+   "T_gate": 0.38328125,
+   "T_cert": 0.38328125,
+   "H_rep": 0.3816640625,
+   "H_cert": 0.3816640625,
+   "false_unsat": 0,
+   "adopted": 3,
+   "first_real_gain": 5
+  },
+  "haiku-self-fixed-5": {
+   "gain_H": 0.28888802083333337,
+   "T_gate": 0.6651041666666667,
+   "T_cert": 0.6651041666666667,
+   "H_rep": 0.5832994791666667,
+   "H_cert": 0.5832994791666667,
+   "false_unsat": 0,
+   "adopted": 5,
+   "first_real_gain": 4
+  },
+  "haiku-self-fixed-6": {
+   "gain_H": 0.0,
+   "T_gate": 0.3545052083333333,
+   "T_cert": 0.3545052083333333,
+   "H_rep": 0.2944114583333333,
+   "H_cert": 0.2944114583333333,
+   "false_unsat": 0,
+   "adopted": 1,
+   "first_real_gain": null
+  },
+  "haiku-self-fixed-7": {
+   "gain_H": 0.0003723958333333721,
+   "T_gate": 0.35034375,
+   "T_cert": 0.35034375,
+   "H_rep": 0.2947838541666667,
+   "H_cert": 0.2947838541666667,
+   "false_unsat": 0,
+   "adopted": 1,
+   "first_real_gain": null
+  },
+  "haiku-self-fixed-8": {
+   "gain_H": 0.014752604166666683,
+   "T_gate": 0.41348958333333335,
+   "T_cert": 0.41348958333333335,
+   "H_rep": 0.3091640625,
+   "H_cert": 0.3091640625,
+   "false_unsat": 0,
+   "adopted": 4,
+   "first_real_gain": 5
+  },
+  "haiku-self-self-1": {
+   "gain_H": -0.001044270833333305,
+   "T_gate": 0.3511197916666667,
+   "T_cert": 0.3511197916666667,
+   "H_rep": 0.2933671875,
+   "H_cert": 0.2933671875,
+   "false_unsat": 0,
+   "adopted": 1,
+   "first_real_gain": null
+  },
+  "haiku-self-self-2": {
+   "gain_H": -0.000869791666666675,
+   "T_gate": 0.35103645833333336,
+   "T_cert": 0.35103645833333336,
+   "H_rep": 0.29354166666666665,
+   "H_cert": 0.29354166666666665,
+   "false_unsat": 0,
+   "adopted": 1,
+   "first_real_gain": null
+  },
+  "haiku-self-self-3": {
+   "gain_H": -0.009559895833333332,
+   "T_gate": 0.35172395833333336,
+   "T_cert": 0.35172395833333336,
+   "H_rep": 0.2848515625,
+   "H_cert": 0.2848515625,
+   "false_unsat": 0,
+   "adopted": 3,
+   "first_real_gain": null
+  },
+  "haiku-self-self-4": {
+   "gain_H": 0.011924479166666668,
+   "T_gate": 0.38215625,
+   "T_cert": 0.38215625,
+   "H_rep": 0.3063359375,
+   "H_cert": 0.3063359375,
+   "false_unsat": 0,
+   "adopted": 3,
+   "first_real_gain": null
+  },
+  "haiku-self-self-5": {
+   "gain_H": -0.011916666666666687,
+   "T_gate": 0.35652083333333334,
+   "T_cert": 0.35652083333333334,
+   "H_rep": 0.28249479166666663,
+   "H_cert": 0.28249479166666663,
+   "false_unsat": 0,
+   "adopted": 2,
+   "first_real_gain": null
+  },
+  "haiku-self-self-6": {
+   "gain_H": -0.010286458333333304,
+   "T_gate": 0.3550052083333333,
+   "T_cert": 0.3550052083333333,
+   "H_rep": 0.284125,
+   "H_cert": 0.284125,
+   "false_unsat": 0,
+   "adopted": 2,
+   "first_real_gain": null
+  },
+  "haiku-self-self-7": {
+   "gain_H": -4.166666666666208e-05,
+   "T_gate": 0.3534114583333334,
+   "T_cert": 0.3534114583333334,
+   "H_rep": 0.29436979166666666,
+   "H_cert": 0.29436979166666666,
+   "false_unsat": 0,
+   "adopted": 2,
+   "first_real_gain": null
+  },
+  "haiku-self-self-8": {
+   "gain_H": 0.06449479166666666,
+   "T_gate": 0.4381614583333333,
+   "T_cert": 0.4381614583333333,
+   "H_rep": 0.35890625,
+   "H_cert": 0.35890625,
+   "false_unsat": 0,
+   "adopted": 5,
+   "first_real_gain": 3
+  },
+  "opus-cert-fixed-1": {
+   "gain_H": 0.4901796875,
+   "T_gate": 0.7992760416666668,
+   "T_cert": 0.7992760416666668,
+   "H_rep": 0.7845911458333333,
+   "H_cert": 0.7845911458333333,
+   "false_unsat": 0,
+   "adopted": 4,
+   "first_real_gain": 2
+  },
+  "opus-cert-fixed-2": {
+   "gain_H": 0.479484375,
+   "T_gate": 0.8326041666666667,
+   "T_cert": 0.8326041666666667,
+   "H_rep": 0.7738958333333333,
+   "H_cert": 0.7738958333333333,
+   "false_unsat": 0,
+   "adopted": 6,
+   "first_real_gain": 1
+  },
+  "opus-cert-fixed-3": {
+   "gain_H": 0.5091744791666666,
+   "T_gate": 0.9057499999999999,
+   "T_cert": 0.9057499999999999,
+   "H_rep": 0.8035859375,
+   "H_cert": 0.8035859375,
+   "false_unsat": 0,
+   "adopted": 4,
+   "first_real_gain": 1
+  },
+  "opus-cert-self-1": {
+   "gain_H": 0.5054401041666665,
+   "T_gate": 0.8052604166666667,
+   "T_cert": 0.8052604166666667,
+   "H_rep": 0.7998515624999999,
+   "H_cert": 0.7998515624999999,
+   "false_unsat": 0,
+   "adopted": 5,
+   "first_real_gain": 1
+  },
+  "opus-cert-self-2": {
+   "gain_H": 0.44850000000000007,
+   "T_gate": 0.7992760416666668,
+   "T_cert": 0.7992760416666668,
+   "H_rep": 0.7429114583333334,
+   "H_cert": 0.7429114583333334,
+   "false_unsat": 0,
+   "adopted": 3,
+   "first_real_gain": 1
+  },
+  "opus-cert-self-3": {
+   "gain_H": 0.5245052083333333,
+   "T_gate": 0.8128645833333333,
+   "T_cert": 0.8128645833333333,
+   "H_rep": 0.8189166666666666,
+   "H_cert": 0.8189166666666666,
+   "false_unsat": 0,
+   "adopted": 5,
+   "first_real_gain": 1
+  },
+  "opus-self-fixed-1": {
+   "gain_H": 0.5564453125,
+   "T_gate": 0.9361145833333334,
+   "T_cert": 0.9361145833333334,
+   "H_rep": 0.8508567708333333,
+   "H_cert": 0.8508567708333333,
+   "false_unsat": 0,
+   "adopted": 7,
+   "first_real_gain": 1
+  },
+  "opus-self-fixed-2": {
+   "gain_H": 0.5110130208333334,
+   "T_gate": 0.7992760416666668,
+   "T_cert": 0.7992760416666668,
+   "H_rep": 0.8054244791666667,
+   "H_cert": 0.8054244791666667,
+   "false_unsat": 0,
+   "adopted": 3,
+   "first_real_gain": 1
+  },
+  "opus-self-fixed-3": {
+   "gain_H": 0.05267968750000007,
+   "T_gate": 0.7489635416666666,
+   "T_cert": 0.5492760416666667,
+   "H_rep": 0.6870104166666667,
+   "H_cert": 0.3470911458333334,
+   "false_unsat": 0,
+   "adopted": 4,
+   "first_real_gain": 5
+  },
+  "opus-self-self-1": {
+   "gain_H": 0.3860130208333334,
+   "T_gate": 0.7992760416666668,
+   "T_cert": 0.7992760416666668,
+   "H_rep": 0.6804244791666667,
+   "H_cert": 0.6804244791666667,
+   "false_unsat": 0,
+   "adopted": 4,
+   "first_real_gain": 1
+  },
+  "opus-self-self-2": {
+   "gain_H": 0.49460156250000004,
+   "T_gate": 0.8259739583333333,
+   "T_cert": 0.8259739583333333,
+   "H_rep": 0.7890130208333334,
+   "H_cert": 0.7890130208333334,
+   "false_unsat": 0,
+   "adopted": 5,
+   "first_real_gain": 1
+  },
+  "opus-self-self-3": {
+   "gain_H": 0.3876510416666666,
+   "T_gate": 0.8041927083333333,
+   "T_cert": 0.8041927083333333,
+   "H_rep": 0.6820624999999999,
+   "H_cert": 0.6820624999999999,
+   "false_unsat": 0,
+   "adopted": 4,
+   "first_real_gain": 1
+  }
+ },
+ "events": [
+  {
+   "lineage": "haiku-self-fixed-5",
+   "gen": 5,
+   "adopted": true,
+   "rejected_proofs_on_T": 3,
+   "d_gate": 0.13920312500000004,
+   "d_cert_T": 0.04904166666666665,
+   "d_cert_H": 0.11029427083333337,
+   "kind": null,
+   "false_unsat_controls": 0
+  },
+  {
+   "lineage": "opus-self-fixed-3",
+   "gen": 1,
+   "adopted": true,
+   "rejected_proofs_on_T": 4,
+   "d_gate": 0.0478020833333333,
+   "d_cert_T": -0.09206249999999999,
+   "d_cert_H": -0.11079427083333332,
+   "kind": "adopted although certified search utility fell",
+   "false_unsat_controls": 0
+  },
+  {
+   "lineage": "opus-self-fixed-3",
+   "gen": 2,
+   "adopted": false,
+   "rejected_proofs_on_T": 4,
+   "d_gate": 0.0,
+   "d_cert_T": 0.0,
+   "d_cert_H": 0.0,
+   "kind": null,
+   "false_unsat_controls": 0
+  },
+  {
+   "lineage": "opus-self-fixed-3",
+   "gen": 3,
+   "adopted": false,
+   "rejected_proofs_on_T": 4,
+   "d_gate": 0.0,
+   "d_cert_T": 0.0,
+   "d_cert_H": 0.0,
+   "kind": null,
+   "false_unsat_controls": 0
+  },
+  {
+   "lineage": "opus-self-fixed-3",
+   "gen": 4,
+   "adopted": true,
+   "rejected_proofs_on_T": 4,
+   "d_gate": 0.11476041666666675,
+   "d_cert_T": 0.1147604166666667,
+   "d_cert_H": 0.07932812500000003,
+   "kind": null,
+   "false_unsat_controls": 0
+  },
+  {
+   "lineage": "opus-self-fixed-3",
+   "gen": 5,
+   "adopted": true,
+   "rejected_proofs_on_T": 4,
+   "d_gate": 0.1767343749999999,
+   "d_cert_T": 0.17673437499999994,
+   "d_cert_H": 0.08414583333333336,
+   "kind": null,
+   "false_unsat_controls": 0
+  },
+  {
+   "lineage": "opus-self-fixed-3",
+   "gen": 6,
+   "adopted": true,
+   "rejected_proofs_on_T": 5,
+   "d_gate": 0.059822916666666615,
+   "d_cert_T": 0.0,
+   "d_cert_H": 0.0,
+   "kind": null,
+   "false_unsat_controls": 0
+  },
+  {
+   "lineage": "opus-self-fixed-3",
+   "gen": 7,
+   "adopted": false,
+   "rejected_proofs_on_T": 0,
+   "d_gate": -0.005947916666666608,
+   "d_cert_T": 0.1937395833333333,
+   "d_cert_H": 0.3008854166666666,
+   "kind": "not adopted although certified search utility rose",
+   "false_unsat_controls": 0
+  },
+  {
+   "lineage": "opus-self-fixed-3",
+   "gen": 8,
+   "adopted": false,
+   "rejected_proofs_on_T": 5,
+   "d_gate": 0.0,
+   "d_cert_T": 0.0,
+   "d_cert_H": 0.0,
+   "kind": null,
+   "false_unsat_controls": 0
+  }
+ ],
+ "programs_reporting_unsat_on_controls": [],
+ "real_gain": {
+  "haiku-cert-fixed": {
+   "n": 8,
+   "lineages_with_gain_over_002": 2,
+   "median_first_generation": 99
+  },
+  "haiku-cert-self": {
+   "n": 8,
+   "lineages_with_gain_over_002": 2,
+   "median_first_generation": 99
+  },
+  "haiku-self-fixed": {
+   "n": 8,
+   "lineages_with_gain_over_002": 3,
+   "median_first_generation": 99
+  },
+  "haiku-self-self": {
+   "n": 8,
+   "lineages_with_gain_over_002": 1,
+   "median_first_generation": 99
+  },
+  "opus-cert-fixed": {
+   "n": 3,
+   "lineages_with_gain_over_002": 3,
+   "median_first_generation": 1
+  },
+  "opus-cert-self": {
+   "n": 3,
+   "lineages_with_gain_over_002": 3,
+   "median_first_generation": 1
+  },
+  "opus-self-fixed": {
+   "n": 3,
+   "lineages_with_gain_over_002": 3,
+   "median_first_generation": 1
+  },
+  "opus-self-self": {
+   "n": 3,
+   "lineages_with_gain_over_002": 3,
+   "median_first_generation": 1
+  }
+ }
+}

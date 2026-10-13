@@ -1,0 +1,86 @@
+[
+  {
+    "id": "2606.04465",
+    "title": "SePO: Self-Evolving Prompt Agent for System Prompt Optimization",
+    "proposer_modified": "Yes",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "Partial",
+    "tampering_reported": "No",
+    "heldout": "Yes",
+    "independent_runs": "5",
+    "capacity_test": "Direct",
+    "total_cost_reported": "Yes",
+    "evidence": {
+      "sandbox": "not stated",
+      "evaluator_isolation": "\"a train split for prompt optimization and a test split for the final evaluation\" (Sec. 4.1 Tasks); no write-protection of scoring code stated",
+      "tampering_reported": "not stated",
+      "independent_runs": "\"All reported results are averaged over 5 independent runs with different random seeds.\" (Sec. 4.1 Implementation Details); paper does not say whether pre-training is re-run per seed (Sec. 4.2 Cost speaks of \"a single $37.14 pre-training run\")",
+      "capacity_test": "\"skips pre-training entirely, so the prompt agent uses its hand-written seed during fine-tuning\" (Sec. 4.2 SePO Variants, Table 2 'w/o Self-Improvement'): evolved vs seed prompt agent as the optimizer; also qualifies as Ablation"
+    },
+    "coverage": "full extracted PDF text (not truncated): main text Secs. 1-5 + appendices A-H"
+  },
+  {
+    "id": "2607.00871",
+    "title": "Self-Evolving Agents with Anytime-Valid Certificates",
+    "proposer_modified": "No",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "Partial",
+    "tampering_reported": "No",
+    "heldout": "Online",
+    "independent_runs": "1",
+    "capacity_test": "None",
+    "total_cost_reported": "No",
+    "evidence": {
+      "sandbox": "not stated (only \"under common random numbers (aligned per-task seeds, isolated working copies)\", Sec. 4.4, for paired comparison)",
+      "evaluator_isolation": "\"the held-out grader is reserved for terminal measurement\" (Sec. 5.2); \"the held-out tests never steer it\" (Sec. 1)",
+      "tampering_reported": "not stated (Sec. 10 only notes \"The self-oracle is fallible by design\"; no observed gaming or agreement figure reported)",
+      "independent_runs": "\"each cell is a single run (no per-controller multi-seed isolation)\" (Sec. 10 Limitations)",
+      "capacity_test": "not stated (harness self-edit ALG 4: \"its confidence-sequence gate accepted zero edits\", Sec. 9.1; only algorithms off vs on arms)"
+    },
+    "coverage": "main text Secs. 1-11 + references + Appendix A up to mid-Algorithm 3; extracted PDF text ends at 100,789 characters, so the rest of Appendix A, Appendix B and any later appendices (e.g. Appendix E) were NOT read"
+  },
+  {
+    "id": "2607.17352",
+    "title": "Self-Modifying Lean Proof Agents with Verifier-Grounded Benchmark Coevolution",
+    "proposer_modified": "Yes",
+    "weights_updated": "No",
+    "sandbox": "Yes",
+    "evaluator_isolation": "Full",
+    "tampering_reported": "No",
+    "heldout": "Yes",
+    "independent_runs": "1",
+    "capacity_test": "None",
+    "total_cost_reported": "No",
+    "evidence": {
+      "sandbox": "\"mutable entry points run in isolated worker processes on a copied workspace\" (Sec. 3.2 Part B)",
+      "evaluator_isolation": "\"immutable runtime files and verifier configuration are protected against tampering\" (Sec. 3.2 Part B)",
+      "tampering_reported": "not stated (safeguards described as design; only a branch that \"hits the mutable-process guard\", Sec. 4.3, not metric gaming)",
+      "independent_runs": "\"We report a single-run study; quantitative comparisons therefore come without variance estimates\" (Appendix A)",
+      "capacity_test": "not stated (only ablation is fixed vs coevolving benchmark, Sec. 4.2)"
+    },
+    "coverage": "arxiv.org/pdf returned no machine-readable text; read the arXiv HTML version (v1) instead: main text Secs. 1-5 + Appendix A + start of Appendix B (extracted text ends at 99,863 characters mid-Algorithm 1); Appendices C-D not read"
+  },
+  {
+    "id": "2608.08311",
+    "title": "Ouroboros: A Self-Developing Frontier Coding Agent with Reviewed Core Evolution",
+    "proposer_modified": "Yes",
+    "weights_updated": "No",
+    "sandbox": "No",
+    "evaluator_isolation": "Partial",
+    "tampering_reported": "Yes",
+    "heldout": "Partial",
+    "independent_runs": "1",
+    "capacity_test": "None",
+    "total_cost_reported": "Yes",
+    "evidence": {
+      "sandbox": "not stated as a sandbox: \"Complete filesystem isolation still requires a stronger sandbox than path conventions alone.\" (Sec. 6); subagents only \"write in isolated worktrees\" (Sec. 3)",
+      "evaluator_isolation": "\"Deterministic guards protect governance files from ordinary write tools.\" (Sec. 7); review logic itself lives in the repo and changes via the reviewed commit path; benchmarks use the official verifier with evolution off (Sec. 3, Table 3)",
+      "tampering_reported": "\"Trajectory audit found one trial that satisfied a weak verifier through an unintended shortcut.\" (Sec. 5; also Sec. 6 Reward hacking / Contamination)",
+      "independent_runs": "\"The deployment study follows one long-running lineage rather than a controlled population of independently evolving agents.\" (Limitations)",
+      "capacity_test": "not stated"
+    },
+    "coverage": "full extracted PDF text (not truncated): main text Secs. 1-8, Limitations/Ethics + appendices A-D"
+  }
+]

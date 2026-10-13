@@ -1,0 +1,1 @@
+{"evalp": {"evals": 66510, "t_prog": 8958.996915340424, "t_solve": 2690.5066797733307, "t_check": 5171.547564983368}, "minutes": 146.3716752052307, "spend": {"usd": 13.297271100000053, "calls": 7686, "by_model": {"claude-haiku-5-5": {"usd": 13.297271100000053, "calls": 7686, "input_tokens": 23973521, "output_tokens": 21799838, "thinking_tokens": 15250319}}, "retried_cutoffs": 6}}

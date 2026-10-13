@@ -1,0 +1,34 @@
+\documentclass[border=3pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{newtxtext}
+\usepackage{amsmath,amssymb}
+\usepackage{newtxmath}
+\usepackage{tikz,pgfplots,graphicx}
+\pgfplotsset{compat=1.15}
+\usetikzlibrary{arrows.meta}
+\tikzset{box/.style={draw,rounded corners=3pt,line width=0.7pt,align=center,inner sep=5pt,font=\small,text width=4.6cm,minimum height=1.05cm},arr/.style={-{Latex[length=2.2mm]},line width=0.7pt},lab/.style={font=\small\bfseries},note/.style={font=\small\itshape}}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+% ---- left panel: RI
+\node[lab] at (-4.15,1.55) {Recursive improvement (RI)};
+\node[box, text width=2.4cm] (p) at (-6.65,0) {\textbf{Proposer} $P$\\ stays fixed};
+\node[box, text width=2.4cm] (s) at (-1.65,0) {\textbf{System} $S_t$\\ is rewritten};
+\node[box, text width=6.4cm] (b) at (-4.15,-2.35) {\textbf{Protected baseline}\\ evaluates, decides adoption};
+\draw[arr] (p) -- node[above, font=\footnotesize] {proposes $S'$} (s);
+\draw[arr] ([xshift=0.35cm]s.south) -- node[right, font=\footnotesize] {$S'$} ([xshift=2.85cm]b.north);
+\draw[arr] ([xshift=2.15cm]b.north) -- node[left, font=\footnotesize, align=right] {adopt:\\ $S_{t+1}=S'$} ([xshift=-0.35cm]s.south);
+\node[note, text width=6.8cm, align=center] at (-4.15,-3.75) {Evidence: $S_T$ beats $S_0$ on tasks the loop did not use.};
+% ---- right panel: RSI
+\node[lab] at (4.15,1.55) {Recursive self-improvement (RSI)};
+\node[box, text width=2.4cm] (s1) at (1.65,0) {\textbf{System} $S_t$\\ includes $P_t$};
+\node[box, text width=2.4cm] (s2) at (6.65,0) {\textbf{Candidate} $S'$\\ includes $P'$};
+\node[box, text width=6.4cm] (b2) at (4.15,-2.35) {\textbf{Protected baseline}\\ evaluates, decides adoption};
+\draw[arr] (s1) -- node[above, font=\footnotesize] {$P_t$ proposes} (s2);
+\draw[arr] (s2.south) -- node[right, font=\footnotesize] {$S'$} ([xshift=2.5cm]b2.north);
+\draw[arr] ([xshift=-2.5cm]b2.north) -- node[right, font=\footnotesize, align=left] {adopt: $P'$ makes\\ the next proposal} (s1.south);
+\node[note, text width=7.2cm, align=center] at (4.15,-3.75) {Evidence, in addition: $P'$ beats $P_t$ from the same start, at equal budget, on fresh tasks.};
+\draw[black!40, line width=0.4pt] (0,1.9) -- (0,-4.3);
+\end{tikzpicture}
+
+\end{document}

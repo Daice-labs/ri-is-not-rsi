@@ -1,0 +1,27 @@
+\documentclass[border=3pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{newtxtext}
+\usepackage{amsmath,amssymb}
+\usepackage{newtxmath}
+\usepackage{tikz,pgfplots,graphicx}
+\pgfplotsset{compat=1.15}
+\usetikzlibrary{arrows.meta}
+\tikzset{box/.style={draw,rounded corners=3pt,line width=0.7pt,align=center,inner sep=5pt,font=\small,text width=4.6cm,minimum height=1.05cm},arr/.style={-{Latex[length=2.2mm]},line width=0.7pt},lab/.style={font=\small\bfseries},note/.style={font=\small\itshape}}
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+\node[box, text width=2.3cm] (i0) at (-6.6,0) {\textbf{Seed improver}\\ loop of pilot 2};
+\node[box, text width=4.3cm] (r) at (-2.4,0) {\textbf{Self-rewriting round}\\ improver applied to its own source;\\ candidates scored on\\ \emph{training} families};
+\node[box, text width=3.5cm] (g) at (2.6,0) {\textbf{Gate} (harness only)\\ \emph{gate} families;\\ adopt if gain $\ge 0.03$};
+\node[box, text width=2.5cm] (c) at (6.6,0) {\textbf{Current improver}\\ of the lineage};
+\draw[arr] (i0) -- (r); \draw[arr] (r) -- (g); \draw[arr] (g) -- (c);
+\draw[arr] (c.north) -- ++(0,0.75) -| node[pos=0.25, above, font=\footnotesize] {next round, 3 rounds per lineage} (r.north);
+\node[box, text width=3.2cm] (l) at (-5.6,-3.0) {\textbf{20 lineages}\\ every lineage reported};
+\node[box, text width=3.6cm] (sel) at (-1.0,-3.0) {\textbf{Selection}\\ highest gate score\\ in a group of six};
+\node[box, text width=5.6cm] (t) at (4.7,-3.0) {\textbf{Final test}\\ \emph{test} families (4 near, 4 far), used once;\\ final improver against seed: same start,\\ same budget, 16 against 48 runs};
+\draw[arr] (c.south) -- ++(0,-0.6) -| (l.north);
+\draw[arr] (l) -- (sel); \draw[arr] (sel) -- (t);
+\draw[arr, densely dashed] (l.south) -- ++(0,-0.55) -| node[pos=0.25, below, font=\footnotesize] {every lineage is also tested} (t.south);
+\end{tikzpicture}
+
+\end{document}

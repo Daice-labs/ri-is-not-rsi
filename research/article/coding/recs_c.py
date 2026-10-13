@@ -1,0 +1,52 @@
+D = dict
+R = [
+ # ---- prompt / text optimizers
+ D(id='2305.03495', name='ProTeGi', year=2023, fam='prompt', level='2', persists='Prompt candidates (beam), per task', weights=False, proposer='No', sandbox='No', iso='None', tamper='No', heldout='Yes', runs='3', rep=True, capacity='None', cost='No',
+   q=[('runs', 5, 'All of the reported results are an average of 3 experimental trials')]),
+ D(id='2406.11695', name='MIPRO', year=2024, fam='prompt', level='2', persists='Instructions and demonstrations of an LM program', weights=False, proposer='No', sandbox='No', iso='None', tamper='No', heldout='Yes', runs='5', rep=True, capacity='None', cost='No',
+   q=[('runs', 9, 'Results averaged across 5 runs')]),
+ D(id='2406.07496', name='TextGrad', year=2024, fam='prompt', level='2', persists='Prompts, solutions or other text variables', weights=False, proposer='No', sandbox='No', iso='None', tamper='No', heldout='Yes', runs='5 (code task)', rep=True, capacity='None', cost='No',
+   q=[('runs', 8, 'Results are averaged over 5 seeds')]),
+ D(id='2507.19457', name='GEPA', year=2025, fam='prompt', level='2', persists='Prompts of a compound AI system', weights=False, proposer='No', sandbox='No', iso='None', tamper='No', heldout='Yes', runs='Not reported', rep=False, capacity='None', cost='Yes',
+   q=[('cost', 25, 'GEPA costs a total of $86')]),
+ # ---- memory / context
+ D(id='2308.10144', name='ExpeL', year=2023, fam='memory', level='2', persists='Insights and experience pool', weights=False, proposer='No', sandbox='No', iso='None', tamper='No', heldout='Yes', runs='4 folds', rep=True, capacity='None', cost='No',
+   q=[('runs', 7, 'All experiments use four-fold validation, and we report the mean and standard error over the folds')]),
+ D(id='2409.07429', name='AWM', year=2024, fam='memory', level='2', persists='Workflow memory', weights=False, proposer='No', sandbox='No', iso='None', tamper='No', heldout='Yes', runs='Not reported', rep=False, capacity='None', cost='No', q=[]),
+ D(id='2504.07952', name='Dynamic Cheatsheet', year=2025, fam='memory', level='2', persists='Cheatsheet memory', weights=False, proposer='No', sandbox='No', iso='Partial', tamper='No', heldout='Online', runs='Not reported', rep=False, capacity='None', cost='No',
+   q=[('iso', 3, 'Cur does not have access to ground-truth labels')]),
+ D(id='2510.04618', name='ACE', year=2025, fam='memory', level='2', persists='Context playbook', weights=False, proposer='No', sandbox='No', iso='None', tamper='No', heldout='Yes', runs='Not reported', rep=False, capacity='None', cost='No',
+   q=[('heldout', 6, 'methods are optimized on the training split and evaluated on the test split')]),
+ D(id='2509.25140', name='ReasoningBank', year=2025, fam='memory', level='2', persists='Reasoning-strategy memory', weights=False, proposer='No', sandbox='No', iso='Partial', tamper='No', heldout='Online', runs='Not reported', rep=False, capacity='None', cost='No',
+   q=[('iso', 4, 'no ground truth is available during test-time')]),
+ # ---- tools / skills
+ D(id='2305.17126', name='LATM', year=2023, fam='tools', level='2', persists='Tool cache', weights=False, proposer='No', sandbox='No', iso='None', tamper='No', heldout='Yes', runs='5', rep=True, capacity='None', cost='No',
+   q=[('runs', 8, 'We run 5 trials for each model on each task')]),
+ D(id='2504.07079', name='SkillWeaver', year=2025, fam='tools', level='2', persists='Skill (API) library', weights=False, proposer='No', sandbox='No', iso='None', tamper='No', heldout='Yes', runs='Not reported', rep=False, capacity='None', cost='No', q=[]),
+ D(id='2505.20286', name='Alita', year=2025, fam='tools', level='2', persists='Generated MCP tools', weights=False, proposer='No', sandbox='Yes', iso='None', tamper='No', heldout='No', runs='Not reported', rep=False, capacity='None', cost='No',
+   q=[('sandbox', 5, 'executing it within an isolated environment')]),
+ D(id='2605.27366', name='MUSE-Autoskill', year=2026, fam='tools', level='2', persists='Skill packages and memory', weights=False, proposer='No', sandbox='Yes', iso='Partial', tamper='No', heldout='Partial', runs='5 per task', rep=True, capacity='None', cost='Yes',
+   note='Reports a manual leakage audit of 50 generated skill packages with a negative result.',
+   q=[('sandbox', 10, 'run 5 times independently in separate Docker containers'), ('iso', 17, 'no task-specific ground truth is fed into the skill'),
+      ('tamper', 14, 'None of the inspected skills hardcode expected verifier outputs'), ('heldout', 17, 'this protocol may overstate within-task gains')]),
+ D(id='2603.18743', name='Memento-Skills', year=2026, fam='tools', level='2', persists='Skill library', weights=False, proposer='No', sandbox='No', iso='None', tamper='No', heldout='Yes', runs='Not reported', rep=False, capacity='None', cost='No',
+   q=[('heldout', 15, 'splitting them into 100 training examples and 65 test examples')]),
+ # ---- program / heuristic search
+ D(id='2310.12931', name='Eureka', year=2023, fam='program', level='2', persists='Reward-function candidates, per task', weights=False, proposer='No', sandbox='No', iso='None', tamper='No', heldout='No', runs='5', rep=True, capacity='None', cost='No',
+   q=[('runs', 5, 'EUREKA conducts 5 independent runs per environment')]),
+ D(id='2401.02051', name='EoH', year=2024, fam='program', level='2', persists='Heuristic population', weights=False, proposer='No', sandbox='No', iso='None', tamper='No', heldout='Yes', runs='Not reported', rep=False, capacity='None', cost='No', q=[]),
+ D(id='2509.19349', name='ShinkaEvolve', year=2025, fam='program', level='2', persists='Program archive', weights=False, proposer='No', sandbox='No', iso='Full', tamper='No', heldout='Partial', runs='Not reported', rep=False, capacity='None', cost='Yes',
+   q=[('iso', 4, 'we enforce that the immutable code is not touched and resample a new proposal if a patch is invalid'),
+      ('heldout', 8, 'we submit the best solution to the private test set and report the score')]),
+ # ---- workflow search
+ D(id='2402.16823', name='GPTSwarm', year=2024, fam='workflow', level='2', persists='Agent graph edges and node prompts', weights=False, proposer='No', sandbox='No', iso='None', tamper='No', heldout='Partial', runs='3 to 5', rep=True, capacity='None', cost='Yes',
+   q=[('runs', 5, 'averaged over 5 training seeds'), ('runs', 7, 'based on three repeated experiments')]),
+ D(id='2410.10762', name='AFlow', year=2024, fam='workflow', level='2', persists='Workflow search tree', weights=False, proposer='No', sandbox='No', iso='None', tamper='No', heldout='Yes', runs='Not reported', rep=False, capacity='None', cost='No',
+   q=[('heldout', 6, 'we randomly partition the dataset into a validation set (20%) and a test set (80%)')]),
+ # ---- weight-updating
+ D(id='2506.10943', name='SEAL', year=2025, fam='weights', level='3p', persists='Model weights (LoRA updates)', weights=True, proposer='Partly', sandbox='No', iso='None', tamper='No', heldout='Yes', runs='Not reported', rep=False, capacity='None', cost='Yes',
+   q=[('weights', 6, 'The self-edit is then applied to adapt the model via LoRA finetuning'), ('cost', 21, 'This takes about 6 hours on 2×H100s')]),
+ D(id='2503.00735', name='LADDER', year=2025, fam='weights', level='3p', persists='Model weights', weights=True, proposer='Partly', sandbox='No', iso='None', tamper='Yes', heldout='Yes', runs='3', rep=True, capacity='None', cost='No',
+   q=[('tamper', 5, 'Early iterations revealed that models could exploit verification weaknesses by outputting trivial solutions (like the integration symbol itself) or degenerate forms'),
+      ('runs', 9, 'Average across 3 runs')]),
+]
