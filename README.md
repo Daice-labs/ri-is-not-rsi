@@ -15,6 +15,8 @@ Certification prevented rejected refutations from earning credit, but did not gu
 
 The paper retains the unsuccessful cases, protocol amendments, shared-initialization limitation, and differences between pre-specified and post-hoc analyses. The review reports what the reviewed papers document; it is not independent replication of those systems.
 
+[Section 3.2](paper/manuscript.md#32-recursive-improvement-and-recursive-self-improvement) relates RI and RSI to [Duan et al.](https://arxiv.org/abs/2609.11873) and their distinction between structural and effective recursion. For a practical guide to what to hold fixed when comparing two proposers, see Section 6.3 of [Wang et al., *Diving into Reliable Self-Evolving Agents*](https://doi.org/10.20944/preprints202609.0913.v1).
+
 ## Start Here
 
 ```bash
